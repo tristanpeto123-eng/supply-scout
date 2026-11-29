@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-11-28T17:50:13+00:00",
+  "built_at": "2026-11-29T16:55:51+00:00",
   "archive_count": 1500,
-  "cluster_count": 1278,
+  "cluster_count": 1277,
   "dates_first_seen": 47,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,19 +11,19 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 327,
-      "unique_report_clusters": 300,
-      "estimated_duplicate_headlines": 27,
-      "publishers": 137,
+      "articles": 334,
+      "unique_report_clusters": 306,
+      "estimated_duplicate_headlines": 28,
+      "publishers": 140,
       "early_signal_strength": 60,
-      "evidence_headlines": 180,
-      "general_headlines": 147,
-      "older_than_7_days_on_first_seen": 47,
-      "first_seen_days": 46,
+      "evidence_headlines": 182,
+      "general_headlines": 152,
+      "older_than_7_days_on_first_seen": 48,
+      "first_seen_days": 47,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 158,
-        "price_power": 20,
+        "physical_shortage": 159,
+        "price_power": 21,
         "lead_time": 14,
         "supply_relief": 5,
         "capacity_additions": 1
@@ -118,15 +118,15 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 309,
-      "unique_report_clusters": 245,
-      "estimated_duplicate_headlines": 64,
-      "publishers": 96,
+      "articles": 311,
+      "unique_report_clusters": 246,
+      "estimated_duplicate_headlines": 65,
+      "publishers": 97,
       "early_signal_strength": 63,
       "evidence_headlines": 13,
-      "general_headlines": 296,
-      "older_than_7_days_on_first_seen": 38,
-      "first_seen_days": 46,
+      "general_headlines": 298,
+      "older_than_7_days_on_first_seen": 39,
+      "first_seen_days": 47,
       "momentum": "FLAT/LOWER",
       "flags": {
         "lead_time": 9,
@@ -196,33 +196,33 @@
           "source": "Yahoo Finance"
         },
         {
-          "headline": "Ari Alastalo appointed Vice President of VTT’s Microelectronics and Photonics research area - www.vttresearch.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObjY0OEQ3RzlveEF5ekdocDBDem0yX0VkWWpVTHNuWmxhQ2kxM1dGTGFnQmFhcHo0NVVqYm0tRXdEdWgxdVFKU2RWSW1mb2NoX1Uxb1RubXVkZXlXTlNON0Z6ckNvT2pYSHZLdWJ2YVc3MGVhQTNRME5HbGFEV3FYYTNpWjN3UEZfdjhMdFBmYURETklvWEtuSDBIdXhXTWlKNzd1N1k5VjlwM2dMcjg2MktiTmxLNmZQdW1CMl82VkhwMlpYQUM4?oc=5",
+          "headline": "AIXTRON and Nokia scale InP photonics for AI infrastructure ... - eeNews Europe",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1NiN3EzR2dXdF9DZTBFbFctVHE3TlpfR2xlLWllODV3MG5WZ1pfWFNweHVQZkVBT2VuTDYxSmRNWk0tUjU4YW9IWWRnby01WlZrOGpPcmFmUjlEOV9SQ0xvZlRuOVVscVRNLUEzaXQyLW93YW1LTlZLY0xDOFVEZG5tc054Tk1oa2Y5akNiTXA2M2ZNWFZJ?oc=5",
           "reports": 2,
           "publishers": 2,
           "signal_tags": [],
-          "feed_published_at": "2026-10-07T10:25:01+00:00",
-          "first_seen_at": "2026-10-14T13:42:23+00:00",
-          "source": "www.vttresearch.com"
+          "feed_published_at": "2026-11-24T10:47:12+00:00",
+          "first_seen_at": "2026-11-24T19:29:18+00:00",
+          "source": "eeNews Europe"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Grid equipment",
-      "articles": 288,
-      "unique_report_clusters": 246,
-      "estimated_duplicate_headlines": 42,
-      "publishers": 132,
+      "articles": 291,
+      "unique_report_clusters": 248,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 133,
       "early_signal_strength": 63,
-      "evidence_headlines": 64,
-      "general_headlines": 224,
+      "evidence_headlines": 65,
+      "general_headlines": 226,
       "older_than_7_days_on_first_seen": 31,
-      "first_seen_days": 46,
+      "first_seen_days": 47,
       "momentum": "FLAT/LOWER",
       "flags": {
         "lead_time": 29,
-        "physical_shortage": 35,
+        "physical_shortage": 36,
         "demand_accel": 6,
         "capacity_additions": 1
       },
@@ -308,21 +308,21 @@
     },
     {
       "theme": "Copper",
-      "articles": 263,
-      "unique_report_clusters": 218,
+      "articles": 259,
+      "unique_report_clusters": 214,
       "estimated_duplicate_headlines": 45,
-      "publishers": 144,
-      "early_signal_strength": 64,
+      "publishers": 145,
+      "early_signal_strength": 61,
       "evidence_headlines": 61,
-      "general_headlines": 202,
-      "older_than_7_days_on_first_seen": 21,
+      "general_headlines": 198,
+      "older_than_7_days_on_first_seen": 25,
       "first_seen_days": 45,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 60,
         "demand_accel": 2,
         "price_power": 2,
-        "supply_relief": 1
+        "supply_relief": 2
       },
       "stories": [
         {
@@ -400,18 +400,18 @@
     },
     {
       "theme": "Shipping",
-      "articles": 313,
-      "unique_report_clusters": 269,
-      "estimated_duplicate_headlines": 44,
-      "publishers": 192,
+      "articles": 305,
+      "unique_report_clusters": 263,
+      "estimated_duplicate_headlines": 42,
+      "publishers": 190,
       "early_signal_strength": 65,
-      "evidence_headlines": 76,
-      "general_headlines": 237,
-      "older_than_7_days_on_first_seen": 37,
+      "evidence_headlines": 73,
+      "general_headlines": 232,
+      "older_than_7_days_on_first_seen": 34,
       "first_seen_days": 47,
-      "momentum": "RISING",
+      "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 68,
+        "physical_shortage": 65,
         "lead_time": 7,
         "price_power": 1
       },
@@ -479,14 +479,14 @@
           "source": "American Journal of Transportation"
         },
         {
-          "headline": "Corrugated box makers face a rough ride as raw material, input, $ and freight rates rise - BusinessLine",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORVgzLXE3S2pqcFRDNDZuRmxUblowbGY4aXNBUVBvOUZYLUNJZFZHbmZBSUpucFF0YllwaXNXRm1PRXM5bUNLMnhnN1RhSEJ3Ul8yWFNaNkJIZk1Ic3VUeDkxN0RxTUV6QldTbjRydVJjUC11MkhObWFDLUp4N0NVVjlxLTV3dnB6LThwNkpraFVQWjV0eTMyVmNwR0tsYVFsRnBQMWtGbHhnaUZvRkwyZ0tpWFRmblRMbVNpT3V2Z1VxenpxcEVKU1hQT2txX3VuSG9uRVdvMnJNQm1XTDRxVE5wQdIB6gFBVV95cUxNTmZOby00TVFjYkhGUmhxS0NYYVZWSmlPMnVfdDJPMGhLdnBPMUhJU2JsOVBBeERleEJhZDRmM2p0blVwTUJheHB6TnY4WXVYelBqNEZpejQ0bmQwOWJ2ajdiYXNqNHd5M2FnamZiQUZGemdmR2tZUk9QWEtKdXB2djc5b0dlYU1ITkdRZDZROTBpbUJKMWVfTDEyZnBnbWUtU3hTdlViRFgyOGpUR2U4RFJEcExzaUlyZk5XMm5wVF9tVTJYOWpBNlE5b19hTVVBV05GaHpjd1hTWVFUeXQta3N4aTRkdnM5T2c?oc=5",
+          "headline": "Durban port congestion threatens Western Cape fruit exports, with R20,000 extra cost per container - Cape Times",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11ZW5aVkx2VzJGUzZHaVdoNklwWlRhUFBMQW5PMGxoMnl6U3o3cHJXUzlVbzBTSGh0N0xoVW9xclkwbDNqNk12SW8wWE0zRnpTaUVZMFJjVE42R1JFQ3BYUA?oc=5",
           "reports": 3,
           "publishers": 2,
           "signal_tags": [],
-          "feed_published_at": "2026-10-12T05:49:05+00:00",
-          "first_seen_at": "2026-10-12T17:52:56+00:00",
-          "source": "BusinessLine"
+          "feed_published_at": "2026-11-24T14:00:45+00:00",
+          "first_seen_at": "2026-11-24T19:29:18+00:00",
+          "source": "Cape Times"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
