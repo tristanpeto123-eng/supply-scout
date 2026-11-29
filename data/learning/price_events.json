@@ -1377,8 +1377,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-11-24"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-24",
+        "stock_return_pct": -13.28,
+        "benchmark_return_pct": -2.95,
+        "excess_after_cost_pct": -10.93,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-11-24",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1422,8 +1428,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-11-24"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-24",
+        "stock_return_pct": 3.71,
+        "benchmark_return_pct": -2.95,
+        "excess_after_cost_pct": 6.06,
+        "label": "OUTPERFORM",
+        "known_after": "2026-11-24",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
