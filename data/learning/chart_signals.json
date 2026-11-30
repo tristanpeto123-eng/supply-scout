@@ -3070,7 +3070,7 @@
           "close": 325.920013,
           "sma20": 344.079951,
           "sma50": 385.973539,
-          "sma200": 393.842972,
+          "sma200": 393.842973,
           "rsi14": 44.4,
           "atr14_pct": 5.26,
           "volume_vs_20d": 0.38,
@@ -3353,6 +3353,148 @@
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
       "completed_sessions": 1
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Memory chips|MU|2026-W49",
+    "ticker": "MU",
+    "theme": "Memory chips",
+    "signal_time": "2026-11-30T21:23:39+00:00",
+    "headline": "Micron's Japan Chief Warns DRAM Shortage Will Worsen Through 2028 - ad-hoc-news.de",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnRERW1pdFpVTVd0SzBQcGlmdFNORU81OEJ2ZjBqa2VTcVpDc2xXblNOY0xEVlBXZW9ydFN4ci1qOGdfWXVRZjFMdVJ4dWlNTXZBS1hZR1JLWG01Y1piODlnV0F2LVA5OWJVOTJQZmNMRkxocU5GZktPaGxCWGxzX3M3ZC1kQkxsOWNRbjBBS1JjdGFfaGFudThQWVl2azVHS2ZET1VyTnBSY21NME5iamwwdkc2cXNNLWpGcXFpc0J4c0V4ZTNwTjZBQ3BoLXVlWXBr?oc=5",
+    "chart_indication": {
+      "status": "WEAK_CHART",
+      "strength": 1,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": false
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": false
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-11-27",
+        "close": 646.950012,
+        "sma20": 728.435501,
+        "sma50": 888.804554,
+        "sma200": 777.485671,
+        "rsi14": 46.53,
+        "atr14_pct": 10.8,
+        "volume_vs_20d": 0.73,
+        "relative_strength_20d_pct": -25.57,
+        "relative_strength_60d_pct": -26.34,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 934.27002,
+        "distance_above_sma20_pct": -11.19,
+        "completed_bars_available": 331
+      },
+      "as_of": "2026-11-27",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-11-30T23:28:27+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Shipping|ZIM|2026-W49",
+    "ticker": "ZIM",
+    "theme": "Shipping",
+    "signal_time": "2026-11-30T21:23:39+00:00",
+    "headline": "Government Separates Shipping Line Release From Customs Clearance to Ease Port Congestion - Modern Ghana",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94UTF2dFVuZFp3YVdDNTBUNDhIVm9HNTFrRm1zN0dDS056dTUwU1ZaRlZ5MW9EQ3lPSWtyckpSSV9POHExNlRQb0ZWeGV1LVQ5U28yYXItYVA4RnV1S1dSUzAtZ9IBXEFVX3lxTE1YSDdiS0hMR2V1V3dfbDE5SVZsLV9IRUhtRzY4czQzTFVkRGhCXzBvakpKek41M2phb1VvbGwtWU1yZ2JkU2ZsMmZYVFNHSUhfblg0YlBJNEtNUklp?oc=5",
+    "chart_indication": {
+      "status": "MIXED_WATCH",
+      "strength": 4,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": true
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-11-27",
+        "close": 30.620001,
+        "sma20": 29.1805,
+        "sma50": 29.4268,
+        "sma200": 27.056235,
+        "rsi14": 73.54,
+        "atr14_pct": 2.42,
+        "volume_vs_20d": 0.95,
+        "relative_strength_20d_pct": 9.9,
+        "relative_strength_60d_pct": 15.26,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 30.879999,
+        "distance_above_sma20_pct": 4.93,
+        "completed_bars_available": 331
+      },
+      "as_of": "2026-11-27",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-11-30T23:28:27+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
