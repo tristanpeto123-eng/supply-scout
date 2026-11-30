@@ -1762,5 +1762,59 @@
       }
     },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Memory chips|MU|2026-W49",
+    "theme": "Memory chips",
+    "ticker": "MU",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-11-30T21:23:39+00:00",
+    "snapshot_locked": true,
+    "headline": "Micron's Japan Chief Warns DRAM Shortage Will Worsen Through 2028 - ad-hoc-news.de",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnRERW1pdFpVTVd0SzBQcGlmdFNORU81OEJ2ZjBqa2VTcVpDc2xXblNOY0xEVlBXZW9ydFN4ci1qOGdfWXVRZjFMdVJ4dWlNTXZBS1hZR1JLWG01Y1piODlnV0F2LVA5OWJVOTJQZmNMRkxocU5GZktPaGxCWGxzX3M3ZC1kQkxsOWNRbjBBS1JjdGFfaGFudThQWVl2azVHS2ZET1VyTnBSY21NME5iamwwdkc2cXNNLWpGcXFpc0J4c0V4ZTNwTjZBQ3BoLXVlWXBr?oc=5",
+    "source_domain": "ad-hoc-news.de",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 0.46,
+      "prior_excess_30d": -0.233777
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Shipping|ZIM|2026-W49",
+    "theme": "Shipping",
+    "ticker": "ZIM",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-11-30T21:23:39+00:00",
+    "snapshot_locked": true,
+    "headline": "Government Separates Shipping Line Release From Customs Clearance to Ease Port Congestion - Modern Ghana",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94UTF2dFVuZFp3YVdDNTBUNDhIVm9HNTFrRm1zN0dDS056dTUwU1ZaRlZ5MW9EQ3lPSWtyckpSSV9POHExNlRQb0ZWeGV1LVQ5U28yYXItYVA4RnV1S1dSUzAtZ9IBXEFVX3lxTE1YSDdiS0hMR2V1V3dfbDE5SVZsLV9IRUhtRzY4czQzTFVkRGhCXzBvakpKek41M2phb1VvbGwtWU1yZ2JkU2ZsMmZYVFNHSUhfblg0YlBJNEtNUklp?oc=5",
+    "source_domain": "Modern Ghana",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 1,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 6,
+      "publisher_count": 6,
+      "publication_lag": 0.64,
+      "prior_excess_30d": 0.11392
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
   }
 ]
