@@ -724,8 +724,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-11-26"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-27",
+        "stock_return_pct": 3.8,
+        "benchmark_return_pct": -4.8,
+        "excess_after_cost_pct": 8.0,
+        "label": "OUTPERFORM",
+        "known_after": "2026-11-27",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -775,8 +781,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-11-27"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-27",
+        "stock_return_pct": -32.73,
+        "benchmark_return_pct": -5.3,
+        "excess_after_cost_pct": -28.03,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-11-27",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -1479,8 +1491,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-11-26"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-27",
+        "stock_return_pct": -2.74,
+        "benchmark_return_pct": -0.65,
+        "excess_after_cost_pct": -2.69,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-11-27",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1524,8 +1542,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-11-26"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-27",
+        "stock_return_pct": -5.32,
+        "benchmark_return_pct": -0.65,
+        "excess_after_cost_pct": -5.28,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-11-27",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1785,9 +1809,27 @@
       "prior_excess_30d": -0.233777
     },
     "market": {
-      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+      "status": "TRACKING",
+      "entry_date": "2026-12-01",
+      "price_source": "Yahoo Finance via yfinance",
+      "price_basis": "split/dividend adjusted Open and Close",
+      "benchmark": "ACWI",
+      "round_trip_cost": 0.006
     },
-    "outcomes": {},
+    "outcomes": {
+      "7": {
+        "status": "PENDING",
+        "target_date": "2026-12-08"
+      },
+      "30": {
+        "status": "PENDING",
+        "target_date": "2026-12-31"
+      },
+      "90": {
+        "status": "PENDING",
+        "target_date": "2027-03-01"
+      }
+    },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
   },
   {
@@ -1810,6 +1852,78 @@
       "publisher_count": 6,
       "publication_lag": 0.64,
       "prior_excess_30d": 0.11392
+    },
+    "market": {
+      "status": "TRACKING",
+      "entry_date": "2026-12-01",
+      "price_source": "Yahoo Finance via yfinance",
+      "price_basis": "split/dividend adjusted Open and Close",
+      "benchmark": "ACWI",
+      "round_trip_cost": 0.006
+    },
+    "outcomes": {
+      "7": {
+        "status": "PENDING",
+        "target_date": "2026-12-08"
+      },
+      "30": {
+        "status": "PENDING",
+        "target_date": "2026-12-31"
+      },
+      "90": {
+        "status": "PENDING",
+        "target_date": "2027-03-01"
+      }
+    },
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Copper|FCX|2026-W49",
+    "theme": "Copper",
+    "ticker": "FCX",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-02T05:45:34+00:00",
+    "snapshot_locked": true,
+    "headline": "Why a Copper Supply Shortage Persists Even as Forecasts Swing - Discovery Alert",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFZpazlYbGVKWkZxNGxjVVV3RU04NHJiWmVaejhyZzdiRmtLUzk0cGNwM1l2ZzZvVmdIWFlZSldLSlllZ2FVX0JwUnRrOC1vdkFXenY5bjVoN0xic3MxQ1MycmZjV2N6blo2WC14UlFYNFl3Y0ZaYVhqb1ZXRGJKM2tYczREdlJa?oc=5",
+    "source_domain": "Discovery Alert",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 2,
+      "publisher_count": 2,
+      "publication_lag": 1.04,
+      "prior_excess_30d": -0.140946
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Grid equipment|ETN|2026-W49",
+    "theme": "Grid equipment",
+    "ticker": "ETN",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-02T05:45:34+00:00",
+    "snapshot_locked": true,
+    "headline": "Cheektowaga firm produces power transformers for electric grid, which NY says may face shortage in coming years - WGRZ",
+    "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS0dzVlFaMGZXTmVrT1FEdmc0QlBKamNwYUhtOWRCS19HSVFWMFd2NXdFS1lTMk15RTR2bjE4YnEtS1BXcjd5UllWMWNtdUFnWHllM1RKcWtmOXlyMUZtNWozbERRdXJnMlJzbGZHeGZXTjl2MERsUG5yVXdLbjFsa3ZyTmZhRUxlMXAwT1BEZkZNTTdyZWdnQmNCUXlkYzV1OWg0bVBHX1ZFbEw1N2l5YVlJbmo3OE1jRm5fZDFKRFI0dTFPZVdFNmpjNzY2TTNIbUdUclFKamFHRUtfS3hYSXlDX05aTVU?oc=5",
+    "source_domain": "WGRZ",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 8.27,
+      "prior_excess_30d": -0.027454
     },
     "market": {
       "status": "WAITING_FOR_NEXT_TRADING_SESSION"
