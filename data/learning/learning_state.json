@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-30T22:57:42+00:00",
+  "built_at": "2026-12-02T05:45:58+00:00",
   "archive_count": 1500,
-  "cluster_count": 1274,
-  "dates_first_seen": 48,
+  "cluster_count": 1280,
+  "dates_first_seen": 47,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,19 +11,19 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 330,
-      "unique_report_clusters": 301,
-      "estimated_duplicate_headlines": 29,
-      "publishers": 139,
+      "articles": 310,
+      "unique_report_clusters": 284,
+      "estimated_duplicate_headlines": 26,
+      "publishers": 131,
       "early_signal_strength": 60,
-      "evidence_headlines": 178,
-      "general_headlines": 152,
-      "older_than_7_days_on_first_seen": 48,
-      "first_seen_days": 47,
+      "evidence_headlines": 176,
+      "general_headlines": 134,
+      "older_than_7_days_on_first_seen": 38,
+      "first_seen_days": 46,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 157,
-        "price_power": 16,
+        "physical_shortage": 156,
+        "price_power": 15,
         "lead_time": 14,
         "supply_relief": 5,
         "capacity_additions": 1
@@ -78,18 +78,6 @@
           "source": "Limapagi"
         },
         {
-          "headline": "Micron Stock Holds Above $1,000 as Memory Shortage Puts $1,034 Breakout in Focus - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUVyeUZqYUduZ2YyNkt3YnZkSHpkb2xmRXZNYUVCaFRVbjJtZjF1eHhfNjA3NHlYTlplRVU0YnMwM3RCMlRhYlJkalZQaGxNMUdtcXlNTDBpSUNydEg4MnJxLVVGZGZ4bEZyLUlaRXZwa0VaNVBjV2FfdF9rN2JiVVBpUUs2TlE5cHgxa1FXX2tjdm5CRnJYRkI1V3M5VzczWk1PWVJveUE0YktFalRTdzRDRQ?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-15T13:28:58+00:00",
-          "first_seen_at": "2026-11-16T18:30:27+00:00",
-          "source": "TradingKey"
-        },
-        {
           "headline": "Samsung's 2027 DRAM Supply Is Reportedly Already Sold Out - ShiftDelete.Net",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DRVhReE5aZ1k0SllJODRlWUhOekUwb1FnOUFYeGZPal9WQ1BQTDlZOTBOVU8xZ0tYUktXdDdQYWNZZ0RST3U3ck1HTDQzQjNtVDJfVnVFV0hKT0wxVDB4Y2tYRlVVS0lDWkY1cg?oc=5",
           "reports": 2,
@@ -112,25 +100,37 @@
           "feed_published_at": "2026-10-29T05:17:59+00:00",
           "first_seen_at": "2026-10-29T15:12:54+00:00",
           "source": "WKZO"
+        },
+        {
+          "headline": "The Next AI Chip Shortage May Be the Machines That Make HBM - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdV9xZWZKTTFZMnZDWUJFQ090VEtxOW41am1BVnU4bzhGSGdabmRwQ3NscERsMzVwcENURWxPRzZqQlZQUVRRcHpLSGQ4NHVwRXRJQTU1NXE2SjdVMjBZV25aNFQtZDAwTWNrY3VDT1lXX3pib3RnUUNOc2lQeVlQd2NBSW1xUXZkNnFSRWpRcDM2d2ZtOTZUOUxkSEo3bmNBMnhjN2lB?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-10T15:26:00+00:00",
+          "first_seen_at": "2026-11-10T16:24:53+00:00",
+          "source": "24/7 Wall St."
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 303,
-      "unique_report_clusters": 239,
-      "estimated_duplicate_headlines": 64,
+      "articles": 297,
+      "unique_report_clusters": 235,
+      "estimated_duplicate_headlines": 62,
       "publishers": 97,
       "early_signal_strength": 63,
-      "evidence_headlines": 13,
-      "general_headlines": 290,
-      "older_than_7_days_on_first_seen": 38,
-      "first_seen_days": 47,
+      "evidence_headlines": 12,
+      "general_headlines": 285,
+      "older_than_7_days_on_first_seen": 39,
+      "first_seen_days": 46,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 9,
         "demand_accel": 2,
+        "lead_time": 8,
         "capacity_additions": 1,
         "physical_shortage": 4
       },
@@ -210,19 +210,19 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 289,
-      "unique_report_clusters": 246,
-      "estimated_duplicate_headlines": 43,
-      "publishers": 131,
+      "articles": 297,
+      "unique_report_clusters": 255,
+      "estimated_duplicate_headlines": 42,
+      "publishers": 133,
       "early_signal_strength": 63,
-      "evidence_headlines": 66,
-      "general_headlines": 223,
-      "older_than_7_days_on_first_seen": 30,
+      "evidence_headlines": 67,
+      "general_headlines": 230,
+      "older_than_7_days_on_first_seen": 32,
       "first_seen_days": 47,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 29,
-        "physical_shortage": 37,
+        "physical_shortage": 39,
+        "lead_time": 28,
         "demand_accel": 6,
         "capacity_additions": 1
       },
@@ -308,21 +308,21 @@
     },
     {
       "theme": "Copper",
-      "articles": 257,
-      "unique_report_clusters": 213,
-      "estimated_duplicate_headlines": 44,
-      "publishers": 147,
+      "articles": 284,
+      "unique_report_clusters": 239,
+      "estimated_duplicate_headlines": 45,
+      "publishers": 158,
       "early_signal_strength": 61,
-      "evidence_headlines": 60,
-      "general_headlines": 197,
-      "older_than_7_days_on_first_seen": 25,
-      "first_seen_days": 46,
-      "momentum": "FLAT/LOWER",
+      "evidence_headlines": 72,
+      "general_headlines": 212,
+      "older_than_7_days_on_first_seen": 45,
+      "first_seen_days": 45,
+      "momentum": "RISING",
       "flags": {
-        "demand_accel": 2,
-        "physical_shortage": 59,
+        "physical_shortage": 71,
         "price_power": 2,
-        "supply_relief": 2
+        "supply_relief": 2,
+        "demand_accel": 2
       },
       "stories": [
         {
@@ -336,14 +336,14 @@
           "source": "The Sun Malaysia"
         },
         {
-          "headline": "Copper steady as mine supply disruption, tight stocks lend support - Business Recorder",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1g5XzgyZzIyRXpDZE5ZUWdFb2xZc0t4TXZsV29sQ01FLU03WElXTHBYMWVnWEJGOFo4QkxYMDJfdEhkcXMxV2xEam00NGVCNXVpLTk1S2p4MUx6ZUlDSXRtRmlqaFNTNkJ4aURMWksyanRmR2ZiWC13dHhIRmJGSVlQa1hBNER4d3Q0dTJlVGd4S2c3bXNvN3lNYkVpLVN0R3BDU1ZNU3TSAVZBVV95cUxONWZ2bzdTaldVYmp1aXptUlpqT2xFVWIzQk9iN3FPUERGcTNtNm13blhFNHBxWUh6Y09mdElWX3FzOXotQkYwOXVwNzNLa2JFM092dzN4dw?oc=5",
-          "reports": 6,
-          "publishers": 3,
+          "headline": "People need to know they're losing internet and phone in January campaigner says - Devon Live",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmVpTThRcmNmNVJOcFJ1RV92S2xhX3V5MHNzY3kzWVhvemU2bWMwdG0yNnluZGlnZUVfU3cxWUg0YWttSFFaMG5MdnlnbzRWSWhoN2p1a1Y5M1c3aTJlNmxYeXFQLUZYOXZSbXNMWFd1UEdzY0xHeXRoaldqbnpndE9HaGt0VldicTRvWHZQSWRmd9IBkgFBVV95cUxQTmVpTThRcmNmNVJOcFJ1RV92S2xhX3V5MHNzY3kzWVhvemU2bWMwdG0yNnluZGlnZUVfU3cxWUg0YWttSFFaMG5MdnlnbzRWSWhoN2p1a1Y5M1c3aTJlNmxYeXFQLUZYOXZSbXNMWFd1UEdzY0xHeXRoaldqbnpndE9HaGt0VldicTRvWHZQSWRmdw?oc=5",
+          "reports": 4,
+          "publishers": 4,
           "signal_tags": [],
-          "feed_published_at": "2026-10-13T23:31:48+00:00",
-          "first_seen_at": "2026-10-14T13:42:23+00:00",
-          "source": "Business Recorder"
+          "feed_published_at": "2026-11-30T08:15:26+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "Devon Live"
         },
         {
           "headline": "One million at risk as final deadline set for landline switch off - Essex Live",
@@ -366,6 +366,16 @@
           "source": "eNCA"
         },
         {
+          "headline": "Copper steady as mine supply disruption, tight stocks lend support - Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9abUEwdXZwOHhUd1dtekFHTHpQelZhY09NSUFtN0VoNkxBbW9QT3praHVna3Jidi1WMDEwbEp6ZUM5cUVaUE1QY2lUUWRjMS1f0gFWQVVfeXFMTjVmdm83U2pXVWJqdWl6bVJaak9sRVViM0JPYjdxT1BERnEzbTZtd25YRTRwcVlIemNPZnRJVl9xczl6LUJGMDl1cDczS2tiRTNPdnczeHc?oc=5",
+          "reports": 4,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-10-13T23:31:48+00:00",
+          "first_seen_at": "2026-10-15T13:24:22+00:00",
+          "source": "Business Recorder"
+        },
+        {
           "headline": "Suspected copper thieves cause major internet outage in Bay of Islands - RNZ",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORktnNWZGZUdRM0lfSk9SZGhpTDBsNkNKbVVEa3dQUmp3WmsxWm5BWlVmcjBQOG43UTNWZHJYVm41bGJGTVBtQXBkcVFhM1RXSUY4dmpibmQyemcybXlkbHVFOUU1THMweExpSlJUWjhUdUduWTZfRzlTOUo0VjhsSlJIRTJodWtFQzBJVjlSc250YkgtTFRHdjB4MURSUTNnb1NHUk5qaHlTU3FnSVF4dGJ2dlhxMFBlbUphYWhPODI?oc=5",
           "reports": 4,
@@ -376,50 +386,42 @@
           "source": "RNZ"
         },
         {
-          "headline": "BOA prepares for Neds Creek copper drill push - The Australian",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd19HbXJCUGY1UG9EWFIzVnlxWXJzeVJfQWlrQmltTldIaDB1cEhTZjI0VGl4aGRVT2FhN2lyZGM3Z0VOTHNqSnVSbkJOcGR6V3B3OTV2QnViNGE4WlNCVVlld3kybHNQS3V0ZzlhSUhQcTRGNFlocENYekd4WGpoWjNsdVRtLTVjWjNYLXVlbEtlNTBfT1UzeEFES21SUTU2TzhsS0FKR2VhNVBOd0RXZ1ZveFlMT2QzM1dzbGQ2VzZaQmhCOGNiMmFQeGdrN3k1anFaWEFLVjZuOHZDSmc4MnRpd1VjREFkRU9FOGE0Z19QaGFXSi1n?oc=5",
+          "headline": "BHP Shares Rise as Miner Bets Big on Copper Shortage Despite Output Dip - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFlZWjVNUWd4d3VNMGs0RmtUb1lvVmlyWlJQWVBmOWxxOFdzU2M3MEwwaHdsYjZKYjQ4emxWOHFJNUxXdnhjaFh5YUlHdk03QVNNc1RYa19jZkV6cG1zZU9sa0JHUG1GZEVFYVJQclMtaERHeUpvTUtCbHhpTnhBcGZvREd2SURfUXFRWkw4RjBLYnpJcWotZUVNUHhaenY2ZFhfUHZ1NjhiX0F3T0ZHYmh0a3BrWTlka0Q1dHE0eG13NVpzRjc5MTRHZw?oc=5",
           "reports": 2,
           "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-10-23T03:58:07+00:00",
-          "first_seen_at": "2026-10-23T13:24:27+00:00",
-          "source": "The Australian"
-        },
-        {
-          "headline": "Bedfordshire cable theft causes 'extensive' internet disruption - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWlByanpLbHNhSjEyVHJvREZRSTVRMk8yQmp2WkFVTWh4RWhwM1Y5el9JUGFzU3pEVmxVTHNBM0FTZUpJX0hhdE9keGZ5MWZnVnN6VHBiMkhNbC0xWFE?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-06T13:57:04+00:00",
-          "first_seen_at": "2026-11-07T14:53:42+00:00",
-          "source": "BBC"
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-23T13:19:04+00:00",
+          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "source": "Benzinga"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 321,
-      "unique_report_clusters": 275,
-      "estimated_duplicate_headlines": 46,
-      "publishers": 194,
+      "articles": 312,
+      "unique_report_clusters": 267,
+      "estimated_duplicate_headlines": 45,
+      "publishers": 195,
       "early_signal_strength": 65,
-      "evidence_headlines": 77,
-      "general_headlines": 244,
+      "evidence_headlines": 74,
+      "general_headlines": 238,
       "older_than_7_days_on_first_seen": 35,
-      "first_seen_days": 48,
-      "momentum": "RISING",
+      "first_seen_days": 47,
+      "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 68,
-        "lead_time": 8,
+        "physical_shortage": 66,
+        "lead_time": 7,
         "price_power": 1
       },
       "stories": [
         {
           "headline": "Government Separates Shipping Line Release From Customs Clearance to Ease Port Congestion - Modern Ghana",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYkUycVFGYjdRdWRWd0wtSFlTeFFoa003cXpkdk9kTi1zVXFtSUtFNkM1QnZDenA1bXpkRGdaTE5tTzh4cHlCLWEydVQtdXByNEVVTVdmYjNVQjloQUNaeXlOZ9IBXEFVX3lxTE1YSDdiS0hMR2V1V3dfbDE5SVZsLV9IRUhtRzY4czQzTFVkRGhCXzBvakpKek41M2phb1VvbGwtWU1yZ2JkU2ZsMmZYVFNHSUhfblg0YlBJNEtNUklp?oc=5",
-          "reports": 8,
+          "reports": 9,
           "publishers": 4,
           "signal_tags": [],
           "feed_published_at": "2026-11-24T12:00:00+00:00",
