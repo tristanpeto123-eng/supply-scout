@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-02T07:19:49+00:00",
+  "built_at": "2026-12-03T10:13:13+00:00",
   "archive_count": 1500,
   "cluster_count": 1280,
-  "dates_first_seen": 47,
+  "dates_first_seen": 46,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,21 +11,21 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 310,
-      "unique_report_clusters": 284,
+      "articles": 309,
+      "unique_report_clusters": 283,
       "estimated_duplicate_headlines": 26,
-      "publishers": 131,
+      "publishers": 132,
       "early_signal_strength": 60,
-      "evidence_headlines": 176,
+      "evidence_headlines": 175,
       "general_headlines": 134,
-      "older_than_7_days_on_first_seen": 38,
+      "older_than_7_days_on_first_seen": 33,
       "first_seen_days": 46,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 156,
-        "price_power": 15,
+        "physical_shortage": 155,
+        "price_power": 16,
         "lead_time": 14,
-        "supply_relief": 5,
+        "supply_relief": 6,
         "capacity_additions": 1
       },
       "stories": [
@@ -118,16 +118,16 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 297,
-      "unique_report_clusters": 235,
-      "estimated_duplicate_headlines": 62,
-      "publishers": 97,
+      "articles": 320,
+      "unique_report_clusters": 254,
+      "estimated_duplicate_headlines": 66,
+      "publishers": 103,
       "early_signal_strength": 63,
       "evidence_headlines": 12,
-      "general_headlines": 285,
-      "older_than_7_days_on_first_seen": 39,
+      "general_headlines": 308,
+      "older_than_7_days_on_first_seen": 42,
       "first_seen_days": 46,
-      "momentum": "FLAT/LOWER",
+      "momentum": "RISING",
       "flags": {
         "demand_accel": 2,
         "lead_time": 8,
@@ -210,15 +210,15 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 297,
-      "unique_report_clusters": 255,
-      "estimated_duplicate_headlines": 42,
-      "publishers": 133,
+      "articles": 293,
+      "unique_report_clusters": 250,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 131,
       "early_signal_strength": 63,
       "evidence_headlines": 67,
-      "general_headlines": 230,
-      "older_than_7_days_on_first_seen": 32,
-      "first_seen_days": 47,
+      "general_headlines": 226,
+      "older_than_7_days_on_first_seen": 34,
+      "first_seen_days": 46,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 39,
@@ -240,12 +240,24 @@
         {
           "headline": "ElectroIQ Connects Switchgear Demand, Project Tracking and Procurement Intelligence Across Power Infrastructure | ElectroIQ by DataM Intelligence - Thailand Business News",
           "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPM3NuYjliQ3FSbHVVXzBVSjVVSXpzTTBvajdwN1pMYnNmTWQ2eW1KMDgwZVhoYzNXY0FHdHFxZU9aaXhPY0JxUGVrVzFNbnl6ZWdxdkYyYmw3TXJ3dTJLX2NpeGRzdDEzdU1BWmJZN2l1d2tJRjR4Qm1IaXg2UG5YbFkxSTdtZjFqUTlGSFVabmYtZFkzOGgyQnlUeXpGdElQWkVPVVlnU29FdDJXNFFzYkhBRVZtbl9hRG5TeEZxUGk2bW4tQ0JtSzdvNFRCZzlxek9ZN1NmZXZ4NW1DU2xXai1NU1l6VVhDbUdMSklPbjZ3WWh3NV80NGFRcUl6bkdRMllEZ1lZSTd2NkxRZWNBenIwclowMU5m?oc=5",
-          "reports": 3,
-          "publishers": 3,
+          "reports": 4,
+          "publishers": 4,
           "signal_tags": [],
           "feed_published_at": "2026-11-19T10:29:00+00:00",
           "first_seen_at": "2026-11-19T17:21:37+00:00",
           "source": "Thailand Business News"
+        },
+        {
+          "headline": "Shortage of critical gears hits power transmission expansion programme in Madhya Pradesh - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZWhEY2JRNkRHR1VmS2lJdTh5UFRUUUZpa29qTkNSVWZlamM3RktjN0tpS1lMdWkzOV8zckhacVhQRW9PNVRKX2NvZUxQU1ZNZDB6dGJDVmJNblFaN1ZMMzM5Nk8xVnMxc2hTWTMxcHp3RTJGV2NJZkRSLWNuUXlUQWU2M09rdUx0Z0l1Rlp5NG1EM0tFdFc2cndkWlJYN3oxWU9jTFdqVlpLX201QTdDNV9KUks2Qnh0WmFTQWVZZWc4Yml3TUs1TnhFLXlJU1Y3MVozWnZXNHN5MXJVNEVjVjhVYlRZekJJUEFDYdIB7AFBVV95cUxOZWhEY2JRNkRHR1VmS2lJdTh5UFRUUUZpa29qTkNSVWZlamM3RktjN0tpS1lMdWkzOV8zckhacVhQRW9PNVRKX2NvZUxQU1ZNZDB6dGJDVmJNblFaN1ZMMzM5Nk8xVnMxc2hTWTMxcHp3RTJGV2NJZkRSLWNuUXlUQWU2M09rdUx0Z0l1Rlp5NG1EM0tFdFc2cndkWlJYN3oxWU9jTFdqVlpLX201QTdDNV9KUks2Qnh0WmFTQWVZZWc4Yml3TUs1TnhFLXlJU1Y3MVozWnZXNHN5MXJVNEVjVjhVYlRZekJJUEFDYQ?oc=5",
+          "reports": 4,
+          "publishers": 3,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-21T07:43:48+00:00",
+          "first_seen_at": "2026-11-21T16:07:45+00:00",
+          "source": "Deccan Herald"
         },
         {
           "headline": "US grid equipment shortage looms as study warns of higher power bills and more outages - Yahoo",
@@ -268,18 +280,6 @@
           "feed_published_at": "2026-10-27T16:30:00+00:00",
           "first_seen_at": "2026-10-28T15:05:24+00:00",
           "source": "PR Newswire"
-        },
-        {
-          "headline": "Shortage of critical gears hits power transmission expansion programme in Madhya Pradesh - Deccan Herald",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZWhEY2JRNkRHR1VmS2lJdTh5UFRUUUZpa29qTkNSVWZlamM3RktjN0tpS1lMdWkzOV8zckhacVhQRW9PNVRKX2NvZUxQU1ZNZDB6dGJDVmJNblFaN1ZMMzM5Nk8xVnMxc2hTWTMxcHp3RTJGV2NJZkRSLWNuUXlUQWU2M09rdUx0Z0l1Rlp5NG1EM0tFdFc2cndkWlJYN3oxWU9jTFdqVlpLX201QTdDNV9KUks2Qnh0WmFTQWVZZWc4Yml3TUs1TnhFLXlJU1Y3MVozWnZXNHN5MXJVNEVjVjhVYlRZekJJUEFDYdIB7AFBVV95cUxOZWhEY2JRNkRHR1VmS2lJdTh5UFRUUUZpa29qTkNSVWZlamM3RktjN0tpS1lMdWkzOV8zckhacVhQRW9PNVRKX2NvZUxQU1ZNZDB6dGJDVmJNblFaN1ZMMzM5Nk8xVnMxc2hTWTMxcHp3RTJGV2NJZkRSLWNuUXlUQWU2M09rdUx0Z0l1Rlp5NG1EM0tFdFc2cndkWlJYN3oxWU9jTFdqVlpLX201QTdDNV9KUks2Qnh0WmFTQWVZZWc4Yml3TUs1TnhFLXlJU1Y3MVozWnZXNHN5MXJVNEVjVjhVYlRZekJJUEFDYQ?oc=5",
-          "reports": 3,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-21T07:43:48+00:00",
-          "first_seen_at": "2026-11-21T16:07:45+00:00",
-          "source": "Deccan Herald"
         },
         {
           "headline": "Siemens Energy India Reports Over INR 10,000 Crore Revenue in FY2026 - Energetica India Magazine",
@@ -308,18 +308,18 @@
     },
     {
       "theme": "Copper",
-      "articles": 284,
-      "unique_report_clusters": 239,
-      "estimated_duplicate_headlines": 45,
-      "publishers": 158,
+      "articles": 276,
+      "unique_report_clusters": 234,
+      "estimated_duplicate_headlines": 42,
+      "publishers": 155,
       "early_signal_strength": 61,
-      "evidence_headlines": 72,
-      "general_headlines": 212,
-      "older_than_7_days_on_first_seen": 45,
-      "first_seen_days": 45,
+      "evidence_headlines": 69,
+      "general_headlines": 207,
+      "older_than_7_days_on_first_seen": 47,
+      "first_seen_days": 44,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 71,
+        "physical_shortage": 68,
         "price_power": 2,
         "supply_relief": 2,
         "demand_accel": 2
@@ -366,24 +366,16 @@
           "source": "eNCA"
         },
         {
-          "headline": "Copper steady as mine supply disruption, tight stocks lend support - Business Recorder",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9abUEwdXZwOHhUd1dtekFHTHpQelZhY09NSUFtN0VoNkxBbW9QT3praHVna3Jidi1WMDEwbEp6ZUM5cUVaUE1QY2lUUWRjMS1f0gFWQVVfeXFMTjVmdm83U2pXVWJqdWl6bVJaak9sRVViM0JPYjdxT1BERnEzbTZtd25YRTRwcVlIemNPZnRJVl9xczl6LUJGMDl1cDczS2tiRTNPdnczeHc?oc=5",
-          "reports": 4,
+          "headline": "AI boom threatens circuit board crunch rivaling pandemic-era chip shortage - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkxxMTVwWk1QVXRxV1R1SDd1RjVQbFRJa3FYRXMwODV6d2NTc25ZV3Y4MktXMGZDSjZVRXhMcWEzQW5rNGhBcXUzYjJhS3Z5VExuaE9WWTRMNmRfMm0zWUd0REhQSjA0b1pkT2ZWMjl5cmhhRFRMbnRZUW5tc3k1eWxGSk9WQlJYT3ozSGJ6VVQzNG5BSHp2VjctcDJobUFLaTRsN3ZR?oc=5",
+          "reports": 2,
           "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-10-13T23:31:48+00:00",
-          "first_seen_at": "2026-10-15T13:24:22+00:00",
-          "source": "Business Recorder"
-        },
-        {
-          "headline": "Suspected copper thieves cause major internet outage in Bay of Islands - RNZ",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORktnNWZGZUdRM0lfSk9SZGhpTDBsNkNKbVVEa3dQUmp3WmsxWm5BWlVmcjBQOG43UTNWZHJYVm41bGJGTVBtQXBkcVFhM1RXSUY4dmpibmQyemcybXlkbHVFOUU1THMweExpSlJUWjhUdUduWTZfRzlTOUo0VjhsSlJIRTJodWtFQzBJVjlSc250YkgtTFRHdjB4MURSUTNnb1NHUk5qaHlTU3FnSVF4dGJ2dlhxMFBlbUphYWhPODI?oc=5",
-          "reports": 4,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-10-16T03:01:05+00:00",
-          "first_seen_at": "2026-10-16T13:14:22+00:00",
-          "source": "RNZ"
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-20T08:00:00+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "news.lavx.hu"
         },
         {
           "headline": "BHP Shares Rise as Miner Bets Big on Copper Shortage Despite Output Dip - Benzinga",
@@ -396,24 +388,34 @@
           "feed_published_at": "2026-11-23T13:19:04+00:00",
           "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "Benzinga"
+        },
+        {
+          "headline": "BOA prepares for Neds Creek copper drill push - The Australian",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd19HbXJCUGY1UG9EWFIzVnlxWXJzeVJfQWlrQmltTldIaDB1cEhTZjI0VGl4aGRVT2FhN2lyZGM3Z0VOTHNqSnVSbkJOcGR6V3B3OTV2QnViNGE4WlNCVVlld3kybHNQS3V0ZzlhSUhQcTRGNFlocENYekd4WGpoWjNsdVRtLTVjWjNYLXVlbEtlNTBfT1UzeEFES21SUTU2TzhsS0FKR2VhNVBOd0RXZ1ZveFlMT2QzM1dzbGQ2VzZaQmhCOGNiMmFQeGdrN3k1anFaWEFLVjZuOHZDSmc4MnRpd1VjREFkRU9FOGE0Z19QaGFXSi1n?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-10-23T03:58:07+00:00",
+          "first_seen_at": "2026-10-23T13:24:27+00:00",
+          "source": "The Australian"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 312,
-      "unique_report_clusters": 267,
-      "estimated_duplicate_headlines": 45,
-      "publishers": 195,
+      "articles": 302,
+      "unique_report_clusters": 259,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 187,
       "early_signal_strength": 65,
-      "evidence_headlines": 74,
-      "general_headlines": 238,
+      "evidence_headlines": 70,
+      "general_headlines": 232,
       "older_than_7_days_on_first_seen": 35,
-      "first_seen_days": 47,
+      "first_seen_days": 46,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 66,
+        "physical_shortage": 62,
         "lead_time": 7,
         "price_power": 1
       },
@@ -451,16 +453,6 @@
           "source": "Devdiscourse"
         },
         {
-          "headline": "DAT: Truckload rates rise in September as diesel tops $6 a gallon - TheTrucker.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjVsenBRbFJ0NlZQaGFZbnhhQlhxMGN2b3MzLW1PdTl0RlhrME0zVHl4V0ZqSmVKdHRTOVN2WVVYNTVtUWZYZWRodlhQSnVLaUFoSUY5RnNCdjYwUWJlbktoeGZNbm5aQUpPTGlFTnJRVHhzcF9VSkoxZ1dyOEZEblZwT2txYklMWnlYOFozRi1BLWNPdWxwbkRhUnJ6dkNHUnljUl9xNHZDdDBrQXQxUzZEdw?oc=5",
-          "reports": 4,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-10-14T19:12:51+00:00",
-          "first_seen_at": "2026-10-15T13:24:22+00:00",
-          "source": "TheTrucker.com"
-        },
-        {
           "headline": "Importers propose empty container depots to ease port congestion - GhanaWeb",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOURzRGZ0OUJYSk1yUzBQdWs3d2JfYmFOVlk4VUFHbGZTNUhhbFNMajZRd29ER3gxMVVSRWROZGhhTHgxMEd5QUExQ19mOUp4YUxLT1djeG81Um5oTlhiMDJmNC1kOVlLVm12cUcyRno1bU13S29yNlVZb25GaGdOckJYQjZCTkQ4SEx2T2ItUzlXNXdrajFYVkRaY3F5YUF0SXgyMEVJbV8xREhGNkRCLWhrd2lqR2tzb1l6aw?oc=5",
           "reports": 3,
@@ -469,6 +461,18 @@
           "feed_published_at": "2026-11-04T13:12:10+00:00",
           "first_seen_at": "2026-11-04T16:17:38+00:00",
           "source": "GhanaWeb"
+        },
+        {
+          "headline": "Updated Minnesota Truck Parking Study provides new roadmap to address state’s truck parking shortage - BusinessNorth",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnNIel95dUg4dnZMYjh2ZS1MZmhVODBKeXMwZFcxaXVaVFZ6dDRmUW1zYzdoUU53WVhwV3pPTEdyV0xiZmF1N0xSaS1Wb1l6RVNpRU1UU2Q0YktsWGw5b0VDcWdsczZoZGpYcGhMVVVYb01XVUs0THZOYXJ4dTBSdXNlWkoyd1pEUEVCeDVQTjhhcGNveUJkRGJNQWxma0wxMW82XzltNjBVTEFfNXRwSEJ0VTdreEhMQWNWVzFPbWZIUGNoRHhjbnV1eUEyMm15NGNsTUs4MmxDdThFWHNmQlh0WElrdEFXS0Z3c2tyU3dxUHRuajZHTGtka1NZSEd3clVvQ0JwLWdqNFNFbkJaSmpUS1Fkei13SDItNk9oX3Y?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-24T18:32:00+00:00",
+          "first_seen_at": "2026-11-24T19:29:18+00:00",
+          "source": "BusinessNorth"
         },
         {
           "headline": "Return of container shipping to Suez Canal is causing European port congestion and impacting Asia-UK shipments, says Davies Turner - American Journal of Transportation",
