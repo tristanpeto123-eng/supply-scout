@@ -838,8 +838,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-11-28"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-30",
+        "stock_return_pct": -22.27,
+        "benchmark_return_pct": -4.46,
+        "excess_after_cost_pct": -18.41,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-11-30",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -889,8 +895,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-11-28"
+        "status": "RESOLVED",
+        "exit_date": "2026-11-30",
+        "stock_return_pct": -14.03,
+        "benchmark_return_pct": -4.46,
+        "excess_after_cost_pct": -10.16,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-11-30",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
