@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-04T16:58:43+00:00",
+  "built_at": "2026-12-04T18:28:47+00:00",
   "archive_count": 1500,
   "cluster_count": 1287,
   "dates_first_seen": 44,
@@ -413,7 +413,7 @@
       "general_headlines": 245,
       "older_than_7_days_on_first_seen": 37,
       "first_seen_days": 44,
-      "momentum": "RISING",
+      "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 58,
         "lead_time": 7,
