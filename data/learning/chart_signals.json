@@ -3464,7 +3464,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_5_SESSIONS",
-      "completed_sessions": 3,
+      "completed_sessions": 4,
       "initial_check": {
         "sessions": 3,
         "as_of": "2026-12-03",
@@ -3476,7 +3476,7 @@
           "sma200": 783.773141,
           "rsi14": 46.93,
           "atr14_pct": 8.81,
-          "volume_vs_20d": 0.89,
+          "volume_vs_20d": 0.9,
           "relative_strength_20d_pct": -1.05,
           "relative_strength_60d_pct": -21.69,
           "breakout_20d_close": false,
@@ -3561,7 +3561,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_5_SESSIONS",
-      "completed_sessions": 3,
+      "completed_sessions": 4,
       "initial_check": {
         "sessions": 3,
         "as_of": "2026-12-03",
@@ -3658,7 +3658,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
-      "completed_sessions": 1
+      "completed_sessions": 2
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -3729,7 +3729,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
-      "completed_sessions": 1
+      "completed_sessions": 2
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
