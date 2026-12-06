@@ -3473,7 +3473,7 @@
           "close": 761.099976,
           "sma20": 705.135004,
           "sma50": 862.314862,
-          "sma200": 783.773141,
+          "sma200": 783.773138,
           "rsi14": 46.93,
           "atr14_pct": 8.81,
           "volume_vs_20d": 0.9,
@@ -3730,6 +3730,77 @@
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
       "completed_sessions": 2
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Optical networks|LITE|2026-W49",
+    "ticker": "LITE",
+    "theme": "Optical networks",
+    "signal_time": "2026-12-06T17:05:03+00:00",
+    "headline": "Laser Shortage Could Constrain AI Optics Until 2029 - Wisevoter",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoT0h1X3JfZXJIV0w5Rm1EOW5oVkZfM2U5UE1Md1ZHeEZLZXgyMGdUQ21tR2NsSXNmdjBJWnpDQWRRb1pjaHpfNW9VcGNGcUxkbzZxSmhCa0dWTE9RbE8xQkZTMmhfRHFPb1NkbVh5bkZ3QlVDYzJLYWEzczFzZEU?oc=5",
+    "chart_indication": {
+      "status": "MIXED_WATCH",
+      "strength": 3,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-04",
+        "close": 577.869995,
+        "sma20": 558.7005,
+        "sma50": 761.006501,
+        "sma200": 814.492451,
+        "rsi14": 48.07,
+        "atr14_pct": 9.65,
+        "volume_vs_20d": 0.73,
+        "relative_strength_20d_pct": 14.06,
+        "relative_strength_60d_pct": -33.58,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 648.059998,
+        "distance_above_sma20_pct": 3.43,
+        "completed_bars_available": 336
+      },
+      "as_of": "2026-12-04",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-06T18:46:38+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
