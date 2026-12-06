@@ -1605,8 +1605,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-01"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-01",
+        "stock_return_pct": 10.99,
+        "benchmark_return_pct": 3.54,
+        "excess_after_cost_pct": 6.85,
+        "label": "OUTPERFORM",
+        "known_after": "2026-12-01",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1650,8 +1656,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-01"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-01",
+        "stock_return_pct": 6.99,
+        "benchmark_return_pct": 3.54,
+        "excess_after_cost_pct": 2.85,
+        "label": "NEUTRAL",
+        "known_after": "2026-12-01",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1695,8 +1707,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-01"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-01",
+        "stock_return_pct": 9.29,
+        "benchmark_return_pct": 3.54,
+        "excess_after_cost_pct": 5.15,
+        "label": "OUTPERFORM",
+        "known_after": "2026-12-01",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1740,8 +1758,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-01"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-01",
+        "stock_return_pct": 9.03,
+        "benchmark_return_pct": 3.54,
+        "excess_after_cost_pct": 4.89,
+        "label": "NEUTRAL",
+        "known_after": "2026-12-01",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -1977,6 +2001,33 @@
         "target_date": "2027-03-03"
       }
     },
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Optical networks|LITE|2026-W49",
+    "theme": "Optical networks",
+    "ticker": "LITE",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-06T17:05:03+00:00",
+    "snapshot_locked": true,
+    "headline": "Laser Shortage Could Constrain AI Optics Until 2029 - Wisevoter",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoT0h1X3JfZXJIV0w5Rm1EOW5oVkZfM2U5UE1Md1ZHeEZLZXgyMGdUQ21tR2NsSXNmdjBJWnpDQWRRb1pjaHpfNW9VcGNGcUxkbzZxSmhCa0dWTE9RbE8xQkZTMmhfRHFPb1NkbVh5bkZ3QlVDYzJLYWEzczFzZEU?oc=5",
+    "source_domain": "Wisevoter",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 0.99,
+      "prior_excess_30d": 0.140634
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
   }
 ]
