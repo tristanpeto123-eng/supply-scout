@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-05T18:29:30+00:00",
+  "built_at": "2026-12-06T17:05:29+00:00",
   "archive_count": 1500,
-  "cluster_count": 1277,
+  "cluster_count": 1269,
   "dates_first_seen": 43,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,20 +11,20 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 282,
-      "unique_report_clusters": 256,
-      "estimated_duplicate_headlines": 26,
-      "publishers": 127,
+      "articles": 280,
+      "unique_report_clusters": 255,
+      "estimated_duplicate_headlines": 25,
+      "publishers": 123,
       "early_signal_strength": 60,
-      "evidence_headlines": 161,
+      "evidence_headlines": 159,
       "general_headlines": 121,
       "older_than_7_days_on_first_seen": 31,
-      "first_seen_days": 43,
+      "first_seen_days": 42,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 141,
+        "physical_shortage": 138,
         "price_power": 15,
-        "lead_time": 14,
+        "lead_time": 15,
         "supply_relief": 6,
         "capacity_additions": 1
       },
@@ -40,18 +40,6 @@
           "feed_published_at": "2026-10-28T12:11:55+00:00",
           "first_seen_at": "2026-10-28T15:05:24+00:00",
           "source": "Cryptopolitan"
-        },
-        {
-          "headline": "Chinese smartphone makers adopt recycled DRAM chips amid memory shortage - Global Sources",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGZWakx1QTI4TXliZ2JZNDRzWmdzbFhva0FIVkU0OVJua3pXTFVxQU9XbGt5U2NtRTN0X2syOG9aWTNUdEkxWC1kUjc0bTRrREt4X3RDakkySTlpZk13LUNmRGR4SWVBOEpsRU1FTkJ0eHdRT3ZCMEpRYVIzVVZKZnlUcFNsZ3NCbktWV0dYUGh1WVZSX19XN18zeEM5YlhxNUVVMmZQRDBrR0NDT1NVS1ZySE1YNFdDYnN4Tm1ZdUpzTTdhcEsxMnZIYVUzZ3lVeTdDUWVR?oc=5",
-          "reports": 3,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-10-23T02:29:58+00:00",
-          "first_seen_at": "2026-10-23T13:24:27+00:00",
-          "source": "Global Sources"
         },
         {
           "headline": "Citi Says the NAND Shortage Will Last Until 2028. Here’s Why Sandisk Stock Is Still So Cheap. - Barchart.com",
@@ -112,26 +100,38 @@
           "feed_published_at": "2026-10-29T05:17:59+00:00",
           "first_seen_at": "2026-10-29T15:12:54+00:00",
           "source": "WKZO"
+        },
+        {
+          "headline": "The Next AI Chip Shortage May Be the Machines That Make HBM - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdV9xZWZKTTFZMnZDWUJFQ090VEtxOW41am1BVnU4bzhGSGdabmRwQ3NscERsMzVwcENURWxPRzZqQlZQUVRRcHpLSGQ4NHVwRXRJQTU1NXE2SjdVMjBZV25aNFQtZDAwTWNrY3VDT1lXX3pib3RnUUNOc2lQeVlQd2NBSW1xUXZkNnFSRWpRcDM2d2ZtOTZUOUxkSEo3bmNBMnhjN2lB?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-10T15:26:00+00:00",
+          "first_seen_at": "2026-11-10T16:24:53+00:00",
+          "source": "24/7 Wall St."
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 313,
-      "unique_report_clusters": 247,
-      "estimated_duplicate_headlines": 66,
+      "articles": 311,
+      "unique_report_clusters": 240,
+      "estimated_duplicate_headlines": 71,
       "publishers": 100,
       "early_signal_strength": 63,
-      "evidence_headlines": 13,
-      "general_headlines": 300,
-      "older_than_7_days_on_first_seen": 39,
+      "evidence_headlines": 14,
+      "general_headlines": 297,
+      "older_than_7_days_on_first_seen": 36,
       "first_seen_days": 43,
       "momentum": "RISING",
       "flags": {
         "lead_time": 8,
         "capacity_additions": 1,
-        "physical_shortage": 5,
+        "physical_shortage": 6,
         "demand_accel": 1
       },
       "stories": [
@@ -146,6 +146,16 @@
           "source": "Zacks Investment Research"
         },
         {
+          "headline": "Aehr Test Systems surges premarket on first OpenLight Photonics order By Investing.com - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmh4dmpiUElDSFROTXJfUVplZmg4M1R2RE5zZmJpck5QTGxxMHRVT2pLTFFTRW5UdU5rMlY4MzFLVHRmYkpZOEFTeWlHQzBfd3FWUEZDcGFPR25EOUlXN0NfU3ZrekZzYWtxQmtpaGwwUm1wWVZiOEl1WTNhZGhRUnE1U1RHaWFRdGhZNDFmNlZ0T0Q0MVkxSDNXLTJyRGE5RTRNZjY1MENHSDQ5Tk15X290TmR3TTRPQUdoMUhIMExaYnc?oc=5",
+          "reports": 4,
+          "publishers": 4,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-01T14:12:00+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "Investing.com UK"
+        },
+        {
           "headline": "IPG Photonics’s (NASDAQ:IPGP) Q3 sales top estimates - StockStory",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG1Va1ZJbk9zQm5TZDhNMUpvX2VzaV9HaWd2QW0wZDllcUVHdjU5MFowUTBOcmJVSFJZV3VGdzVXYTFyck44d1NRNjFORUwzY3E4eU42aEg3bjBsNWpQVE13cFBWc3g2UjIxVDVqOUpjZ0VtNEJJbTAydk9RczRpYnJsS3RUdFJ1Q3phbXhqR2FMSlRaQkFDYUp6aEZGbllmUFIzWFFRaTBsWDg?oc=5",
           "reports": 4,
@@ -154,6 +164,16 @@
           "feed_published_at": "2026-11-03T13:16:48+00:00",
           "first_seen_at": "2026-11-03T16:13:56+00:00",
           "source": "StockStory"
+        },
+        {
+          "headline": "STMicro to buy Portugal’s PICadvanced to bolster silicon photonics for AI - The Mighty 790 KFGO",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGhTTWNtNnpMQjBORjFOWC1aLVExUFFucVZHU2dFMGFMQ2xzMlFrUGZVMzFOaVl3SkhXdFV6TFdfQVJhdXRQZTFWUGQxeFNZRTYxdTlNLWtXTjhTOFl0RDc4Y2REbUcyOENLbEdPbkhCcE93eGVtRU9fejY4TWFvMlYtclc2Nlo5eWFBWk1fcERwRnFQa1J2d29aY2ZLaU8yTFpj?oc=5",
+          "reports": 4,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-03T07:49:16+00:00",
+          "first_seen_at": "2026-12-03T10:12:39+00:00",
+          "source": "The Mighty 790 KFGO"
         },
         {
           "headline": "AAOI vs. Lumentum: Which Optical Networking Stock Has an Edge Now? - Zacks Investment Research",
@@ -184,45 +204,25 @@
           "feed_published_at": "2026-11-23T13:00:00+00:00",
           "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "Yahoo Finance UK"
-        },
-        {
-          "headline": "Credo's Optical Expansion: Can It Gain Ground Against Rivals? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnl2bURMQ3JfYk1QaGw5NnlKQjgyeEJWOHpKRWZOUDhFbzlncTR0NFRUdzJGRnl2VzFsenJXYkQ1S1FyYTRJR0FEZEFBSi02QlRudUtnU3hzTHhHcUlCSXRCLVZaNkdCcVdVbkZmQ2J0cUVuMU5ienhXdVhEVzRldTVTZmxZbGo2VG9BZG5ybldJTDRMTVFIbUhwbmVHTTE0TnlNWERfcGgyWmVxSWRFaVlZTE9xZw?oc=5",
-          "reports": 3,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-24T12:03:00+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "TradingView"
-        },
-        {
-          "headline": "Silicon Photonics Manufacturing Equipment Industry worth $12.13 billion by 2032 - MarketsandMarkets",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREdNc01RRHNCZGZvdkM2NlFMb0VwbmJ4MnAyaVlOSHgxOEpLejZtU1BwdEZyNnJsQlhtWERVUEhDQ05zMFo5R2t6VzZpTGtrTHMzM1d2bG9WTHZucWg1UU1LN3pCY1hJRS1udFlpblBHUU50dzdNSnliVHB1V29ZdkNGd3NyRFdlTkpmNHpaYUJVQjNkSVUtWA?oc=5",
-          "reports": 3,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-18T11:55:12+00:00",
-          "first_seen_at": "2026-11-19T17:21:37+00:00",
-          "source": "MarketsandMarkets"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Grid equipment",
-      "articles": 297,
-      "unique_report_clusters": 254,
-      "estimated_duplicate_headlines": 43,
-      "publishers": 130,
+      "articles": 294,
+      "unique_report_clusters": 250,
+      "estimated_duplicate_headlines": 44,
+      "publishers": 128,
       "early_signal_strength": 63,
-      "evidence_headlines": 71,
-      "general_headlines": 226,
-      "older_than_7_days_on_first_seen": 32,
+      "evidence_headlines": 70,
+      "general_headlines": 224,
+      "older_than_7_days_on_first_seen": 33,
       "first_seen_days": 43,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 41,
         "lead_time": 30,
+        "physical_shortage": 40,
         "demand_accel": 6,
         "capacity_additions": 1
       },
@@ -308,21 +308,21 @@
     },
     {
       "theme": "Copper",
-      "articles": 291,
-      "unique_report_clusters": 250,
-      "estimated_duplicate_headlines": 41,
-      "publishers": 169,
+      "articles": 301,
+      "unique_report_clusters": 258,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 174,
       "early_signal_strength": 59,
-      "evidence_headlines": 58,
-      "general_headlines": 233,
-      "older_than_7_days_on_first_seen": 56,
+      "evidence_headlines": 56,
+      "general_headlines": 245,
+      "older_than_7_days_on_first_seen": 59,
       "first_seen_days": 41,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 57,
+        "physical_shortage": 55,
         "price_power": 1,
         "supply_relief": 2,
-        "demand_accel": 2
+        "demand_accel": 3
       },
       "stories": [
         {
@@ -338,8 +338,8 @@
         {
           "headline": "People need to know they're losing internet and phone in January campaigner says - Devon Live",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmVpTThRcmNmNVJOcFJ1RV92S2xhX3V5MHNzY3kzWVhvemU2bWMwdG0yNnluZGlnZUVfU3cxWUg0YWttSFFaMG5MdnlnbzRWSWhoN2p1a1Y5M1c3aTJlNmxYeXFQLUZYOXZSbXNMWFd1UEdzY0xHeXRoaldqbnpndE9HaGt0VldicTRvWHZQSWRmd9IBkgFBVV95cUxQTmVpTThRcmNmNVJOcFJ1RV92S2xhX3V5MHNzY3kzWVhvemU2bWMwdG0yNnluZGlnZUVfU3cxWUg0YWttSFFaMG5MdnlnbzRWSWhoN2p1a1Y5M1c3aTJlNmxYeXFQLUZYOXZSbXNMWFd1UEdzY0xHeXRoaldqbnpndE9HaGt0VldicTRvWHZQSWRmdw?oc=5",
-          "reports": 5,
-          "publishers": 5,
+          "reports": 6,
+          "publishers": 6,
           "signal_tags": [],
           "feed_published_at": "2026-11-30T08:15:26+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
@@ -366,16 +366,6 @@
           "source": "Essex Live"
         },
         {
-          "headline": "Why Chile's copper output is sinking despite booming demand - eNCA",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0JMMk44U09QZWt5emlYWVE2S01YYlBQdTVHOS1xNFFvSjE3N3VFcEtjX19wN0Z4RnhBNExEOWF5cWsxREtPZGhRUV8wQnhPYXptbWJDWk9BXzFHd2RDcDJNMEZBWnphbUx4WDJxVzVFcVk3OVh4Y3hIX2d5LTNTX3dfaDBGMU12MExpQQ?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-10-22T08:34:29+00:00",
-          "first_seen_at": "2026-10-22T13:46:30+00:00",
-          "source": "eNCA"
-        },
-        {
           "headline": "AI boom threatens circuit board crunch rivaling pandemic-era chip shortage - news.lavx.hu",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkxxMTVwWk1QVXRxV1R1SDd1RjVQbFRJa3FYRXMwODV6d2NTc25ZV3Y4MktXMGZDSjZVRXhMcWEzQW5rNGhBcXUzYjJhS3Z5VExuaE9WWTRMNmRfMm0zWUd0REhQSjA0b1pkT2ZWMjl5cmhhRFRMbnRZUW5tc3k1eWxGSk9WQlJYT3ozSGJ6VVQzNG5BSHp2VjctcDJobUFLaTRsN3ZR?oc=5",
           "reports": 2,
@@ -398,24 +388,34 @@
           "feed_published_at": "2026-11-23T13:19:04+00:00",
           "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "Benzinga"
+        },
+        {
+          "headline": "BOA prepares for Neds Creek copper drill push - The Australian",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd19HbXJCUGY1UG9EWFIzVnlxWXJzeVJfQWlrQmltTldIaDB1cEhTZjI0VGl4aGRVT2FhN2lyZGM3Z0VOTHNqSnVSbkJOcGR6V3B3OTV2QnViNGE4WlNCVVlld3kybHNQS3V0ZzlhSUhQcTRGNFlocENYekd4WGpoWjNsdVRtLTVjWjNYLXVlbEtlNTBfT1UzeEFES21SUTU2TzhsS0FKR2VhNVBOd0RXZ1ZveFlMT2QzM1dzbGQ2VzZaQmhCOGNiMmFQeGdrN3k1anFaWEFLVjZuOHZDSmc4MnRpd1VjREFkRU9FOGE0Z19QaGFXSi1n?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-10-23T03:58:07+00:00",
+          "first_seen_at": "2026-10-23T13:24:27+00:00",
+          "source": "The Australian"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 317,
-      "unique_report_clusters": 270,
-      "estimated_duplicate_headlines": 47,
-      "publishers": 192,
+      "articles": 314,
+      "unique_report_clusters": 266,
+      "estimated_duplicate_headlines": 48,
+      "publishers": 189,
       "early_signal_strength": 65,
-      "evidence_headlines": 66,
-      "general_headlines": 251,
-      "older_than_7_days_on_first_seen": 40,
+      "evidence_headlines": 61,
+      "general_headlines": 253,
+      "older_than_7_days_on_first_seen": 37,
       "first_seen_days": 43,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 58,
+        "physical_shortage": 53,
         "lead_time": 7,
         "price_power": 1
       },
