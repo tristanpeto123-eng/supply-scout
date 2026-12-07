@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-06T18:46:38+00:00",
+  "last_attempt_at": "2026-12-07T23:53:13+00:00",
   "market_data_errors": [],
   "symbols_with_ohlcv": [
     "ACWI",
@@ -9,18 +9,18 @@
     "MU",
     "ZIM"
   ],
-  "tracked_events": 39,
+  "tracked_events": 42,
   "indications": {
     "TECHNICAL_INDICATION": 5,
-    "POSSIBLY_PRICED_IN": 0,
-    "MIXED_WATCH": 10,
+    "POSSIBLY_PRICED_IN": 1,
+    "MIXED_WATCH": 12,
     "WEAK_CHART": 24,
     "INSUFFICIENT_CHART_DATA": 0
   },
   "confirmation_status": {
     "CONFIRMED": 0,
     "NOT_CONFIRMED": 34,
-    "PENDING_3_SESSIONS": 3,
+    "PENDING_3_SESSIONS": 6,
     "PENDING_5_SESSIONS": 2,
     "MISSING_OHLCV": 0
   },
