@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-06T18:19:58+00:00",
+  "built_at": "2026-12-07T21:51:13+00:00",
   "archive_count": 1500,
-  "cluster_count": 1269,
-  "dates_first_seen": 43,
+  "cluster_count": 1277,
+  "dates_first_seen": 42,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,19 +11,19 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 280,
-      "unique_report_clusters": 255,
-      "estimated_duplicate_headlines": 25,
-      "publishers": 123,
+      "articles": 275,
+      "unique_report_clusters": 252,
+      "estimated_duplicate_headlines": 23,
+      "publishers": 122,
       "early_signal_strength": 60,
-      "evidence_headlines": 159,
-      "general_headlines": 121,
-      "older_than_7_days_on_first_seen": 31,
-      "first_seen_days": 42,
+      "evidence_headlines": 158,
+      "general_headlines": 117,
+      "older_than_7_days_on_first_seen": 29,
+      "first_seen_days": 41,
       "momentum": "FLAT/LOWER",
       "flags": {
+        "price_power": 13,
         "physical_shortage": 138,
-        "price_power": 15,
         "lead_time": 15,
         "supply_relief": 6,
         "capacity_additions": 1
@@ -118,15 +118,15 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 311,
-      "unique_report_clusters": 240,
-      "estimated_duplicate_headlines": 71,
-      "publishers": 100,
+      "articles": 317,
+      "unique_report_clusters": 249,
+      "estimated_duplicate_headlines": 68,
+      "publishers": 106,
       "early_signal_strength": 63,
       "evidence_headlines": 14,
-      "general_headlines": 297,
+      "general_headlines": 303,
       "older_than_7_days_on_first_seen": 36,
-      "first_seen_days": 43,
+      "first_seen_days": 42,
       "momentum": "RISING",
       "flags": {
         "lead_time": 8,
@@ -136,14 +136,14 @@
       },
       "stories": [
         {
-          "headline": "Ciena vs. Nokia: Which Optical Networking Stock is the Better Buy? - Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGNVNFN6TzE3U2o2b29UNHdjY21menhRdklsTWltdTA0eGx2SVVpb29uU2JrcEU5YlllSF8zNVVDNG9ZX2RXaERTa0Z1TlZ4RkgyQXFWWkVwNGhUcHduc215TVdVbzBtMGdMVEZXQTRUZmZIdXhOVU1wOU5XcXBuQmlraXA4ekpYN1pBelJiQTBQSFd2Q3huaFRkVUhtZHV1cVJZTVRjVQ?oc=5",
-          "reports": 7,
+          "headline": "STMicro to buy Portugal’s PICadvanced to bolster silicon photonics for AI - The Mighty 790 KFGO",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGhTTWNtNnpMQjBORjFOWC1aLVExUFFucVZHU2dFMGFMQ2xzMlFrUGZVMzFOaVl3SkhXdFV6TFdfQVJhdXRQZTFWUGQxeFNZRTYxdTlNLWtXTjhTOFl0RDc4Y2REbUcyOENLbEdPbkhCcE93eGVtRU9fejY4TWFvMlYtclc2Nlo5eWFBWk1fcERwRnFQa1J2d29aY2ZLaU8yTFpj?oc=5",
+          "reports": 5,
           "publishers": 4,
           "signal_tags": [],
-          "feed_published_at": "2026-10-23T12:19:07+00:00",
-          "first_seen_at": "2026-10-23T13:24:27+00:00",
-          "source": "Zacks Investment Research"
+          "feed_published_at": "2026-12-03T07:49:16+00:00",
+          "first_seen_at": "2026-12-03T10:12:39+00:00",
+          "source": "The Mighty 790 KFGO"
         },
         {
           "headline": "Aehr Test Systems surges premarket on first OpenLight Photonics order By Investing.com - Investing.com UK",
@@ -166,14 +166,14 @@
           "source": "StockStory"
         },
         {
-          "headline": "STMicro to buy Portugal’s PICadvanced to bolster silicon photonics for AI - The Mighty 790 KFGO",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGhTTWNtNnpMQjBORjFOWC1aLVExUFFucVZHU2dFMGFMQ2xzMlFrUGZVMzFOaVl3SkhXdFV6TFdfQVJhdXRQZTFWUGQxeFNZRTYxdTlNLWtXTjhTOFl0RDc4Y2REbUcyOENLbEdPbkhCcE93eGVtRU9fejY4TWFvMlYtclc2Nlo5eWFBWk1fcERwRnFQa1J2d29aY2ZLaU8yTFpj?oc=5",
+          "headline": "Ciena vs. Cisco: Which Optical Networking Stock is the Better Buy? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTR2eTFGTldYS2dZRVd4R3hxeVZPRnN4ZzdfdzljZDhCcF8zeGt1djBoMnE2N2FtRW9RVDJoQnV5OFotdzRESnN3Z01BeHl1YVZqZ1ZaRUk2UU0ySzVrcUhYTjBvaXpTLXYtSzFiRU1odzNaUGVab2o4eENBOGJzOTduNXVueGpES216UmxuanFFUGMxbXBmLUpQa3BqemVKd0dnSlFfN1pMcG1qNThlSXZ4VG8wR0ZkS3A4?oc=5",
           "reports": 4,
           "publishers": 3,
           "signal_tags": [],
-          "feed_published_at": "2026-12-03T07:49:16+00:00",
-          "first_seen_at": "2026-12-03T10:12:39+00:00",
-          "source": "The Mighty 790 KFGO"
+          "feed_published_at": "2026-11-23T13:03:00+00:00",
+          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "source": "TradingView"
         },
         {
           "headline": "AAOI vs. Lumentum: Which Optical Networking Stock Has an Edge Now? - Zacks Investment Research",
@@ -196,34 +196,34 @@
           "source": "Yahoo Finance Australia"
         },
         {
-          "headline": "Oasis Deploys iPronics ONE to Deliver Optical Bandwidth-on-Demand Across Dark Fiber Networks - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnhiUHJzamFmT01ObmhDdHpkSHB0WWRqTTlNekhockZ4bnItbFNWazNFSk5ZYUpqMS0xQlR1eE83b3FPUmJMczNiaURfSGhLN3hYNWlBd3Y3OXJCMDJTd2JkcWNCNnQyWk1UZ3QwVnpCUWVqLWE5RkM2RmczVFJJZl9DX2Q5cS1aRlRN?oc=5",
+          "headline": "Marvell forecasts quarterly revenue largely above estimates - 1470 & 100.3 WMBD",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVdiTm5YSVAtbmRTTS1MNlR4b0V3dmY3UWVFZlN1TTBsUzA0NWpBWDZtWVo2a1Z0UXNXa1ZjZEpXX1ZueElDY2l2bFp2N3N5YVh5Umx6YkdydG5UUnNlN0d2dW4zY0JoeUgzc0dBVmVjU29WRG15VzUyTUhqcjFyM2JfMVpUcTUtZDNYbHh6SEdLUFdRam5zOA?oc=5",
           "reports": 3,
           "publishers": 3,
           "signal_tags": [],
-          "feed_published_at": "2026-11-23T13:00:00+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
-          "source": "Yahoo Finance UK"
+          "feed_published_at": "2026-12-01T21:46:56+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "1470 & 100.3 WMBD"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Grid equipment",
-      "articles": 294,
-      "unique_report_clusters": 250,
-      "estimated_duplicate_headlines": 44,
-      "publishers": 128,
+      "articles": 299,
+      "unique_report_clusters": 256,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 134,
       "early_signal_strength": 63,
       "evidence_headlines": 70,
-      "general_headlines": 224,
-      "older_than_7_days_on_first_seen": 33,
-      "first_seen_days": 43,
+      "general_headlines": 229,
+      "older_than_7_days_on_first_seen": 34,
+      "first_seen_days": 42,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 30,
-        "physical_shortage": 40,
+        "physical_shortage": 41,
         "demand_accel": 6,
+        "lead_time": 29,
         "capacity_additions": 1
       },
       "stories": [
@@ -260,6 +260,18 @@
           "source": "Deccan Herald"
         },
         {
+          "headline": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJyeURLbjZZUmRRUmtoTTMySlMzZUpzTGoyRWFuaFgtVFhKcHBmVG5SOHVkazhFYzBJZF9rLTJpdnYtZGR6RG0wWXhOUkJ5R1BkeE5qYzVJOHlWSnVVZ0lJRlM1aVBtZmZFRFBzMUhnYTB2LUVVamdQOURDQWNjOHRNRVM5Z3hiOGllbUVIb2Yzc3h1UkFJT3NPT24wWVJXdkthNTROU1RGWl9oMVNENWZUTEVwanBRazRtcnFlOUlGd2NnbEVYbjNOR2ZZVERrdHFSdUZlbFRhWFFKcElxTDVFcVp2cm9Kc2dMQkpYOGJGT3h1blE5bU93b3JDOU0?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-12-04T15:30:00+00:00",
+          "first_seen_at": "2026-12-04T16:58:16+00:00",
+          "source": "PR Newswire"
+        },
+        {
           "headline": "US grid equipment shortage looms as study warns of higher power bills and more outages - Yahoo",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhpUHNmRzRraVpQc0FRbkRpb2NMMnZPa0pqaWg3dnlQZGhkSnpnWEhDZVlOQnhfNnNWNnRjSlNMeWVkQWltMWZZdnZzalZhMWdSVm9leWpSV1MzQjdjYVZrQThjaEtzVkdRZmQ0YmJNSmZoVXRnWXNGSjhzU09zNzVKa3p3U2ZlNDZxVHd2NA?oc=5",
           "reports": 3,
@@ -290,36 +302,24 @@
           "feed_published_at": "2026-11-26T08:52:57+00:00",
           "first_seen_at": "2026-11-26T18:24:13+00:00",
           "source": "Energetica India Magazine"
-        },
-        {
-          "headline": "Cuba resumes transformer production after overcoming a shortage of an essential component - CiberCuba",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmJTeGFoNkFNSUluaUVKNENEU2RtT0FEeS1seVNiY3c2UFU0bnN4TlRqd3k4RHhJbUt4WVI3bmFpVG9fQ1I2TVNNLUxlbWdVX0RDZGJKeXNUdjk3REx3WXpTOHMxbGl5NWJuVjdLU3hkNTJwcFNKb0FQNEVZY3V6cGFVNUhVN3hLbzBnSmFudjZhOGY2eFpLSGhlMlpPZlNLQ281Q3RYNFREVFBfLXVETE9BR29aOGRDM0E?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-23T19:26:25+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
-          "source": "CiberCuba"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Copper",
-      "articles": 301,
-      "unique_report_clusters": 258,
-      "estimated_duplicate_headlines": 43,
-      "publishers": 174,
+      "articles": 294,
+      "unique_report_clusters": 253,
+      "estimated_duplicate_headlines": 41,
+      "publishers": 170,
       "early_signal_strength": 59,
-      "evidence_headlines": 56,
-      "general_headlines": 245,
+      "evidence_headlines": 54,
+      "general_headlines": 240,
       "older_than_7_days_on_first_seen": 59,
-      "first_seen_days": 41,
+      "first_seen_days": 40,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 55,
+        "physical_shortage": 53,
         "price_power": 1,
         "supply_relief": 2,
         "demand_accel": 3
@@ -390,32 +390,32 @@
           "source": "Benzinga"
         },
         {
-          "headline": "BOA prepares for Neds Creek copper drill push - The Australian",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd19HbXJCUGY1UG9EWFIzVnlxWXJzeVJfQWlrQmltTldIaDB1cEhTZjI0VGl4aGRVT2FhN2lyZGM3Z0VOTHNqSnVSbkJOcGR6V3B3OTV2QnViNGE4WlNCVVlld3kybHNQS3V0ZzlhSUhQcTRGNFlocENYekd4WGpoWjNsdVRtLTVjWjNYLXVlbEtlNTBfT1UzeEFES21SUTU2TzhsS0FKR2VhNVBOd0RXZ1ZveFlMT2QzM1dzbGQ2VzZaQmhCOGNiMmFQeGdrN3k1anFaWEFLVjZuOHZDSmc4MnRpd1VjREFkRU9FOGE0Z19QaGFXSi1n?oc=5",
+          "headline": "Bedfordshire cable theft causes 'extensive' internet disruption - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWlByanpLbHNhSjEyVHJvREZRSTVRMk8yQmp2WkFVTWh4RWhwM1Y5el9JUGFzU3pEVmxVTHNBM0FTZUpJX0hhdE9keGZ5MWZnVnN6VHBiMkhNbC0xWFE?oc=5",
           "reports": 2,
           "publishers": 2,
           "signal_tags": [],
-          "feed_published_at": "2026-10-23T03:58:07+00:00",
-          "first_seen_at": "2026-10-23T13:24:27+00:00",
-          "source": "The Australian"
+          "feed_published_at": "2026-11-06T13:57:04+00:00",
+          "first_seen_at": "2026-11-07T14:53:42+00:00",
+          "source": "BBC"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 314,
-      "unique_report_clusters": 266,
+      "articles": 315,
+      "unique_report_clusters": 267,
       "estimated_duplicate_headlines": 48,
-      "publishers": 189,
+      "publishers": 190,
       "early_signal_strength": 65,
-      "evidence_headlines": 61,
-      "general_headlines": 253,
-      "older_than_7_days_on_first_seen": 37,
-      "first_seen_days": 43,
+      "evidence_headlines": 58,
+      "general_headlines": 257,
+      "older_than_7_days_on_first_seen": 39,
+      "first_seen_days": 42,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 53,
+        "physical_shortage": 50,
         "lead_time": 7,
         "price_power": 1
       },
