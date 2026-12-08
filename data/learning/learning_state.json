@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-07T23:24:49+00:00",
+  "built_at": "2026-12-08T20:23:16+00:00",
   "archive_count": 1500,
-  "cluster_count": 1277,
-  "dates_first_seen": 42,
+  "cluster_count": 1275,
+  "dates_first_seen": 41,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,19 +11,19 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 275,
-      "unique_report_clusters": 252,
+      "articles": 277,
+      "unique_report_clusters": 254,
       "estimated_duplicate_headlines": 23,
-      "publishers": 122,
+      "publishers": 124,
       "early_signal_strength": 60,
       "evidence_headlines": 158,
-      "general_headlines": 117,
-      "older_than_7_days_on_first_seen": 29,
-      "first_seen_days": 41,
+      "general_headlines": 119,
+      "older_than_7_days_on_first_seen": 31,
+      "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "price_power": 13,
-        "physical_shortage": 138,
+        "physical_shortage": 139,
+        "price_power": 12,
         "lead_time": 15,
         "supply_relief": 6,
         "capacity_additions": 1
@@ -118,20 +118,20 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 317,
-      "unique_report_clusters": 249,
-      "estimated_duplicate_headlines": 68,
-      "publishers": 106,
+      "articles": 313,
+      "unique_report_clusters": 246,
+      "estimated_duplicate_headlines": 67,
+      "publishers": 101,
       "early_signal_strength": 63,
       "evidence_headlines": 14,
-      "general_headlines": 303,
-      "older_than_7_days_on_first_seen": 36,
-      "first_seen_days": 42,
+      "general_headlines": 299,
+      "older_than_7_days_on_first_seen": 35,
+      "first_seen_days": 40,
       "momentum": "RISING",
       "flags": {
-        "lead_time": 8,
         "capacity_additions": 1,
-        "physical_shortage": 6,
+        "lead_time": 7,
+        "physical_shortage": 7,
         "demand_accel": 1
       },
       "stories": [
@@ -210,18 +210,18 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 299,
-      "unique_report_clusters": 256,
+      "articles": 296,
+      "unique_report_clusters": 253,
       "estimated_duplicate_headlines": 43,
       "publishers": 134,
       "early_signal_strength": 63,
-      "evidence_headlines": 70,
-      "general_headlines": 229,
+      "evidence_headlines": 71,
+      "general_headlines": 225,
       "older_than_7_days_on_first_seen": 34,
-      "first_seen_days": 42,
+      "first_seen_days": 41,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 41,
+        "physical_shortage": 42,
         "demand_accel": 6,
         "lead_time": 29,
         "capacity_additions": 1
@@ -308,18 +308,18 @@
     },
     {
       "theme": "Copper",
-      "articles": 294,
-      "unique_report_clusters": 253,
-      "estimated_duplicate_headlines": 41,
-      "publishers": 170,
+      "articles": 301,
+      "unique_report_clusters": 259,
+      "estimated_duplicate_headlines": 42,
+      "publishers": 174,
       "early_signal_strength": 59,
-      "evidence_headlines": 54,
-      "general_headlines": 240,
+      "evidence_headlines": 57,
+      "general_headlines": 244,
       "older_than_7_days_on_first_seen": 59,
-      "first_seen_days": 40,
+      "first_seen_days": 39,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 53,
+        "physical_shortage": 56,
         "price_power": 1,
         "supply_relief": 2,
         "demand_accel": 3
@@ -404,18 +404,18 @@
     },
     {
       "theme": "Shipping",
-      "articles": 315,
-      "unique_report_clusters": 267,
-      "estimated_duplicate_headlines": 48,
-      "publishers": 190,
+      "articles": 313,
+      "unique_report_clusters": 263,
+      "estimated_duplicate_headlines": 50,
+      "publishers": 186,
       "early_signal_strength": 65,
-      "evidence_headlines": 58,
+      "evidence_headlines": 56,
       "general_headlines": 257,
       "older_than_7_days_on_first_seen": 39,
-      "first_seen_days": 42,
+      "first_seen_days": 41,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 50,
+        "physical_shortage": 48,
         "lead_time": 7,
         "price_power": 1
       },
@@ -475,6 +475,16 @@
           "source": "BusinessNorth"
         },
         {
+          "headline": "Retailers face Christmas stock delays amid Durban port congestion - Pretoria News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTZTOGUwMWhEZkhvbWk0WTJkRzh6eVFxRG84cGFxQWZjY0ppdk8wdlRPcFZNdmlCM2FpV1lnNWNsbFd6VVRiczQyZS1lMC1MRWgyUGlBSE1SVmQyYl9wa0thNHZmejJGdHhBcFc2Y0VwWV9NSVFMaUpiYkFwbnlSSzA0RDlwN1FxVGZXTlNydGZ0MEtCcTJieWU2emh3M0NKaE1GYU5acnBIY3gwUk15eXJ1ZXQ3VnVHbUE?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-02T07:37:29+00:00",
+          "first_seen_at": "2026-12-04T16:58:16+00:00",
+          "source": "Pretoria News"
+        },
+        {
           "headline": "Return of container shipping to Suez Canal is causing European port congestion and impacting Asia-UK shipments, says Davies Turner - American Journal of Transportation",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbHhKcEsyRGZEeEVCTFg3eTRudjZzVjRGa3hrWkQ2UE5ZR093NTF3aHNLYzc5V3hxZzl3RHJVRlJFU1VYbURkRVRvZFJWdVljaE1yd1BLQjFvcGpXS1dKa0pxc1YzQ3kyQXNXN3FEd1FPVjJPRGNuNldGNGNLN0JwVktxaUQwQTNjb1hyZHh4V0NRMXJpZTlfaXRiczc2UVl3MlQtUGIzZkx4b1BheDBYdDlKRWpXZlBDbkJ0Wl9iUWl5OWNJRG9telZ6SkZqdUpyRm51R2t3ODJCSWdpdHRDUVE2RGQ2XzF3Y213?oc=5",
           "reports": 3,
@@ -483,16 +493,6 @@
           "feed_published_at": "2026-11-25T16:14:00+00:00",
           "first_seen_at": "2026-11-25T18:38:22+00:00",
           "source": "American Journal of Transportation"
-        },
-        {
-          "headline": "Durban port congestion threatens Western Cape fruit exports, with R20,000 extra cost per container - Cape Times",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11ZW5aVkx2VzJGUzZHaVdoNklwWlRhUFBMQW5PMGxoMnl6U3o3cHJXUzlVbzBTSGh0N0xoVW9xclkwbDNqNk12SW8wWE0zRnpTaUVZMFJjVE42R1JFQ3BYUA?oc=5",
-          "reports": 3,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-24T14:00:45+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "Cape Times"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
