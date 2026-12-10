@@ -1180,8 +1180,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-12-04"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-04",
+        "stock_return_pct": -14.87,
+        "benchmark_return_pct": -4.17,
+        "excess_after_cost_pct": -11.3,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-12-04",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -1833,8 +1839,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-04"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-04",
+        "stock_return_pct": 12.03,
+        "benchmark_return_pct": 1.02,
+        "excess_after_cost_pct": 10.41,
+        "label": "OUTPERFORM",
+        "known_after": "2026-12-04",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -2227,6 +2239,51 @@
       "publisher_count": 1,
       "publication_lag": 1.3,
       "prior_excess_30d": -0.1001
+    },
+    "market": {
+      "status": "TRACKING",
+      "entry_date": "2026-12-09",
+      "price_source": "Yahoo Finance via yfinance",
+      "price_basis": "split/dividend adjusted Open and Close",
+      "benchmark": "ACWI",
+      "round_trip_cost": 0.006
+    },
+    "outcomes": {
+      "7": {
+        "status": "PENDING",
+        "target_date": "2026-12-16"
+      },
+      "30": {
+        "status": "PENDING",
+        "target_date": "2027-01-08"
+      },
+      "90": {
+        "status": "PENDING",
+        "target_date": "2027-03-09"
+      }
+    },
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Optical networks|LITE|2026-W50",
+    "theme": "Optical networks",
+    "ticker": "LITE",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-09T23:25:55+00:00",
+    "snapshot_locked": true,
+    "headline": "Laser shortage slows optical transceivers until 2029 - Foro3D",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzNNak5xV0VOWHBzSVhYRUY5VHl5V250aHZMaGFIMkJjUDVIWmtaMUJVSlVSdW1peTVmYm8xM1ZOUnJpYWhCcVdzNXg1NkdpUTNUTF91Z01wR29jbGJkbDlUTy15ZGZMMDl5d0dVOGgyYWVST1cxY2N2NUlLdkM5dGtLSGltaW9CYzFBcUpvdmFrVmstdDNPRTRWQS0wVkROTldmVFdB?oc=5",
+    "source_domain": "Foro3D",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 1.17,
+      "prior_excess_30d": 0.045616
     },
     "market": {
       "status": "WAITING_FOR_NEXT_TRADING_SESSION"
