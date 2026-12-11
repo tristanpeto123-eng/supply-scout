@@ -1,725 +1,5 @@
 [
   {
-    "theme": "Shipping",
-    "headline": "LG Electronics sees freight pressure ease from November despite Middle East war - Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByc21pODR3a2hTQktyQU1mOUhYZjNCU0RvSVFuS25pcDIxZjNJSnNiQjVucml0Z0xhd0Z4NFFaVnNDUWVqcFhENER6SkVwb2lLY0ZEU0tQc0Qzb283WE50QjBDQ2swVVNvbmNXVzA4cGRrMi1ISUJjRGZn0gGOAUFVX3lxTE1LY0hWMGowS1lJV2hiU3J4TXZNcHc0am96eW1VeWZ5VDdtNklqVGFXZDZLci1KTDFmOHBPMFRtakZLbVhiUFpPVUNyWl93UDVhX3Q0QXhmWVlZa1hxUjYySG5IRnhVV2FRb1hNVU5kcERBZXRONXhhRlFsbXFlVm9XTTZFbU9OVWo5cV9vYVE?oc=5",
-    "domain": "Chosunbiz",
-    "source_domain": "biz.chosun.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-28T15:05:24+00:00",
-    "feed_publication_at": "2026-10-28T08:16:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Shipping",
-    "headline": "Europe takes on Egypt’s Suez Canal model with an $8.5 billion waterway stretching 107 kilometres across France, Belgium and the Netherlands - CediRates",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOT3ZlTURPbW9QRmtHUWh4SGVPMGtmUXVmNzhCWEZnZ0hVT2Zoc2t1SXZYYlRxSkdRZktwMHlVal9BX0RSdUVyTnNOdHROX0lVdm1pY0FObEF6cXFBQzJVSEdqRFZxS1FWeGoxeVZsMFE3cDQ1czRVSVBRVWJqY1d5UTZpSU5Sb3BsY2VEMXNlRVoyQ3lNcllSd1JoX1hSSzhXWlhvUDdpYXNsZVhfb3BDM2o3cmVLOFJ2dHJsVnRLRTF1Z2VJVG5OS1B5dk1SWjJFTVlCWnl5SW00X1VlMm1SY2VLT2FfWEZfckpnNGYtbXRvcU1fMGZJ?oc=5",
-    "domain": "CediRates",
-    "source_domain": "cedirates.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-28T15:05:24+00:00",
-    "feed_publication_at": "2026-10-27T20:59:06+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Shipping",
-    "headline": "Government extends RELIEF scheme as low-margin exports struggle amid West Asia crisis - The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEF1WHh1TnNUbVZPWGpkMUxDTDhIMGJjbXZwbjZPdVRuTjRwY1Yxa1FDMXppSWR3YkRyZWFHZHdnUXpNalc0ZnRRYTBFTG9CcXhNeS1GNHRfSUx1N05zUHZqQ3AyTTlVZDZIeXpxcnJXZkZ4Q2h5ekQtTVRONEJnbVJOYUI1T25uT1lKVE02WnBLLWRqclZCcllwZG10VThvTnNveVI2a9IBrgFBVV95cUxQc3RSM1FtdHNlNkhFS3JraUlJQ1FySWwtNlZnOGhWVUFwYThuaUdtbFBseVo5bmY3czFlczY3V0pPV0w5cDRhWGx6WDhiOWFWMFVKM19MTVVoRlFOTEtaZkNZNUc5RUlUWjN6NklLVnZIdS1QQU40Uk41MDFCc2ZUNi0yQjZLSWNzMVphUWhiT1J0MzdtX3ZxalR1VlFyTXV5MUQwSU9tSlJkcHVpNFE?oc=5",
-    "domain": "The Indian Express",
-    "source_domain": "indianexpress.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-28T15:05:24+00:00",
-    "feed_publication_at": "2026-10-26T14:47:09+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "SK Hynix: The memory shortage will continue through 2030 - www.thestack.technology",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNXBDcGZLeWRDejNTcmVjVlhDMGE5bF9yRC02Y0RPZUlfLW9CTFh0MWpzR2NRUGlLVTgwZTJhUTZoRWlMZGYyRnhDaDZXcjhwdmtQZTJETWlzMHhVR3E2aW1mY1pDN0l5eUpFU2dDbVE2dnhlRmE0U2I3R21GVGpqY0FSa09sQlZHR1FIYVR1UGRSUQ?oc=5",
-    "domain": "www.thestack.technology",
-    "source_domain": "www.thestack.technology",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T17:47:58+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Citi Says the NAND Shortage Will Last Until 2028. Here’s Why Sandisk Stock Is Still So Cheap. - Barchart.com",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzRsUENfQWdQbWZzbnNUX1JKWmdja2FJaE9SdFlvWW1WYXM1TGRSQmVvMnJvYzZSdUV1ZF9NQkxicnlnanpXRXAtTmk4anEtS25pRXlwY1FoY2N0YXVwOVRyWng1SVJvaHdFazNDLVNFMEpCcV90VzlrdjlUVUZrZDQ1OEpETzBmWjNRWFFnUmZEWTY0UnRRNFI0YVVnZVB0cVBfYm9QTGFHX212MjBhQXBhWkc2eFFOUE1ndm9yS1lld2hXVERpNHk4ODJBaVE?oc=5",
-    "domain": "Barchart.com",
-    "source_domain": "www.barchart.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T13:09:48+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Dell CEO Says the Memory Shortage Will Get Worse in 2027 - TechPowerUp",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa19mVERNNnl4TTc1SHcyemkwRVpMRzZUcUN0Vk8wM21JZTdvMWoxVnVHbWxlLVFYTnY5YzlwTEozTERvZlFibEM1dHNoSTlfSldNSWNqU2YwVHpDUUs3ZDVaZE9BYjB1aUthOVlHRTR1MmZaZ0ZuRW9pY2tvd3UyUmt3TmZZVXlDcjQzXzlDaHdiNFpzNWtkVWhFcUTSAZsBQVVfeXFMUDMtejRUakRQNElNZUpXUEs0enNWZHNkd1Q3YzhGd2JoNzQxZXM5UG45V1FNTlZ0SzZZMHotSER4WkMtdE1US3BHNGZTTmQ0OTVfeEVFSU1ub0liOUx2OWNJdTZpOFhpblpBVFFyekwxcWZ6c3pGTUFWclptWmhzRkxTb29YbXZ0Q3ZjZXVzV3A2MXZWVnFvRkFqb2s?oc=5",
-    "domain": "TechPowerUp",
-    "source_domain": "www.techpowerup.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-20T07:00:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "SK Hynix Surges 11% as AI Memory Shortage Hits Crisis Levels - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzJQc1lyaHFkbG9GWHFBNTVRRm9CVlhUY0t3WFJURnNScW9aZGR4OHFSdjMwVi1zMzc0Q21za3JpVFFsS0ZQWnZhSktSNHNDWWNrZGlYdTViNGNUbGc1SVJZVUE4NTVPYklucXpDbl9WaTl4Q21ZenVCLW5ZSmF4NHgzVnRUY2dtYXZ6VDJsdXdhZXY5WXB3azJENnhDVEczc0xLQ1VoNFJIa19XQ2NGcXYxQ0cyTGpzdWc?oc=5",
-    "domain": "TradingView",
-    "source_domain": "www.tradingview.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T16:00:24+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Goldman Sachs Expert Call Warns: DRAM Shortage Could Last Until 2028, HBM Average Prices Seen Rising 122% Next Year - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mUzlHSVlPOWlYYnlCLTlrOEFFc1N4Z2MzSFREQXZQZzlSbUZyZTZpUG1NeXV5MHBHRS1TanBfNTZ1VzYzY3NTX25DRjBwVTlIOWpSbXREZXBWWUxTZ19wQThFUHVEd0VOOV83cWlQUG1feGhGNEE?oc=5",
-    "domain": "BigGo Finance",
-    "source_domain": "finance.biggo.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T18:29:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung Electronics Says Memory Shortage to Last Through 2028; Next Year's HBM Output Sold Out, Long-Term Deals Signed With 10 Customers - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HaWxzdTdoalYyYzh1cjhiN1U4eE9ZVmtwblZfLTNFRW9yaTVTSkMzWHZpWDI3aHNvclZHc05NSnpQVXhYazNmQ05kaXQ3VF9fRmlDQjQzeHNadkRadV9rT1AtS0NPeG9ZbHV3ZzJ6U1ROUm9qZ0E?oc=5",
-    "domain": "BigGo Finance",
-    "source_domain": "finance.biggo.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T03:05:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung Says Memory Shortage to Last Through 2028; SK Hynix ADR Soars 13% While Taiwan Memory Stocks Fade After Higher Open - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iU0Z5elpBbzEyYVJmNXBNd2FreXhpNHk5ZXhlRFVaZ1luM1pMc0c1VTFfRU5kMHJqc2JUUnhwbnZrV3NaeW1NZWxKRHlZUThrZ210SkNhQ1YzaWVGU2t1elNLb3BoWEJ5YUtFQXRHV3RTSWZ4a1E?oc=5",
-    "domain": "BigGo Finance",
-    "source_domain": "finance.biggo.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T04:25:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Nvidia's Jensen Huang says he sees no sign of a 2029 memory glut: 'You can always use more' - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2F6ekhMbjE1SFdLRUhlWE5xVnlBVE80VmVCaldMMXhhQzB3dGxuTDdGbXNhakQ3cUhCWFpidWdkdUFxcDE2WDlwVlFlWFpOOUY1Vk5OMDdFRGdNbTM4NkhSRm93bE9rQW1RVEQzSXB6LVRMM0QtdmJxWDhxVFVqV0Zkay1EMFXSAYwBQVVfeXFMT2ZPbWM0aDdnNUxPTFRhSGxBTkFCQlI1c3R2MGtlQWdCdWRvTEZ4amw3MW40NTVIQU5JRVRGSDlsbTRTaW1wc1dZQWgwLUl4MVd4THZxTVk5Z1Zzd1lhbFFtSjYzbXF6RzEyTkxVRV9mTzQ4LUlsbDJnQ0E5dFJHMW1mNVZWc1VMeWJTT1Y?oc=5",
-    "domain": "CNBC",
-    "source_domain": "www.cnbc.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-22T13:12:38+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "CXMT to Start HBM3E Mass Production by the End of 2026 - TechPowerUp",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWpGTFR4d3pHc0dMalM0LUtqVWVzU3ZEczF1WWJzY2MtM3hBU2FtS1A2UmlPZENOUXM5NlNjVGo0cktWNHJ1X1c4WDgtMENCeC1WVHBKYjI3ZU9PZlJEU1NKX2NtZXF1Q0FjblJBNjNwU0l2TTlicXBpYXRvVGVPSmtRNml6V1hnU2cwbEtUNzVvWi04dWR2a9IBmAFBVV95cUxOZWpGTFR4d3pHc0dMalM0LUtqVWVzU3ZEczF1WWJzY2MtM3hBU2FtS1A2UmlPZENOUXM5NlNjVGo0cktWNHJ1X1c4WDgtMENCeC1WVHBKYjI3ZU9PZlJEU1NKX2NtZXF1Q0FjblJBNjNwU0l2TTlicXBpYXRvVGVPSmtRNml6V1hnU2cwbEtUNzVvWi04dWR2aw?oc=5",
-    "domain": "TechPowerUp",
-    "source_domain": "www.techpowerup.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T16:23:01+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Chinese smartphone makers adopt recycled DRAM chips amid memory shortage - Global Sources",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVWJkU0JQQ09SanFsNjlQTmd4UlBMbjJ1MmQwUDZoN29Nd053bGlqalVhaVduaTBUTHJJOFJFeFlQSkFPWWs5MXJYM2dVT1ZmMGNsLWxQYUllNlh3d3NwaHhRSFB4N1VYWHJxLTBEd1lvMHEtQXFISnc5b0Y3MXRhMjQ2U3R1S2J2aEpWN3FLeVBKX25zT2Nhdk5rczV3TWlCVHV6UkV4T2JuY1ZtSExMVzVXZ3BWWVR5Z0I0?oc=5",
-    "domain": "Global Sources",
-    "source_domain": "www.globalsources.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-23T02:31:13+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung warns that the shortage of AI chips will intensify in 2027 after its entire HBM production for next year was contracted - Informat.ro",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0JRb3JyeGVfb1VfYVdGWnc3ZXdkMTNiSjlGSWo3UkVZeW1hZzlyel9wVFd0UFdrclI3ZnJPY3VYSE55SEUwMWtoR2pzWUZReEtES25DVmJybE5PTDJsNmR0bzlvQnFleHBTbTJTZS1oU3RMWHNoaUZ1ZlNiR3ZhQ0hDU2FWVmh1RXRuRkVTVFpWSEZmaUFldmNSWDVyV2JXbzJHWm9sMWN3WFVSTUJRVA?oc=5",
-    "domain": "Informat.ro",
-    "source_domain": "informat.ro",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T07:20:41+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung sees AI chip shortage worsening, keeps investors in suspense on returns - WKZO",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUG1QR2VfQmd4U2JTUnBqN3NRVjdVM3NoTndCS3d4MExWRnVCZTFldHBVTVRJM3laM053RnZ6RVhBNHVDUmg3eGl2YWVucmdURjU2bjJQelBRZmFUaU9rNXFMMG9ObWdldndlZnBCVVMtbDdkTmNpakI0UUY3Y0FKeEtvRUI?oc=5",
-    "domain": "WKZO",
-    "source_domain": "wkzo.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T05:17:59+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung Electronics says memory shortage will persist through 2028, HBM sold out for next year - 머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PbHptVXVMXzlLNW1kZ1RlMXVDNmhrN3FUUDFlWHpZa3dtMFRoN1lPTTJpSkcyclZiOU9vVmhJYy1xUVVJWklQY2VQbUNuZWhYMlV5cTE5eEFuTGhTY0tSSldNakZFZVJJX19ab2s1QjQtNzhuTVJFOGJrQWVtQQ?oc=5",
-    "domain": "머니투데이",
-    "source_domain": "www.mt.co.kr",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T03:00:48+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung Electronics: \"Memory shortage to persist through 2028… Next year's HBM supply already sold out\" - 머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqVy1Ca0lXYlBDdmk4SHR1OEF2XzB5YnVOcU5kZTkzOGR2STZHQ1BJWmY5N2o1cG1wc2xsbm9MdFFCNzNIMVdoTUplbTBMVTlVZ0taQXQybUVvaGxwRmROczdjSGhYb0xLZ1RnUmYxSzk?oc=5",
-    "domain": "머니투데이",
-    "source_domain": "www.mt.co.kr",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T03:00:48+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Samsung Electronics boosts Korea chip investment, warns memory shortage through 2028 - Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQSTVKZTJINTJoTy00eTdjRW12cGUzcG5XSWQ0cHpBTU05bjZ6UnJaV0JULTFpN3NCNy1aTVVpdWgyMEYzc2xTZWlUc2tSd1phbWpiQ0hYWTUyck85bU53YkdqQ2ZWaEJQN040M25IMGUxQ2xtMmRvMDV30gGOAUFVX3lxTFBlcW1Na3pUUTlfRzhXN1p2ckZreWEta3lvNHQ2c3VoUFFTVTg3aE4xWUVPbUdMck9PYzRVMzNjUWxIZDd6X0F4Q0lYUXNCZ0FJdHQ4LTZqSm5UMHJaQW5ha1ZZT21NU0VMeVZjR2FKeFctckZJbTJJWk0xOC1WVFhxUGszQnk1czhVbU1FS1E?oc=5",
-    "domain": "Chosunbiz",
-    "source_domain": "biz.chosun.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T05:52:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "New borehole brings relief to Lekutu schools following week-long water shortage - Fijivillage",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNE5ZMnk0X19rRkJIR3BZSWNTbnpOUExuYVFlSEFqckZNU1lWOWlNXzMxOGE4Z1BuOTNYQ1NHZVBRdENJaTBfSE5XV0R4QktQcmY1Ul9VY2g1OVI2Qnozak9WRExrUWlOWWhRV0Jydm1qZjgyMkt6MDdTVHhSV3o5MEZBX0JLT21Nd0ZjRDdnUE9aMDlpTllReXJLenRJdmd0bnVXLWsxeFBoQ2xXSVZPeW5raE90VzNn?oc=5",
-    "domain": "Fijivillage",
-    "source_domain": "www.fijivillage.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-27T04:12:46+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Memory chips",
-    "headline": "Micron's Street Cred Rests on Scarcity — Its Future Rests on the Fab Floor - ad-hoc-news.de",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSjVMQ3F1elFBQi1QZ1ZFM25ZakRFeVY3eENFTnpHbVJndEYtVDd5cXRXdkYydVhheWRDbG5OSXZmb0dNLWV5eUxsdEExa0ZKSlIyTGpuZHQ0UEE4X1licGl4RWRrSU9tMmQ3RTU4SEd3VVFOTllrd0huOW9mZjVKMlB3M2RYRkdBa2hZZFJLTUIyQmN1cGtEc2o2Q0tDM04tcERpVk81ZWtxWFpwLWRXd0s2MjVpbHU4aFZfeEdHWEo1T29YMzdrN2FhOFZPbUlBLTFKQVlSN3RqZDNS?oc=5",
-    "domain": "ad-hoc-news.de",
-    "source_domain": "www.ad-hoc-news.de",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T15:01:07+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Nokia Is Delivering on Optical Networking Demand for the Data Center - Morningstar",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYktCclhFZGhvTVBXU2dTMFMtWDdrM3NZV3JkaUthYVFuUnZOWFlIRlVLRmgwS3hyejR5cWx1ajJfUkpFc3pralgzU0JIUWI2eWpVUUxYWW8xTVo3ZUV3el9fbE5LbG4yalBqel8wTFd5TUZZc3NSVTRCN1NSUW9GWEFrQzFnOFhMN0QydWowbGNQeUt6Qm9vNHQtWTc5ZE8yRUExLUYweEU3cGpWREhMUEJ2bFdDWWMycm1Uaw?oc=5",
-    "domain": "Morningstar",
-    "source_domain": "www.morningstar.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-22T23:16:30+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "STMicroelectronics Raised Its 2026 AI Data Center Target - Finimize",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDlIMVhlWktjR19DS2pGRWxBdmhpdW43QjYyTXZZUjl2WXBLempnaTBPWWItcHVGbFVlaTZDdFNUc0w2NDdjYjN3dnhGUkswd2h4RjVPQ2xKQnBhc3NFWTh1OEgxcHV5NmpLMWRXdnE1NVdKcldxc3MzeUxjTzFIU3QzY0dEbHM4SEFDbFNn?oc=5",
-    "domain": "Finimize",
-    "source_domain": "finimize.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T07:19:49+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Coherent vs. Arm Holdings: Which Tech Stock Offers More Upside Now? - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzJtQklXSS10MU9GVHFCcWxIVUhqM0prZThFUTZtdkg3cVVIb3cySXp3VldZQ0h0NTBkT2g0cEIxcXMtNlBRXzhMeG9pZlRIZmNkaUtqN0ZfMzdDb3FjUlZKbm56eGIxMVh0b1Rtb040cXB3RXFuOVVIWlZwQVlLV0pSM0d2RE83V0JuRDIxT1Q2cVlMR2dLOTh2M1o3T2Etb3FraVg2LUlxZWVxc3Q0RFNrWHNYVkE1blhr?oc=5",
-    "domain": "TradingView",
-    "source_domain": "es.tradingview.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-27T16:05:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Buy Corning on Solid Q3 Earnings, Guidance and AI Photonics Space Rally - Yahoo Finance Australia",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3FSTW5iMk1NSVlhTVlYeG5vckxyZ0EtcXV2TWtKcjdNdDZ4bnJlcnJxSTYxN3BPbVlYbWItT2ZQc281dWI2ZHNJX2k1X0NBVUpNQ2dLS2lyQkxhNGhBZ0k3ZDlDV0pNVjFpM3RZeWVRRlhlR1Rxcy1hVTdJWVdEMHZvWXY?oc=5",
-    "domain": "Yahoo Finance Australia",
-    "source_domain": "au.finance.yahoo.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T11:43:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Laser Photonics Corporation (LASE) Launches Quantum Bullet Anti-Drone Platform - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc1dPNDJQLUlfbnhCQWw3YlZwb2xCb25JYU9YblpyNDBhTUFwMlRIUzBGaFJ1OE1SREZTYk1RSC1TWkdRSUNESmI3Si0zWmZRZkR4cU83TlN0UHZPNkp4YVExeU1jX0k2MUFSaU1pRTNLX2l2UmU2SExPdWxldTlWOUFQRXkwNE43VU53N1RoQnF1Y2dYYV9HbFZHLWJndnJWcXBIMWNkcWRDVU9EU3pONlJmamc4MXQwbWJjd3RFcVc2aUpxeEdkSEpIQ05yTHlRNXlXcA?oc=5",
-    "domain": "TradingView",
-    "source_domain": "www.tradingview.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T12:31:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "AEIS Rides on Strong Data Center Demand: Can It Outpace KLA & MKS? - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTTR0eng5Vkl5WnM5dTZsWVc0NTc4SlNPQ2J1T09tUVpuUFhtblVsN3NxYlJ0RUZ0RVhNMFp2V3Vzc1lCSnRvcjFEb0lOV2hEcFExTU40b2FjNlRIV3p0TW9tU1VNMDkwVkpxYjlqa3JseldfcThYQmJ5YlVCTldGcGdMaE5lQ3N2OHUzb0ZUV1RwSjZyNTl3cVZKeUNIS2xlWDJxTW5xMVhVNDJKWllrY2Z2LXdnNkZ0a2c?oc=5",
-    "domain": "TradingView",
-    "source_domain": "www.tradingview.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T17:07:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Jenoptik (XTRA:JEN) Stock Price - Simply Wall Street",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5OGMzVUV6Mk1KQ2ZjUFh4VWY5RDY1TlJBcTJNYTlXNm55cy1OZmRLYllKSEc0NFVwdlh3ekVQTTlCU2dSV29Tb2N4c1E?oc=5",
-    "domain": "Simply Wall Street",
-    "source_domain": "simplywall.st",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-24T05:11:27+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Marvell Wants Lumentum. Here’s Why Coherent Could Win. - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXUxeTZna1Y4N2lnNUd2UGxCaXdfMFI3Nk5CS2Y1ZVFubjdNS1h6NGxvY1gxd3BEYzg3V1h4M0Q3a3dGbFJDY29OR0lWdnAxYkRBTlJlN1c5ZmhqUlNkWXJPOVA5U25KWG16cWltY3JBQmF1bEZDVG9peWRTc1N5LWhvLU1PWVJ5QzNUeDVvdF8xQmZrbkY0eXByYw?oc=5",
-    "domain": "24/7 Wall St.",
-    "source_domain": "247wallst.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T00:44:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Not Nvidia. Not AMD. This Is the Best Artificial Intelligence (AI) Stock to Buy in November - The Globe and Mail",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbW9USmVKd0dwdk9MTXR4WlJja2c0ZmRoS3F0LTZVT0NTc1VZYnlkblJIa3IxaXJIZlB5NGJMLVAxYWZaaFlOWFVOcDZ3ek8zeFZIRFpaR25zUV9vTkJFZ1hzeDVubnNsWWRjOU5WUEROSkZwTGhrd05MWVZzdnJ3UUw2ek95UEZzZHQ5SWZyMm8zWlB2X0FwYmpVMzBTenoyMDhwZER1LW5pc2xXUnN1bGZDRXc3UlpCSlUzemhUaS1JN1p6dFN2MlVzSmhsRGI3NjVhMEJIeUNsNXdna2RqSUJmOW03c1NqYXFzVjFpamhQSDFMZ3lmdDd5N2htWE1mTFE?oc=5",
-    "domain": "The Globe and Mail",
-    "source_domain": "www.theglobeandmail.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T06:35:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Nationgate bottom line set to rise on AI demand - The Star",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWRfZ3ZHa1hSQld2Z09nUmlOTXFDMmV2MWJCcGJvZ1pLYmVvY2xXMzlDQkpZTTBOU0NUY1NNQXV5dFRRYUt2UVoyUU93bUlFV0gzWFJzUEFfOWdGekQ1OTdpLXJKTE02enpJRWl0YmVveTJYM1RtQ0JzT2hvdTAyR2wzQjVqMVNMRmNIdHBtVzVBQWdHaTJjU0t3bGRVNGhxQ2RDWDFRZW1hYjdF?oc=5",
-    "domain": "The Star",
-    "source_domain": "www.thestar.com.my",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T23:03:43+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "Tower Semiconductor raises 2028 revenue and pro... - Pluang",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0NMT0hUTHhzOG1lTTl2N0YxT01IR1dTRFhONkVHenpoaVdYNFFpN0xjS1FCLXFlVHM4Y3lKMWZBMUVOVXlyVVRaM3Z0Y25sbGF3ZUcyTHV1U241OXBYN3ZjYWROU2U1TC1sV2hGeXppUy1OY1g5OWRYZXN6OFM0TW9ZM3lhcDVfLWx1TWhfZ2M2QQ?oc=5",
-    "domain": "Pluang",
-    "source_domain": "pluang.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-26T10:02:11+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Optical networks",
-    "headline": "ASMPT Books Record Q3 Orders on AI-Driven TCB and Photonics Demand - TipRanks",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGlkQWRHX2pfVDFoRU42YV96NV95YmxDcEhyQ0ZOSFZIUWtRMkY4Y2NpOUJqUW9LdFNQYXVyUkVpX1JWd1hObHQ5U19TOGRYOUtwbUNmSzVLcFZ4YzhWb0tCZFA2UlhOMGRZQW5HNUJIa1NDamY1RzhTRE1iMER4M0xCX081a0hyckxNQXFzWmpSc3ZKcVNZVURoZWJodkRRUzRmTmVXZElFd1pKbnR3NDh3QXpHbFZNUUE?oc=5",
-    "domain": "TipRanks",
-    "source_domain": "www.tipranks.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T12:09:12+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "Hitachi Energy expands Celonis AI collaboration - Transformer Magazine",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYTdySFJnYTFOMjJja2RjYTh6ZlJWXzVIOFVSSWJaUkRqSDBHMTMxRU1WcDZ3OUpsYW1GeXotM3ZMRi1VT2FGZ2tmazRGSWw4TDhTOEtYa2o2NXlOeUJRWnI5RkFfWVhMVERzYllVZ3JBODUzY01zTlBFdndLc05FclJINExHS19nQlRZUFkzTQ?oc=5",
-    "domain": "Transformer Magazine",
-    "source_domain": "transformer-magazine.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T06:01:16+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "Powering the Grid: Manufacturers Boost North American Transformer Supply Capabilities through Stronger Domestic Investments - TD World",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTkZEYWZoaDR4WjJvTjgwcnRBLUx0aU5TTXVFUTVDV3hnTE9IOWZsYmJGVFJ2OW03dkF3b3JudklSU1dlaC1hSXVDdHpuemoyckEwUUpsUGtfdjVYejNoOTlSSUJfSlllUHhMem04bFl4M0VHNnNXWmVoWWpSTUlnZjlPMEhZOHhId1BoY25URHh3T3h1VkRZTUxiNURkbUJMb3NYV0RjUmVfSFQyT1UzbG81WDFxakNQX2hLcHBiOFY3VnJTUmphbUNKTFBNdVF1bTRTd0h3aGJBNTlUenh0SlpiZ05wenN4RDZNb2pkM21JcjlfRnkwcWpWS0FzNXEyam5LTEZuYTM?oc=5",
-    "domain": "TD World",
-    "source_domain": "www.tdworld.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-19T07:00:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "Electrical Bushing Market Size, Share & Growth Report, 2035 - SNS Insider",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QMng2WXIyRWJETlJqNjYzTnAxVXg5Z1ZaZnZ5SXZNREpEblNFWkpEQU5wbHN5RXdJbk54MXJuMmphOHRwZmZDYWJLV29ValU1Q1V0UVB4TnQ4SEN3Z0NDY01YbkYzQk50TlNySGdxUVctaTNB?oc=5",
-    "domain": "SNS Insider",
-    "source_domain": "www.snsinsider.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-27T18:30:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "4 Transformer Stocks with Strong Order Book as of Q2 FY27 - Equitymaster",
-    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPWTNPM3V3X2xQS09KV3o1R3hJV3QwY04xWklSeVFtel8wU3hTV3gyYjlBMlRzWVhqN05WcnlHM3JvcVVTU2FYUWRvLXoyWFRtaS1objFRVDJac3JBbjJpZU94QmxhV1U5VzRRQUdMX1ViWlFwQ1R2RWViQ3R0dkNFNk9WNHltY205N2xwM0NoT1FiVUJpNV92M1pfaUNrRVdBVVRkSUtjZ3lldmQ2OU5EcWkwVjhlRUxtbTRvS1FHTFNsckVwelBMMnRjWTNSbm5VU0lhQ2lJalFZZXM4MGhZeU5sMUctYngyYk9mdS1FVHo2bG9GUkc3anJZdzcyLUo5UW9qNy00ZVR0UklBOHI4dklKbTJlck82aHUzQWdrNmx0S3lMV1JSOWVfcjRpNUYtVW9N?oc=5",
-    "domain": "Equitymaster",
-    "source_domain": "www.equitymaster.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T11:38:49+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "Explainable AI lags in stroke lesion deep learning, review finds - Bioengineer.org",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHJPUGNNa2g0SmpfSzJOYkU4Ykctazg1ZGRKYTZjbGx4b0F2a24ya0JqZ1FzUWxnZFlBT1hSRllvalQ1bUVQSkw0UkpucThOUXdENWJpVkhiRllSVUp4c0VKUjNoMmI4ZTNQdGVjb0pubVdVSWhhbXh4eWtiak1RVWNHV3FtT21rRnJWal9Kb2Fwdw?oc=5",
-    "domain": "Bioengineer.org",
-    "source_domain": "bioengineer.org",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T03:47:47+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "Google, Amazon and Meta AI Power Deals: $9 Billion Nuclear and Gas Investment - GreentechLead",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzZjbk1GSW52Xy1YS2tiRlg1aUNpQUh2SHpLTnNVYkZ2MGgyQzFQTUlTZkFhZ1lVTzVEODhwZ3luSzg5Uk04U2xLRzk1NlNYZWFrVmh4SjE1X2l0SFQ5Tk9iYVBxYmpHVHk2cW5qdDVydmp3MVlPcnVCa2l6NllqVlBsaHNsZkd2dEtn?oc=5",
-    "domain": "GreentechLead",
-    "source_domain": "greentechlead.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-27T12:38:49+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "AI Data Center Power Demand 2026–2030: Amazon, Microsoft, Google, Meta, Oracle and CoreWeave — Who Needs the Most Electricity? - GreentechLead",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUXZqMVhwQlFKUjY1OVNDTHUyWUFUQTNSWEhsS0ZHSXBld1J0dEJ0ZUc0ZU1hRVBMcGtQVGdTUDd6SEdWOVgxNG9wZ0pLcTkyLXdyUDhBZnRzSERPeG1STzBWd0g4ZHBqVG9PZVhUV1dlUkUtNGt2TURnSVVjS204M2xfT3ZmTXdiOWUzWnpjWHhpdXBMS3V1RHVhdWQ5SjhmR1hGbW5OYnZyaENxODY2bU5LOWtiSXNhbEhRR0EzUW9rRGF3X3FobnBwc01DX01ySmNXdnd5Ynp2SnJvTHM2WmY2Q3RRa2hNMjhoNg?oc=5",
-    "domain": "GreentechLead",
-    "source_domain": "greentechlead.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-26T13:47:28+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "Zetwerk completes US power transformer installation amid rising grid demand - 5 Dariya News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0x4cGowa19TbzliaXJtMTNjdjZHRW5DbXVmQ3VURm1vb1lzOVE3c2E2TXZvNENXQW1mYmhzM0tmLTBPSUNja3FoLUJvaUw4cUpaWWRYSHVpWWt3anEtWnpwTjNZaW9KWDdyMkN4Sl9fWjNFYXpvUDIwRFk1dURNay11SjdWSWxTREJIYWxLNWdsT1VFRUFVdV9UcGd2OWF5SlF2OHozemRGMWx5ekU4Y1BDS0nSAbQBQVVfeXFMUGNMeHBqMGtfU285YmlybTEzY3Y2R0VuQ211ZkN1VEZtb29ZczlRN3NhNk12bzRDV0FtZmJoczNLZi0wT0lDY2txaC1Cb2lMOHFKWllkWEh1aVlrd2pxLVp6cE4zWWlvSlg3cjJDeEpfX1ozRWF6b1AyMERZNXVETWstdUo3VklsU0RCSGFsSzVnbE9VRUVBVXVfVHBndjlheUpRdjh6M3pkRjFseXpFOGNQQ0tJ?oc=5",
-    "domain": "5 Dariya News",
-    "source_domain": "www.5dariyanews.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-27T09:47:50+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Grid equipment",
-    "headline": "GE Vernova Q2 Expectations: Can a Potential US Data Centre Order Boost This Transformer Stock? - Trade Brains",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZms2aEJZdTQwNlZqVGVBMXVEYTIyWmpnR2hMel9xMWl2M2cxZ3VxSU16UklnNHdtcFRGTnVRUTl4dGZfQWJDYnRENjdCYl82OXJVV042ZzR0UHAzTTVWbDhfMUdlYVlrUVJJelBQNXFNQTIzMkVYVmxMSE1XMnJZT3RVZWN6VzBHR0hGOHVPbXRobFNmZERkRU1ZTDRaYXRNSUZVVERnYUM3clNyYXpqTExVbzJ1YnIzSThncTloWTJoV2FiSzhWaEpldXJTUndpS2laeWxR?oc=5",
-    "domain": "Trade Brains",
-    "source_domain": "tradebrains.in",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T14:30:38+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Copper",
-    "headline": "Copper Explorer Launches 10000-Foot Nevada Drill Program as Global Supply Shortage Fears Grow - Streetwise Reports",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVXBtcXRLd016Q0xjanB2bXZiLWluQ3hKbjJ1Wm9ROXJObWx0WEsySW9LWllwVXBQc3J1UkVzUHp5SGdsQmRzejdSZWwzTWY0QjBpbGtWUU02d1AxY1VrRmtpQ1NqbUM4Y1VtRjZnTml2RldtSjhCRS04M0drSU9sNmNUWjE0eVB5WFQyUDA2aXRJVkNBYlhCSWJ6MEpVbFRVT2Z4eHlyQk0wcUlUR3hmbE5abm1oaDdYSzd4UkF2RHcwTzhjUXJwc0RHVWk0RnJzeDVDcy1HSVRzNEplTVBlakhablR2TzA?oc=5",
-    "domain": "Streetwise Reports",
-    "source_domain": "www.streetwisereports.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T10:49:54+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Copper",
-    "headline": "Copper Needs $332 Billion in New Mines to Avoid Deficit, BloombergNEF Says - Crude Oil Prices Today | OilPrice.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQzhrZ0I4LTNiRlNZY3Q3aGZaMTVMYWlSRDFPYVBPM3NXTnJLdW1ZVWJDUnJVMTNRZ1JiNzBQVy1rUERDb0xyNUcyYU5KZU82RGdxbWtBcmRlZzEzT0RGU3l1aWpTMDMtMFRBN3ZnNFVyOC1PVkpUaGNhMEg1VFdFb0dqQWg2dzRVeF90SzNWS2tONnFwZ2VVNXlOczFkUmlPdENqT3I5NFo0MWhIYjRCWG9XMmEtTHI1cHRwckhBRVdoT1Vsc2JB0gHMAUFVX3lxTE9qU0MzWFI3aF9YSDhmTlpFNHVLbkp4RmV3ZHExS0RsOGRFSnJzMlJHVGtabXpJc3EtN1JDYS14VjFTUk84YTIyVFRrUUJ6MlRJWkV5cmlXYnJlM19kcUc1RE1kNWlCUEtYQUdKTU05R29WMGtLaVdJbkRUMEVqRjVTMmNDeGpVNVd6cG9sWXlDemMya1BMR0h6R2ppQldTUFRtTXJwamZKcFFuSHVrN1Q1bjhtdUZ2eGRjeG53UjBubWlONlhGWmc0dmQ1Vg?oc=5",
-    "domain": "Crude Oil Prices Today | OilPrice.com",
-    "source_domain": "oilprice.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-20T07:00:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Copper",
-    "headline": "Adani Copper Aims for 80-85% Utilization by FY27, Sees EBITDA Margins at 4-6% Long-Term - Shanghai Metals Market",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd0VwUkJDMGwyVHNNTXI3VTk5ZWhwSU9BMnVOcEctVUU2NjdFQW8za0NETW5ueXU4d1JHZWdENUpvclhUbnUyUnpvYmwtMmF1dmRBbDE0SnpYcDMtbzJOUzhuWUJDMFRMZ00xbFJSZno4dFFFbVNQTHRETm83TEEyRWx3eG5BMzF0bkdGNzZfWXA0aEFTWU85SllGMnJPMFB0T0NEd0xLbHkwRnhGa245OFZxSWs1V05vWnJmaHZQNTQ2cVk5dkdlcQ?oc=5",
-    "domain": "Shanghai Metals Market",
-    "source_domain": "news.metal.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-28T16:59:00+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Watchlist search match - unverified"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
-    "theme": "Copper",
-    "headline": "Molybdenum’s Supply Deficit Deepens as US Miners Revisit Expansion Plans - ChemAnalyst",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWFQbTR0bER5NUxsN255emlPS0hkSWJXa0RDZkhMeXJYTnJtZDhYLV90LVN4NFZzX05zZUR6SW9SSWthN2tob2xXeDd1cnpmdzc2LWRqZ3p3NlVZUVRmbnhLaDdoYlRJazNyNHoyVjE4Z3NGUlU3Q3dtR1cwZEtHLWlaQk5lbFVYUmN4N0Y4Znd1WXdMem5Fems5TlRuMUxOUGZsZWhWNVMxUkNoVVZ1Yno1Zlc?oc=5",
-    "domain": "ChemAnalyst",
-    "source_domain": "www.chemanalyst.com",
-    "news_provider": "Google News RSS",
-    "first_seen_by_agent_at": "2026-10-29T15:12:54+00:00",
-    "feed_publication_at": "2026-10-29T11:36:10+00:00",
-    "published_at_verified": null,
-    "flags": [
-      "Scarcity"
-    ],
-    "easing": false,
-    "classification": "unverified search result - verify primary report and timing"
-  },
-  {
     "theme": "Copper",
     "headline": "Perifosine disrupts iron and copper balance, slowing growth in fruit flies - Bioengineer.org",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmJjR1pNcnVOUkJoMzAxQlBlYzREREdwRlBvUEJZVm9zR3FjbDcyRjl0b0pvVERfNGdrQXp4S05TcG5fYndaajlrRUtXX2ZHczJtdUZSaG5hamo0emJqc0IzY2IzOXR4OVZSUDJlZnpuRjJDdm5OcF8wVW9RbjZqdGlkZkozZ0psVHN2eDlvSnRzaTJtQmJaUGJVOVR5NVU?oc=5",
@@ -23995,6 +23275,726 @@
     "news_provider": "Google News RSS",
     "first_seen_by_agent_at": "2026-12-09T23:25:55+00:00",
     "feed_publication_at": "2026-12-09T03:01:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "SK hynix will not produce 24 GB smartphone memory in 2027 due to rising prices - Mezha",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zTndhN2Z3SU9ySjY4eHJQbkdOZW10Q0RCV01lWlJ2QUhsSUhOZkVzZW9Mc2I0OTdfa09FRnRlTDFRUDE0Q3hSdi1sLXN0M25CdWZuNkV6M0VwTzlkZHRKNzV1N1d3WTl10gFuQVVfeXFMT2haS0hnU2RFdnduQ05TME02VlZLNi1xd2MwRW9hYXMxODRWRjlCQUNOX01EMzJjTjhHeGNTeHNMV21qZFVfcHVqMXFTVVJCV3ZSOG1TR2Y1MVJrNFZuSVhTaXluVkJlTS1JVzl3RGc?oc=5",
+    "domain": "Mezha",
+    "source_domain": "mezha.ua",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-07T16:39:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "Micron CEO expects memory chip shortage to last through 2028 - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VVXdnZ2REUFlWSU9LMGxyUEtxd2xMMUZGMThFY280M0RwYmliTm1qT1VSWUFvX0xlSmhGZ3BPeDlKV1ExTXotVGVJZVJMdmpvS21JOXBLMzI5TDlESGNEWEdidkE0bWFSOFRoeTZFTEVCWDh6WkdiZA?oc=5",
+    "domain": "Crypto Briefing",
+    "source_domain": "cryptobriefing.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T18:42:20+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Scarcity"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "Samsung DRAM price increase Q4 2026 - Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5QnBPdVZpWUdrSHY1VGh5SEQwUk1RdzNRODA2LXE0Q1E2SnpSVGlUTWRRVWdXMWRuNnhWNU1jN1IzcENMaDlSQTdkNGZucUhvekNBY05DSTdSRzNWNkpOX18yM1Z2Q2hzdUVVVTZCYldwQ19EM2c?oc=5",
+    "domain": "Startup Fortune",
+    "source_domain": "startupfortune.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T13:20:01+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Pricing"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "DDR5 chip prices fall for five weeks in a row, but don't get your hopes up - Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEZaWjE5Q3RlWG5uY3M4LTZSZW1lZ2tmSUVlTmFGRHdWamtWTS14NVlta1R5cHlzZUZ0M3hyNlhUcmJMWl9lZFFsdlFyMkRfMmVQNEJ3Q0YxbkpNYnRFa25tSkNGMjVBMndyamFXTGlsYkpuU3RDaFFpdUdoRmxsTjhLOURja0VIYUUyLXdJLU5qcGxFLUNDT3VBcklNZ21YUmZ5MVhQUG5fNzN3c1cyMXQyWldYQWR5Q1E?oc=5",
+    "domain": "Notebookcheck",
+    "source_domain": "www.notebookcheck.net",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T15:20:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": true,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "NetApp CEO says data center NAND demand still far outpaces supply - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TRkhvNmJrSnNDRGFCenZkUzcyMk5kaTc0U2xaa2ZHQXctQjlka2NRaEl2Tm9nUEhfSnI1ZG4wVVdpbExrMzZVVUc4V005NnJkdENfenlNaEZldHppcnM0WDdqVWZQME9qZXNOcXJIcm5JWnc?oc=5",
+    "domain": "Crypto Briefing",
+    "source_domain": "cryptobriefing.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-08T11:27:32+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry - ANI News",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDlpNVNJVmV4UHl4aFlId0RhaUhtVGk4aUpXWF9ydENlLWlRYzNqWGVDX3c2dzZPdXA1dXdUZ0JoSHF1UE5RMXVvSkhTMUhYc1ZYeG9pMDRZZU9HTXJFRlhhSElMYW8wREJDa0dLX2ZSSnJnQ0lhMURnMmYyTy1ScDN6R2JIaEZuLVY0Mll2bk53ajZqVmJCTmxsUC1lNmVhdDM2Vi1LVnhzMHQ4NWdBc1dYOUNBTVdvVFY1VWFrc1d2NnV2akcwb3FGSXFESTRpWkJhN1Fn?oc=5",
+    "domain": "ANI News",
+    "source_domain": "www.aninews.in",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-11-29T08:00:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Scarcity"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "KB Securities sees Samsung's AI infrastructure edge growing with Modexus deal - Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjhKY3J3MnhFbmpIOWxyMHUzeG9TMmc1WmxKTzI5TzNPZlFXVG8tektCc09qNUhrWEdIcG8wbXVkRmRQVlJ1eUUyajJmZmNvQW5uMVZuYmpUUzdEZjR0dDktWnNoRXRieXNjbE5kdkpNaHZhQjBWeUs1UURoOFVZN0RiWkkwLW4wVlF1Z1NfaE8tMklm0gGUAUFVX3lxTE9uOEpjcncyeEVuakg5bHIwdTN4b1MyZzVabEpPMjlPM09mUVdUby16S0JzT2o1SGtYR0hwbzBtdWRGZFBWUnV5RTJqMmZmY29Bbm4xVm5ialRTN0RmNHR0OS1ac2hFdGJ5c2NsTmR2Sk1odmFCMFZ5SzVRRGg4VVk3RGJaSTAtbjBWUXVnU19oTy0ySWY?oc=5",
+    "domain": "Chosunbiz",
+    "source_domain": "biz.chosun.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T22:45:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "AI memory shortage: what 2027 car costs mean - NeoTeo",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU29BdmxmbktmQzdlMUlNcUhTNXRiT2hoRUQ1VXZUckJjbXlYa0xiRzBaUWdIb1dsOC1mYl9NY1NuTzF0bFgxTGk0WnIwR2g4WWJqMHFqZnVtRl93SVAxNkFUZi1uRHc0bHJTVkFPLVBPSEZYekpKTm02Vk1aRG9SdDB1VGtrN1haOWgxU3EyaVV4OGs0SjFDbHJWZw?oc=5",
+    "domain": "NeoTeo",
+    "source_domain": "www.neoteo.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T17:01:36+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Scarcity"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Memory chips",
+    "headline": "Samsung Faces U.S. Server DRAM Gap as Half of Demand Goes Unmet Next Year - 파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MTjQ2YUh0cG1JTFhENm9SNDIwd19CZ2ZzZGtkdWJtZm9Kd0NtQl92aXQwVXRCckpreHhDUTNLcDkxbDJCUi1mZlN0UmhvT0EwNFFIb29YX2g?oc=5",
+    "domain": "파이낸셜뉴스",
+    "source_domain": "en.fnnews.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T23:20:19+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Silicon Photonics Debut Year: Game-Changing Opportunities Unfolding for the Domestic Chip Industry Chain? - eu.36kr.com",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RVXlhX3dPT1c1TnBjOWs5UEhEVElZNUthSm91TnZMNE14c0VMMXc1RHAzZUxpUEJFTEhobVkxX0lnZ2hwM2lEX2FEYjhtUThXcEgw?oc=5",
+    "domain": "eu.36kr.com",
+    "source_domain": "eu.36kr.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T10:32:46+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "5 Best Photonics Stocks to Buy for 2027 | Investing - US News Money",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TZ1VOVkk0a2x2NmpQQm1nMk9tdDQ4WjlpUTdFQy1QU0hMdG1yS193Uzg0aDE0V29adF9CLXg5SFhkUFlNaUVRRlZxSE5WVTh5aUFLbkVxdC1pdzlPNUpDYkRZaExSTUNtV21aTWsydFJDUklZbE9rczN3?oc=5",
+    "domain": "US News Money",
+    "source_domain": "money.usnews.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-08T20:28:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Tower Semiconductor: Silicon Photonics Optimism Builds As AI Demand Surges (NASDAQ:TSEM) - Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNczBqZHd4VFdFUGJhbDM1YndjaDU4WkN4dGwzeHJpZ0RPcG96b1pNcm11MFV5UUFsWUk0bUV0TWhMNWVXeW14a0pzR1d5ZWp1am9uRGI5VXRkdzRsdnVBbE5ESk9SN1o3XzlFRFB6TnN5dnlOQzBWbjBkWUlYaFgxMUNWenE4NEtCVmpkbW5wQVhpTF93UzVvYWZWVEdNTmVrekxQX2JCRGZUMW5jdTVkMkdaMVk?oc=5",
+    "domain": "Seeking Alpha",
+    "source_domain": "seekingalpha.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T13:55:53+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Ciena’s stock drops, but it’s optimistic enough for a $5B share buy-back - Fierce Network",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzhpcXZfOGFUT3hGeTdNQngzU0RCa0VaU2IxYmdwd2RwTXF2dzNZdlVyb3hUTkUwTExSTWw3YXo5SWVHX2NyQ3ZqVmdfT0sxZkJ2YnhpN3Qzc1pSYlNWSmNyTGxHZW8zM0hVakp5Y21nenNxQTBZM0JWbTJqTkVXM0o2alJTV1d3b3dfWm81aEJZTzlvRzA3QUlaR2otVzJB?oc=5",
+    "domain": "Fierce Network",
+    "source_domain": "www.fierce-network.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T18:55:56+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Fluorinated Polyimide Resin Market Forecast to 2035: Demand Accelerates on Semiconductor and Photonics Boom - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRDEtSlNoZGhabUZTWkFwbmlLU1Y0NlhWX3Iyc3RjZF85NVJQN2ZnNER6cFpOZGRrQXZCcXpKdjVXYzh2LVBCQU55TjMzXzNndTRtLUVxMllEbGFiaUtWcXNRbXE4N0dWVV9xZXhIUmg4ejVHOU5Yb0VDTUlZZWpVbUVSelRJTW5nU2dfQ3JZaXl6eXdHNGgzM3dxNFhRYlJKYlpXeHlMZ2lkUHNOdHVFNHE4X2UycmdXTGZBdVJoRm9mODRiSkJ5MFlISXlNM1FMWHc?oc=5",
+    "domain": "IndexBox",
+    "source_domain": "www.indexbox.io",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T17:36:17+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Why Ciena stock's post-earnings dip is a buying opportunity - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMmhqNHpJRWxMdjQzaEdfeXdsSnVPYVE4cmlOajlLSk1nRU5pb2V3MWpyVEtmYV9Cb0YzRVV4Qmc0YWRKbDVFMVU4TjRQcFhaREthbWR4WDdKalJtaDdQTU5yYTRSMVZxcTdXVlRzTHhiaGpCZUlJNDh4aE9LQkJsbFpoZGx6M3diV19SZEFVUm9MeUd5alN1aE5aTExjbWFPVWJhR2MxU2tLZktaQkw0Q3M1TWtraUE?oc=5",
+    "domain": "TradingView",
+    "source_domain": "www.tradingview.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T16:18:13+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing - EE Times India",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmQxUjRiUzd3NzVFMGNZMUUzQWctMlAzVHBqSzRRTXFVcmxjRUZrNFJDRjdFaWJ0ZktpbnJNMFl1OHd5cnQ3NTJPMnJfYl91cFJCelFuYkh6N1J4MDZoY3hVUEEyalREM1RUbHpYQXhyZHAxeUVsbTdUdVEwcEZ5ZXByUW1FdW1RZFlyeTVRd1I4dUNyZ0hSa3o0M2dyZjR1Z3YyOGE4NjlqLXRDRzhB?oc=5",
+    "domain": "EE Times India",
+    "source_domain": "www.eetindia.co.in",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T12:57:45+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Silicon photonics moves closer to the chip - DQ",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnh4NE55OEFsZjdRemRUM1lFYThaM1NFWHdMT1hTckw1TlhkbGMzcHBQTlpUTUpwYWJjdzU5S2MtbGZmTG16MmlGdnFLenotcEl4RDRCSmxGT3VCazFOYW1SSVpkMDlfWEZZOXI5OHBUaGFpTllTWVB3TWlDRWFySHJYLXBjQXIzOF9wUFg4TThLRC0x0gGUAUFVX3lxTFBGeHg0Tnk4QWxmN1F6ZFQzWUVhOFozU0VYd0xPWFNyTDVOWGRsYzNwcFBOWlRNSnBhYmN3NTlLYy1sZmZMbXoyaUZ2cUt6ei1wSXhENEJKbEZPdUJrMU5hbVJJWmQwOV9YRlk5cjk4cFRoYWlOWVNZUHdNaUNFYXJIclgtcGNBcjM4X3BQWDhNOEtELTE?oc=5",
+    "domain": "DQ",
+    "source_domain": "www.dqindia.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T01:00:37+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Silicon-on-Insulator Waveguides Market To 2035: Data Center Demand Drives 18-28% CAGR - News and Statistics - IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYkZSVFZsZFR3MUlHUE9PSXIwSnRfdFF3NFVqNmJycGsydXUwMjFBeG84TkdzeVdiQWhRUHRoM2s2ZDB4UThXZ0xTWHcwYS1mOG5pUUFuT0h1amhxalp0WFR6b0NTVEJhUWZZUGtYT2tVZTJmckhMWkxnQmRHaURkc1JCckVQWTdYVHdQQUFjSlREVkx2MHZlSW95aGM2UGlicVdEaXg4QlRHbnhUU012VVdYRXlHT3pCS2dTeWI4OF9hUGtWalgydEdPUy1Dek5kZWJiMmp0S3BORmJX?oc=5",
+    "domain": "IndexBox",
+    "source_domain": "www.indexbox.io",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T18:01:13+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "The Tower Semiconductor (TSEM) COO Sold Shares. How Much Do They Still Hold? - Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1V2Vy1VSzFaX3NMN3ZQOGRxSmtNbm0yQlRtMXRfY2Z6RndNNjhkV045TElkUVBmY0hhejRwM0ctOU04eXViMld6N3JEdGo3eDhqbV9nUmlpUkdJUDhZZ1BkaXpRYnI2TTVoMGZBc0lrOXdWaHNySHNibE11NVlsM2lKQUVhUmhZU3hESElWcWVPNy1rNmhUdmF0cE5lWm5ERlJUZWc3Wm8xczdRdGNLRzZRYTJ0TEtoV3A5NDZ3THdndGlGekczdUMwRkVZM2FfeEthQVozYndaYzl00gHiAUFVX3lxTE01TkhEWnRjU045NTJ6eEhGVkhpZVoxSXZ6VkppN1R6VlBGN2Fod0pRc3hHbTNGaXF5Rl9BTk1fM285WWhhUDh0Wl9yQTlzQktMVlZuZG41a2UzZFMwUEtyV2o4cTBQZmFwWFNWdVIzWnFkdEZLV2M3QkFfN3BERndHd0t2N1M2bXZ3Nmpha1VpdC1lYUVicVJLTWxuUVBaS3A2QllteDdFa1FqbTZ3NTJsWTd5NzJ2dTRRc01NQ20wSVFzeDBUWTgwb1pNMzMzVGZqdGpudnZXYUxuRlFqVnBWUmc?oc=5",
+    "domain": "Simply Wall St",
+    "source_domain": "simplywall.st",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T12:12:18+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Aehr Test Systems (Nasdaq:AEHR) - Stock Analysis - Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNelIycXZaN1JRTlpIcXg5Q2hZV3VsQ0xPN2M5MnI0ME9ENWlmTkZnZDdNVVBwcEtIU05lZ2hzaURXYnI1ekg3VTRFTHBuZjN0QU14X2EyLVdldjlGdXBHY2dIWW44ckY0b182Yk83a2doYm5KX05wUGltc2N0VVA2dk5R?oc=5",
+    "domain": "Simply Wall St",
+    "source_domain": "simplywall.st",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-08T08:00:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Ciena (NYSE:CIEN) Signals Strong Growth After Record Quarterly Results - Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTBwOVFZRktZbUcyWEcwUmhrSWF6WHpwU2R6blB1VHhSRTNLNFlPdVdyN0FZNG5pMlNtRzVabmswckhrT1pSZEN1aUx4bkJvSjF1RmRCZVpER1hab2dtekhkOGJkYnBHRV9CZnRDbFdOTTBYR2RBRDZxbzQ3Z2Zua1FlTWlpbTdvVmVwQUQzTUczYzE0RE80ZjhUdWtMNVRGa1M4VmhOZHFjNVRFMFg4SDdMRQ?oc=5",
+    "domain": "Kalkine Media",
+    "source_domain": "kalkinemedia.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T14:28:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Optical networks",
+    "headline": "Ceramic Substrate for Optical Transceiver Market to Reach - openPR.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmhYTkxPZXVocTY4NkgtSldoYmJDVFNua2QtWEcxZTlWWnhsNUhjZHdnU1Q4V0pDdjNHckFxMVVlS3ZWQXdrS1UxSmlOTzdEM21lRTdtYVJWVEg2ZlduVEc3VWRMUkpUZk9Banp2ZEdmZVZodHdyenZMc3dYWkxnb1k5VGtqUkFvTG5BbS1wVnZ6ZjZQX2VrRQ?oc=5",
+    "domain": "openPR.com",
+    "source_domain": "www.openpr.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T09:39:25+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Grid equipment",
+    "headline": "2027 Power and Utilities Industry Outlook - Deloitte",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFdaUUt2aGtYS0NKejNSS0oydHlsejlBMmJ3ODB2R1pYV1p5T0tLOHZMQ095cUZqSjdVMHY2blFVWlpnNzhUS0cyNW12VWFYX0RSU1dkcEY1aXVBaHVZTnFwMUoyUWlkUTVXenJCcFdrb2s3S2NZQTBEcERXaDdteEFmaTBVWDlBYkFmMjByRUtrNVpKbVhwRTNrbEtON2ZtbldjUEduUnkyNjFLbVAw?oc=5",
+    "domain": "Deloitte",
+    "source_domain": "www.deloitte.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-08T08:00:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "US stock overhang tests copper’s tight market - ING Think",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWdVY0NrUVdzR2pxa082WnN4d0M0MmRnckRaM3d0TEJHNFhMU1hydm43dTVYMEo3SVNlUkwzVno2cHVuMDdCenJ6aTM4UmlxMDBtX0dscE10bGFfWF8zbjZPX244M3JqQVVidFRETDNLOHhNZ01UaVRDSF84R3RvTWV2ek1scmVTZDYtcW5EdE5HUzVhdFBpNjV4TEs0LXpXanZBd2JqOFJnUQ?oc=5",
+    "domain": "ING Think",
+    "source_domain": "think.ing.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T18:33:10+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Energy’s copper crunch is here - Latitude Media",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CckhKbmhqT2g4ZGdGZjhWR0c2WmtqOV9hVTZvaE40bUU0LWFJbGpDVGp6VEZneDFURno0NzBuclRmdHdrb19wQ1NWbFlBb0tGT18tRFNyRzVsX2hlbl9MZTI5Sk4tOXpKWkVrdHcwajZ5Vjg?oc=5",
+    "domain": "Latitude Media",
+    "source_domain": "www.latitudemedia.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T21:19:27+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Adobe faces tougher questions over AI disruption as analysts cut price targets - Proactive financial news",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa1VFWnJzYS0yNnhnOFREdnVOS1dUREY0M1lUOTNQNHkzSmpMV216SDlfczJzdGViZWZoWGFMSFh6Sm1KZF9RbmkyXzdwaGg1Q3RfaDFoWXBpb0p5c0RfbFNpbWlvdUtRdlJnenVZSFZ2SEMxQmJpLUJYb0puQkhBWl9mU3Z2V0dtbGp6WTRLM0FiS3BLRjBlY3VxamJDeW9QSzduYmk0ZEFydzVhTW9ObzJUQjdBbllCYm9ueS1sQVYyRFlsenctbWVIVEZNdkViT25zSXFHUTUwbTN1TTRIbHhlaw?oc=5",
+    "domain": "Proactive financial news",
+    "source_domain": "www.proactiveinvestors.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T17:20:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Openreach publishes PSTN switch-off report - Comms Business",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGtGdW9Wc2JjM2NrM2hqVmZBREFhRE9ENGJ6bGEwS3lZNndlRXlIdml5MnNveXlydmcxZU1lanRpZ1ZuUDRRMGkyS1FfSEhBZVZ5a1JrcW1IN1VPQmRWVlB3NE9yUzZ6VEJueWFwc1A5dkpEUndGTURSaHFDZDRsRXlDdGxqR1dBeFB6Rm9rMXI?oc=5",
+    "domain": "Comms Business",
+    "source_domain": "www.commsbusiness.co.uk",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T10:53:01+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Copper price gives up gains after Fed hikes rates - Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvbENRQmlfanJvWmhvMWIwN2luR3otcjd0MkpFVjBUVlRHbzJaMWNmc0Y4QXl2X0cxcXFLcDJWeEpXX3ZfWkhLaV9xVkZqSERrT0N4dVJtc3M5a0FGczRLWEl0UTkxTUNSLThSeWkzQkw3Q1oyVHZaMl9wQ3oxQQ?oc=5",
+    "domain": "Mining.com",
+    "source_domain": "www.mining.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T23:18:46+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "US copper imports smash annual record as looming tariffs distort global supplies - Proactive Investors Australia",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWdyd0xoQVhKNlg1MGl1OTVKbGdzOXFjTTloc0FEYkNYTmljWGo5MHBKbWk3S0d2REZUVng2cDZmYko0bU1zb3Zwd3hTdUViMFExSTkwMm5CQS12azlwSGtmeEcySzVIa1dEWkF5aXh5aDlvQlg1RG5YVnpmeENmemNxbVlZUEpOeDljdDV2TlRHLTFwR3JPWS1XOGRGUXdEWGdSOU9MTHNhejhpbmZPSkt6LVg4V0poY2pJdjNB?oc=5",
+    "domain": "Proactive Investors Australia",
+    "source_domain": "www.proactiveinvestors.com.au",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T00:15:02+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "There’s a greener way to close India’s copper gap - The Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTRBYjVpQzMybVF5cjN1cVh1TFRUZ21GSXlUNDBIaHhTSVpJNVkxbFRwaFZ2aTA4bVF6aEhyRmMwMVhNOEJMNU1KVXV0aFhZb2k0T19oQnZIaldTWHI2VU9DMVREdEFacUlqblhUV1FOQ25udHRJQkZyd1M1ZGVhUHhhMWVQMEk5ZDdUVE5fTVljczVDanhtSThwbzdHMy1wY3UtUjRkQzh1Z9IBsAFBVV95cUxQTUVmNjJFc2FSZGpHb0ZBWnpUQi1yZVBwS2FLSVJuRnR5dVFzTUNZbDhhWC1QazN6RFlSaVVUM0ZHLWZ4Q3g3OVFHbGtBYnlCbWhOQklZN1dHa3ludWpHLVdndEZzOGZsdjZNcU04VEtKZzY3dk9fUVhIX2s4TS1OZ2EzWFZmQjhuMzlqQW1IelBIbGpsQVlMdWZIRGdxeUltYk16dGZYS2pzS0pMdmROOQ?oc=5",
+    "domain": "The Indian Express",
+    "source_domain": "indianexpress.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T00:50:41+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Peru’s REINFO Protests Continue as Miners in Apurímac Announce Indefinite Strike - Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc3lBUDVDTlIwSWlWc2dxWFk3bk5wVEJoLTcyMzBtWnM0cWNvb0VhNUNHVlg0alFpcGpUUzA1RUlOMWZHZ2dPV3R3T2trYXE4M0FkMmlNY0xIcnBDMFhjX1FCTDFqbG9LUG5pV1J3ckJUSkpiN2V3V2lEWW9nMVN6RXVreDVJOEhkUHIzQlh5UVVMSVZxR2E4bzlEYjVsbUFaOFRaOU4wcVpSdFRFZ1h0VzVUVWhWOU54TkZFZk9KcTJuRmJrSmp6VldkVE9XWW9vb3BubkhNYVlYYkc3VjVUYlZaeUZ1ejdpWm1vdi1ORUE?oc=5",
+    "domain": "Shanghai Metals Market",
+    "source_domain": "news.metal.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T07:39:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Should Tucumã Mine Suspension Require Action From Ero Copper (TSX:ERO) Investors? - Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVp5WERJMEdIMWcwNWVpY1dwRzZhSjYtZlozS0VMdXNuMG9XT1NmZ1g1a0dRX3J0elB1LXROWkdBNWZnV1pGUnBqY3pDU3ZWcDFXWlpydm1iSzB2Mnc4U3dOam9sbzZRSkE0OWdLXzgyWkJRbHlZNzJXUno3RS0tTkptdERWWHk2M0ZUSkpscVJER21pY0xIS3d2dzVZOWVhZDRiUUstaTVBaVNLSlJodk1lYVJCcFh0OS1tMkVLamhWcF81MGdxa0VPOU7SAdIBQVVfeXFMT29IenRyTjZKMG9BWTNNYUxJM1pDdmRHNU1LZ2pleUpQejRRY3NpU244SEd2WXZid2V5bUJtOHhCd2RGSmpZeXRxNGc4cDVFY002WjRGSlp5LXpocTYyNTZXSG1iazFFc3BnblpRTC1Pb1FuZVMzak9fMXlzSFNmQ2JNX042cTM2TnVVM0dCMnVMOFlGbVduS1FjS25KcERPc1djWTZCQUUyRGZVVEIwNnpWV0FVUVlYYk1RUUhjMG5JYkFEeTNZdnJjQU51aTNuVFRB?oc=5",
+    "domain": "Simply Wall St",
+    "source_domain": "simplywall.st",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T14:12:02+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Copper",
+    "headline": "Long Eaton pub fears closure amid more roadwork chaos before Christmas - Derbyshire Live",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTElyYzgyUm1aZDI4LU9yUmdycVdFb2lpdGxkUEEwRGhuLUE4UHBzNzdUTTlDOXJWMHFZZExQZ1lOUmVqUThFMkw4Zzd5Nk1iRUJBNGFfSzY3NzRqOXdyOXVmaGZiQ0U3azA2bzZZOG9GRW01QWVfLXhGN0VObnVVSFJ5SG9UQldob0hJS05VWdIBlAFBVV95cUxOMmc1M0lHS3VmTTNlY3NhWkFOR2lyZFZGVlhwZWROZ1NDcTdKUC1uU3QwVG04dDVBRkktLVJnYW9KdFotQXVKeDJBMFFDalhTVkoxVnBaWTlwTmd6X1owTDFSdlRxTlZUTEdIcmJPS3ZoMkVqc0RXNm5uTW1JRGVEUWE5Vmx3aUQ1NmttLVRVQU9LcVpT?oc=5",
+    "domain": "Derbyshire Live",
+    "source_domain": "www.derbytelegraph.co.uk",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T06:07:13+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Ports crisis sends shipping giants to Liverpool - Liverpool Business News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ySWxnVTFJZXdQam1QQjB2RTR6UHlKeE1mZTMtbHl0bTdoU3o1b3NTenNQU2h0VkNOUnhuQnZBcGYxZkkwRTI2eThaU2lEYWhMdktHTGhVOFdPNWJfTk4tOUc4cGlqcHFiR2JlRHNaRk1uMmNWRV9VRU9IRdIBf0FVX3lxTE02U0VubFJOY3piSXJvRjY1MHNoT2JiQmtJZjJlX1ZBNnd4Tmd2bmFCLWtDdEtlei1hVnM4M3NvbHZsd25ldS1zamhLc1hDbFJ4N0xPamVZd01RNE5rRVpwTnVJOGN6a1gwcHBoR29NT21TaUg3Q3BRR2Z3d240Zms?oc=5",
+    "domain": "Liverpool Business News",
+    "source_domain": "lbndaily.co.uk",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-03T12:27:24+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Container Shipping Windfall Year Set to Give Way to Vessel Glut - gCaptain",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGZ6TE1oMVItemF3YVN1c3EtZHpaRjYyNG1TYld2Q3RKZ3c4OWpLTTNWVUpqaldTSVNIQl9mQnhnemhrbmJPSWVEaFdiaWZCRlVIYk5BWUNBMjJUSjFOVS1sYUl3Zk9LMDduSFNJLXZUck1acnNSdm81eFdrQmVEbld1OWhIX3EwOEhUdnp3?oc=5",
+    "domain": "gCaptain",
+    "source_domain": "gcaptain.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T08:25:42+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Covid-era levels of container congestion seen as global trade surges - TradeWinds News",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVkNzMEtaRHljcW43SkRORzdTd2lZRlc5V3VheUN2NmJpVlhzcDhaeE9GcUc1cnRjT0JDSFBuNlVZR0c1OVpjTnhSeFZPdWZpaDZoOWlSckQyWHAxRmkzQUVWbERVME45UGl4em5BbnptU251UlMzRmY2aXVlalpiY2tUZUZkLVpnWVV2SjZjSEZDblIzQUluM3U3eGlaWUhYblpKM0V0d3Z6UU13bDk3WG14Vjl4dlVsdXg5NFBaRU45SWlqZnB0U1RZMjJqYU80VDlhVGthVjhnUDJqNFp1cGV4dURnb2IyU3hDckFPNTRVQmRhdWhDVXZ6OVFHczlESzJFbEJ4c3djMjFZclNz?oc=5",
+    "domain": "TradeWinds News",
+    "source_domain": "www.tradewindsnews.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T23:47:46+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Premium Comment The bull case: Mærsk’s strong freight window set to stay open into 2027... - The Loadstar",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjZIbndBVS1iVjQ4MDVVRzB0WVRuNlU1ejg5VVlha29uUUl4Yk9xZ19WSnJ5WHhEQmZHVGpYdElaT1VYSkdycEw3T3huT2N3a201TGg3RS04T0kwUS1OUjV4aDM1NnZvNHhSMGsxeVNUa0pJcFgxMjlSb1B0ODFaYnBtWDZRb3kxd0ttV0Yxd3RELVM3Y1lsd2dsNA?oc=5",
+    "domain": "The Loadstar",
+    "source_domain": "theloadstar.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-07T09:55:42+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Maersk warns of new disruptions in European logistics chains as it completes its return to the Suez Canal - El Estrecho Digital",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRkJnUVBXOXlFM1ByOXVISHlnWWRUdkVzdTRrQm80ZlVIMVJtMl9YR1M1aHhpa0tzVWIxekplMVAxUEUwNlJkc195TEV4dmk5ZHVpek5Vdm5tcmdiblBEQm56Q3NaQV9yR1c2eE5sd0haTUZzc0wxTHYtSzJrWjZZbWtIdWdpNXVra0t5SzgycDJPbUY4LXZLY3VhS1ZUZUxhRWJMdG9MamFiZ2FRNmZTdnNqTGYyMDEycW8zVlA3bDFocGhxWmJhY0Z5bTFOamYyMHE4Vnp5MzQ0emVOX1MybjlPVGxBTTJW?oc=5",
+    "domain": "El Estrecho Digital",
+    "source_domain": "www.elestrechodigital.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T11:37:58+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Williams-Sonoma reports port congestion in the US, higher transport costs - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXRPc1c4V1pVdV81S2U3dEhHdGlLYXR6QU1MRGFTNTdDNDNSYlBreEFld2JuYTEtTy1PY25Kbno4ajVsT3ZlZlpxWmNNLThiYzdnejBVMWV5RlFEc0lrV2dSTmtoVmktRGh1ckl6UmNPaUg5QVZCS0FQZExqVXpCM1FSU2RQZVJUTEZQdFVFMmh4UTZZRXU2dFZXVlVkZ0lGamlNSjNxOA?oc=5",
+    "domain": "Yahoo Finance",
+    "source_domain": "finance.yahoo.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-01T15:41:59+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Yang Ming's November Revenue Hits NT$21.17 Billion, Up Over 66% Year-on-Year; US Section 301 Tariffs and Port Congestion Emerge as Two Major Variables - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ISm5qdWFfUXBwSHdsSTVobFd4Q3hSVFZ3OEJZMlFKNF8yZWx1THJHR3FfQTFLeXlMQmM0MWpVM1BYSjNYLTVYU0JqRndqTXZCUFoxWmctRE8wamxGdWVNUVdjUDh3WDRndUozV3RYNF9RYW5Ta0E?oc=5",
+    "domain": "BigGo Finance",
+    "source_domain": "finance.biggo.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T16:55:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Port Congestion: Protecting Your Inventory with Air Express Alternatives - DHL",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMlVMbnlvQmFNa1d3RTBFYnFrNVdaS3FPTEw0OUhvWVVwVGc0ZjcyS3JSdjV2S2twazBrT2Njd2NsNl80bVk5WW9jQ1IyZWJPY19XM3BwdHB0VDRVRE9obnFUZFlqRzVLZzhZLWR0MGFvRUpjYm5SeXAyOUw5U3pSZ3FoOVhvYXBrYWc5MnVDN1R3anRZUVZQWU95NDlSNmxVVE5ndFZ3VVd4cFJkYUE?oc=5",
+    "domain": "DHL",
+    "source_domain": "www.dhl.com",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T03:53:18+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "How Durban's port congestion is driving Gauteng's warehouse boom - Mail & Guardian",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTElsOEJENV95QlBiWUR2TFFraWdhQmlrbWNQRFZaU1U5VmZ2U2paUTVMMHgyYnlqQXgwdFlic1YzOVljY0x5YTdhVEZleFJYR0FJQmt3cVRKc2ZzN25tNTZiamZDS3kzODhiWERkYWhwRzU5SXRIRnpGbHdQWjg5bk9KRHJjdw?oc=5",
+    "domain": "Mail & Guardian",
+    "source_domain": "mg.co.za",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T22:21:18+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Durban delays weigh on SA’s freight reform rating - Freight News",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSkMwZUhEUEM2dUo3LXVCVGJBUUJZbW1Oejc1ai1idkhKa294ajVhOTd1YTZTbS1SUTR5U1pwTjNMLXJicW1hSlpwYWllbVktQVRyaWxBLVN1WVVQQ3R2UnlBNVRTX05BaHl6RmtzaF94TE51U0NoNHRrcVd0SkoxMjloNHJwWHpwRXUw?oc=5",
+    "domain": "Freight News",
+    "source_domain": "freightnews.co.za",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-10T12:59:00+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "New equipment to boost Durban port's container-handling capacity - Sunday Tribune",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmJORkp2UlhTSHVVaFFLa1IzWkJCV3h5eG1UbXUzZlZyMmkyTmltQ3d1SkpZRHZxb2JYT0stNVVTdVpMV2VIaW13VGdsTzRGQjA3LUp5UHFHbnpaQ1RiOTBiMDNzOXVvMVg2ZTlOWUU4bU43czFwUGdPUFVPQmtrdndSWW0xVVc0Z1ZLRU5sOUlkcS1nRkhnQmxpaWVPQ0JyZE5TWUs3R29zRXhY?oc=5",
+    "domain": "Sunday Tribune",
+    "source_domain": "sundaytribune.co.za",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-02T14:04:46+00:00",
+    "published_at_verified": null,
+    "flags": [
+      "Watchlist search match - unverified"
+    ],
+    "easing": false,
+    "classification": "unverified search result - verify primary report and timing"
+  },
+  {
+    "theme": "Shipping",
+    "headline": "Stage Tour Launches as Shipping Delays and Compatibility Issues Emerge - SuaraGarut.ID",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ienp0Z25nNXBnS0ppVXVtYUhScVkxR0czRS1heGlVNlk4cTBiS2hfSENFYWJLMjR4SHE4X2JQS2RWQk9id3VjY1lNdTZLc2J3Nk9lZ0g0NFQyQUZsV2hhUlNmYVVJYjJfbGc?oc=5",
+    "domain": "SuaraGarut.ID",
+    "source_domain": "suaragarut.id",
+    "news_provider": "Google News RSS",
+    "first_seen_by_agent_at": "2026-12-11T01:31:42+00:00",
+    "feed_publication_at": "2026-12-09T22:29:00+00:00",
     "published_at_verified": null,
     "flags": [
       "Watchlist search match - unverified"
