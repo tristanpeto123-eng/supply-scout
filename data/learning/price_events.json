@@ -2286,9 +2286,27 @@
       "prior_excess_30d": 0.045616
     },
     "market": {
-      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+      "status": "TRACKING",
+      "entry_date": "2026-12-10",
+      "price_source": "Yahoo Finance via yfinance",
+      "price_basis": "split/dividend adjusted Open and Close",
+      "benchmark": "ACWI",
+      "round_trip_cost": 0.006
     },
-    "outcomes": {},
+    "outcomes": {
+      "7": {
+        "status": "PENDING",
+        "target_date": "2026-12-17"
+      },
+      "30": {
+        "status": "PENDING",
+        "target_date": "2027-01-09"
+      },
+      "90": {
+        "status": "PENDING",
+        "target_date": "2027-03-10"
+      }
+    },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
   }
 ]
