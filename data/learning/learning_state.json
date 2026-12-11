@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-10T00:23:44+00:00",
+  "built_at": "2026-12-11T01:32:07+00:00",
   "archive_count": 1500,
-  "cluster_count": 1274,
+  "cluster_count": 1276,
   "dates_first_seen": 41,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,36 +11,24 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 282,
-      "unique_report_clusters": 261,
-      "estimated_duplicate_headlines": 21,
-      "publishers": 127,
+      "articles": 274,
+      "unique_report_clusters": 254,
+      "estimated_duplicate_headlines": 20,
+      "publishers": 120,
       "early_signal_strength": 60,
-      "evidence_headlines": 156,
-      "general_headlines": 126,
-      "older_than_7_days_on_first_seen": 32,
+      "evidence_headlines": 145,
+      "general_headlines": 129,
+      "older_than_7_days_on_first_seen": 31,
       "first_seen_days": 40,
-      "momentum": "RISING",
+      "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 137,
-        "lead_time": 14,
-        "price_power": 12,
-        "supply_relief": 6,
+        "physical_shortage": 125,
+        "lead_time": 11,
+        "price_power": 13,
+        "supply_relief": 7,
         "capacity_additions": 1
       },
       "stories": [
-        {
-          "headline": "Citi Says the NAND Shortage Will Last Until 2028. Here’s Why Sandisk Stock Is Still So Cheap. - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzRsUENfQWdQbWZzbnNUX1JKWmdja2FJaE9SdFlvWW1WYXM1TGRSQmVvMnJvYzZSdUV1ZF9NQkxicnlnanpXRXAtTmk4anEtS25pRXlwY1FoY2N0YXVwOVRyWng1SVJvaHdFazNDLVNFMEpCcV90VzlrdjlUVUZrZDQ1OEpETzBmWjNRWFFnUmZEWTY0UnRRNFI0YVVnZVB0cVBfYm9QTGFHX212MjBhQXBhWkc2eFFOUE1ndm9yS1lld2hXVERpNHk4ODJBaVE?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-10-29T13:09:48+00:00",
-          "first_seen_at": "2026-10-29T15:12:54+00:00",
-          "source": "Barchart.com"
-        },
         {
           "headline": "Dell Shares Retreat as AI Backlog Faces Supply and Margin Risks - Limapagi",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95LW94N2taYnF5NVFuV3ZTc3NHekZGWnQ1NmR0UnVmRzVhZkxOODF1T2NCR3ZLMGUyWTRTUFhRWUg4SURDMmhzUEZ2X2xlZW1aZ2tLdlRPd2l2MEthSEo4MWRIZzE5UQ?oc=5",
@@ -90,41 +78,53 @@
           "source": "ShiftDelete.Net"
         },
         {
-          "headline": "SK Hynix Forecasts Memory Shortage Through 2030 - SuaraGarut.ID",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vLUdMSE1RX3AtM0FtRWN3Vjd6TE5VWXpGVld6NUlBcjZoUk1vYkt1MUM2ZGozX1BfVjNNODAwaUhoMlk4RXJIQ0V2aV9rV0pMYmgzUHV3dnJxcG9JcGFkdlcwcWU?oc=5",
+          "headline": "The Next AI Chip Shortage May Be the Machines That Make HBM - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdV9xZWZKTTFZMnZDWUJFQ090VEtxOW41am1BVnU4bzhGSGdabmRwQ3NscERsMzVwcENURWxPRzZqQlZQUVRRcHpLSGQ4NHVwRXRJQTU1NXE2SjdVMjBZV25aNFQtZDAwTWNrY3VDT1lXX3pib3RnUUNOc2lQeVlQd2NBSW1xUXZkNnFSRWpRcDM2d2ZtOTZUOUxkSEo3bmNBMnhjN2lB?oc=5",
           "reports": 2,
           "publishers": 2,
           "signal_tags": [
             "physical_shortage"
           ],
-          "feed_published_at": "2026-11-05T01:47:39+00:00",
-          "first_seen_at": "2026-11-05T16:27:41+00:00",
-          "source": "SuaraGarut.ID"
+          "feed_published_at": "2026-11-10T15:26:00+00:00",
+          "first_seen_at": "2026-11-10T16:24:53+00:00",
+          "source": "24/7 Wall St."
         },
         {
-          "headline": "Samsung sees AI chip shortage worsening, keeps investors in suspense on returns - WKZO",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUG1QR2VfQmd4U2JTUnBqN3NRVjdVM3NoTndCS3d4MExWRnVCZTFldHBVTVRJM3laM053RnZ6RVhBNHVDUmg3eGl2YWVucmdURjU2bjJQelBRZmFUaU9rNXFMMG9ObWdldndlZnBCVVMtbDdkTmNpakI0UUY3Y0FKeEtvRUI?oc=5",
+          "headline": "AI boom to worsen memory chip shortage in 2027, supply crunch may last until 2029: Deloitte report - ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUDFxUkVxYzNXbUkwcmV2QVdveDJtVy00Z2VrcEN5eUhpNHZuaUQ5TUx0MWt5dTJiMDlnMmdXVUg2N2kxZjRKVU43ZjE2V3VQeXV2aDZMVGFuTFJnckV0bk0wbnZHdVFuV3pGcjV5OEZwalBpUmJTRXhVWDA0MWhaRU9jZHJBekNGYUNsMEgtZWRIczBXYjNDOVowQS00UUN2Q1VyLUdmMi1raGY2ZVV2UkYwMVhIeGFwejBfYUhaNlphY1pwVEFIWVVfMHViN2Q4UnpYY2VFbWgycFJRWjUxejdDVGFPWGlMX1JrM1BkaEhFUXpvX1c0VkZtMnpMM2vSAYQCQVVfeXFMTVFyNDVCQzRWbTBka1R2cUtlQnUxWUZ2MWpPLVNaTnhwSzYxLVNSM3NxVk1FRXhpczQ5NW41Nlh5eHc1Y28xOU9Qem9FRkpuX1Z6NlhXb2R6TVYxRjg4eV94ZnpJNEtFRUZiNXhuVnlpX0pMRUdwOTlXUFY4UjE0aFJEVjg0NGd0YVRwSFJ4c0pzTFB3ZHhuUUhSSmRkLWt0dlFra1dwOVRsSWZXLTlfVlBUX1dmRWp6SWZUdGh5ZmZJOHVHeVdmXzhjWTdGSlo3SmZXRHNaanNuWkpXZkRtVXNDcVl2eWxaNFBnc256Y1VwRzRZbWJzc1dCQXlQSFZTVjNTVlc?oc=5",
           "reports": 2,
-          "publishers": 2,
+          "publishers": 1,
           "signal_tags": [
             "physical_shortage"
           ],
-          "feed_published_at": "2026-10-29T05:17:59+00:00",
-          "first_seen_at": "2026-10-29T15:12:54+00:00",
-          "source": "WKZO"
+          "feed_published_at": "2026-12-04T07:42:27+00:00",
+          "first_seen_at": "2026-12-04T16:58:16+00:00",
+          "source": "ET Enterprise AI"
+        },
+        {
+          "headline": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5",
+          "reports": 2,
+          "publishers": 1,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-29T11:21:00+00:00",
+          "first_seen_at": "2026-12-03T10:12:39+00:00",
+          "source": "ANI News"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 309,
-      "unique_report_clusters": 242,
-      "estimated_duplicate_headlines": 67,
-      "publishers": 99,
+      "articles": 310,
+      "unique_report_clusters": 245,
+      "estimated_duplicate_headlines": 65,
+      "publishers": 101,
       "early_signal_strength": 63,
       "evidence_headlines": 15,
-      "general_headlines": 294,
+      "general_headlines": 295,
       "older_than_7_days_on_first_seen": 35,
       "first_seen_days": 40,
       "momentum": "RISING",
@@ -132,7 +132,7 @@
         "capacity_additions": 1,
         "lead_time": 7,
         "physical_shortage": 8,
-        "demand_accel": 1
+        "demand_accel": 2
       },
       "stories": [
         {
@@ -186,16 +186,6 @@
           "source": "Zacks Investment Research"
         },
         {
-          "headline": "Buy Corning on Solid Q3 Earnings, Guidance and AI Photonics Space Rally - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3FSTW5iMk1NSVlhTVlYeG5vckxyZ0EtcXV2TWtKcjdNdDZ4bnJlcnJxSTYxN3BPbVlYbWItT2ZQc281dWI2ZHNJX2k1X0NBVUpNQ2dLS2lyQkxhNGhBZ0k3ZDlDV0pNVjFpM3RZeWVRRlhlR1Rxcy1hVTdJWVdEMHZvWXY?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-10-29T11:43:00+00:00",
-          "first_seen_at": "2026-10-29T15:12:54+00:00",
-          "source": "Yahoo Finance Australia"
-        },
-        {
           "headline": "Marvell forecasts quarterly revenue largely above estimates - 1470 & 100.3 WMBD",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVdiTm5YSVAtbmRTTS1MNlR4b0V3dmY3UWVFZlN1TTBsUzA0NWpBWDZtWVo2a1Z0UXNXa1ZjZEpXX1ZueElDY2l2bFp2N3N5YVh5Umx6YkdydG5UUnNlN0d2dW4zY0JoeUgzc0dBVmVjU29WRG15VzUyTUhqcjFyM2JfMVpUcTUtZDNYbHh6SEdLUFdRam5zOA?oc=5",
           "reports": 3,
@@ -204,24 +194,34 @@
           "feed_published_at": "2026-12-01T21:46:56+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
           "source": "1470 & 100.3 WMBD"
+        },
+        {
+          "headline": "Oasis Deploys iPronics ONE to Deliver Optical Bandwidth-on-Demand Across Dark Fiber Networks - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnhiUHJzamFmT01ObmhDdHpkSHB0WWRqTTlNekhockZ4bnItbFNWazNFSk5ZYUpqMS0xQlR1eE83b3FPUmJMczNiaURfSGhLN3hYNWlBd3Y3OXJCMDJTd2JkcWNCNnQyWk1UZ3QwVnpCUWVqLWE5RkM2RmczVFJJZl9DX2Q5cS1aRlRN?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-23T13:00:00+00:00",
+          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "source": "Yahoo Finance UK"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Grid equipment",
-      "articles": 284,
-      "unique_report_clusters": 242,
-      "estimated_duplicate_headlines": 42,
-      "publishers": 129,
+      "articles": 276,
+      "unique_report_clusters": 237,
+      "estimated_duplicate_headlines": 39,
+      "publishers": 127,
       "early_signal_strength": 63,
-      "evidence_headlines": 67,
-      "general_headlines": 217,
-      "older_than_7_days_on_first_seen": 34,
+      "evidence_headlines": 66,
+      "general_headlines": 210,
+      "older_than_7_days_on_first_seen": 33,
       "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 28,
+        "lead_time": 27,
         "physical_shortage": 39,
         "demand_accel": 5,
         "capacity_additions": 1
@@ -308,19 +308,19 @@
     },
     {
       "theme": "Copper",
-      "articles": 305,
-      "unique_report_clusters": 262,
+      "articles": 311,
+      "unique_report_clusters": 268,
       "estimated_duplicate_headlines": 43,
-      "publishers": 180,
+      "publishers": 181,
       "early_signal_strength": 59,
-      "evidence_headlines": 53,
-      "general_headlines": 252,
-      "older_than_7_days_on_first_seen": 59,
-      "first_seen_days": 38,
+      "evidence_headlines": 51,
+      "general_headlines": 260,
+      "older_than_7_days_on_first_seen": 58,
+      "first_seen_days": 39,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 52,
         "price_power": 1,
+        "physical_shortage": 50,
         "supply_relief": 2,
         "demand_accel": 3
       },
@@ -404,14 +404,14 @@
     },
     {
       "theme": "Shipping",
-      "articles": 320,
-      "unique_report_clusters": 267,
-      "estimated_duplicate_headlines": 53,
-      "publishers": 191,
+      "articles": 329,
+      "unique_report_clusters": 272,
+      "estimated_duplicate_headlines": 57,
+      "publishers": 192,
       "early_signal_strength": 65,
       "evidence_headlines": 54,
-      "general_headlines": 266,
-      "older_than_7_days_on_first_seen": 39,
+      "general_headlines": 275,
+      "older_than_7_days_on_first_seen": 42,
       "first_seen_days": 41,
       "momentum": "RISING",
       "flags": {
@@ -463,6 +463,16 @@
           "source": "Cape Times"
         },
         {
+          "headline": "Container shipping windfall year set to give way to vessel glut - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYkY5ZHQwOHR2S0ZKUmV4X0dJc0JpTTVlNGxMcTB2a0RXNTRjMDBUdzlNUGRXQ21rREJjZUVvR2I0ZHYzV1RTLWZ3SnFtbFkwX2dFdXNoSndDTVpiWVk3Sjc0NFc2a1luMEZrMXMxY1hidm5ZdXUzOXkzWW1tdGNGQ3dHR2VGeldiTlFCRXM1MTJsQzNQQmlrMzFqaHRaRTBQT3hoYkZhYUJYQmtlc3MwMmRiN2swUnlNS0RnSHNZNmhzQW5KZVRiQ0U4eDJYT3NZRHluclVMV2czVUhFcUNpb2dUNWhoVTc0cXfSAeoBQVVfeXFMUGJGOWR0MDh0dktGSlJleF9HSXNCaU01ZTRsTHEwdmtEVzU0YzAwVHc5TVBkV0Nta0RCY2VFb0diNGR2M1dUUy1md0pxbWxZMF9nRXVzaEp3Q01aYllZN0o3NDRXNmtZbjBGazFzMWNYYnZuWXV1Mzl5M1ltbXRjRkN3R0dlRnpXYk5RQkVzNTEybEMzUEJpazMxamh0WkUwUE94aGJGYWFCWEJrZXNzMDJkYjdrMFJ5TUtEZ0hzWTZoc0FuSmVUYkNFOHgyWE9zWUR5bnJVTFdnM1VIRXFDaW9nVDVoaFU3NHF3?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-09T03:01:00+00:00",
+          "first_seen_at": "2026-12-09T23:25:55+00:00",
+          "source": "The Economic Times"
+        },
+        {
           "headline": "Importers propose empty container depots to ease port congestion - GhanaWeb",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOURzRGZ0OUJYSk1yUzBQdWs3d2JfYmFOVlk4VUFHbGZTNUhhbFNMajZRd29ER3gxMVVSRWROZGhhTHgxMEd5QUExQ19mOUp4YUxLT1djeG81Um5oTlhiMDJmNC1kOVlLVm12cUcyRno1bU13S29yNlVZb25GaGdOckJYQjZCTkQ4SEx2T2ItUzlXNXdrajFYVkRaY3F5YUF0SXgyMEVJbV8xREhGNkRCLWhrd2lqR2tzb1l6aw?oc=5",
           "reports": 3,
@@ -483,16 +493,6 @@
           "feed_published_at": "2026-11-24T18:32:00+00:00",
           "first_seen_at": "2026-11-24T19:29:18+00:00",
           "source": "BusinessNorth"
-        },
-        {
-          "headline": "Retailers face Christmas stock delays amid Durban port congestion - Pretoria News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTZTOGUwMWhEZkhvbWk0WTJkRzh6eVFxRG84cGFxQWZjY0ppdk8wdlRPcFZNdmlCM2FpV1lnNWNsbFd6VVRiczQyZS1lMC1MRWgyUGlBSE1SVmQyYl9wa0thNHZmejJGdHhBcFc2Y0VwWV9NSVFMaUpiYkFwbnlSSzA0RDlwN1FxVGZXTlNydGZ0MEtCcTJieWU2emh3M0NKaE1GYU5acnBIY3gwUk15eXJ1ZXQ3VnVHbUE?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-12-02T07:37:29+00:00",
-          "first_seen_at": "2026-12-04T16:58:16+00:00",
-          "source": "Pretoria News"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
