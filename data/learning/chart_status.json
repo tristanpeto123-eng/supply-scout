@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-11T03:38:26+00:00",
+  "last_attempt_at": "2026-12-12T03:29:35+00:00",
   "market_data_errors": [],
   "symbols_with_ohlcv": [
     "ACWI",
@@ -19,8 +19,8 @@
   },
   "confirmation_status": {
     "CONFIRMED": 0,
-    "NOT_CONFIRMED": 38,
-    "PENDING_3_SESSIONS": 2,
+    "NOT_CONFIRMED": 39,
+    "PENDING_3_SESSIONS": 1,
     "PENDING_5_SESSIONS": 4,
     "MISSING_OHLCV": 0
   },
