@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-13T01:37:33+00:00",
+  "built_at": "2026-12-13T23:45:31+00:00",
   "archive_count": 1500,
   "cluster_count": 1279,
-  "dates_first_seen": 41,
+  "dates_first_seen": 40,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,24 +11,48 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 274,
-      "unique_report_clusters": 255,
-      "estimated_duplicate_headlines": 19,
-      "publishers": 118,
+      "articles": 279,
+      "unique_report_clusters": 257,
+      "estimated_duplicate_headlines": 22,
+      "publishers": 117,
       "early_signal_strength": 60,
-      "evidence_headlines": 141,
-      "general_headlines": 133,
-      "older_than_7_days_on_first_seen": 33,
+      "evidence_headlines": 143,
+      "general_headlines": 136,
+      "older_than_7_days_on_first_seen": 38,
       "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 121,
-        "lead_time": 11,
+        "physical_shortage": 123,
+        "lead_time": 10,
         "price_power": 13,
-        "supply_relief": 8,
+        "supply_relief": 10,
         "capacity_additions": 1
       },
       "stories": [
+        {
+          "headline": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5",
+          "reports": 3,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-29T11:21:00+00:00",
+          "first_seen_at": "2026-12-03T10:12:39+00:00",
+          "source": "ANI News"
+        },
+        {
+          "headline": "DDR5 Spot Prices Fall For Fifth Straight Week, But DRAM Modules Aren't Getting Cheaper - OpenCritic",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUW5NS1ZRb3JvMG0wT2gzRllVcEJwXzFseENERUpqRHQ1czFIOUJ6b0MteWVhZ3F4cUVzc2JQaG50cHYza0FnbWo5Xzd3T0ROQ2E5MFp6b2hqVnVNa0IyU1NZdlhqV1VqUkhFTEtiN1BZNUctX1dxYWxEendYcG5Jbi16bWJuaGdwWTdpVDllS2pFTkVfM0JGUHp1SURjM2Zfb3AzUTRtZzNOQ0pHT2ttdWJ1QnU3VnJyTFE?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "supply_relief"
+          ],
+          "feed_published_at": "2026-12-12T02:58:55+00:00",
+          "first_seen_at": "2026-12-13T00:04:19+00:00",
+          "source": "OpenCritic"
+        },
         {
           "headline": "Dell Shares Retreat as AI Backlog Faces Supply and Margin Risks - Limapagi",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95LW94N2taYnF5NVFuV3ZTc3NHekZGWnQ1NmR0UnVmRzVhZkxOODF1T2NCR3ZLMGUyWTRTUFhRWUg4SURDMmhzUEZ2X2xlZW1aZ2tLdlRPd2l2MEthSEo4MWRIZzE5UQ?oc=5",
@@ -88,45 +112,21 @@
           "feed_published_at": "2026-11-10T15:26:00+00:00",
           "first_seen_at": "2026-11-10T16:24:53+00:00",
           "source": "24/7 Wall St."
-        },
-        {
-          "headline": "AI boom to worsen memory chip shortage in 2027, supply crunch may last until 2029: Deloitte report - ET Enterprise AI",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUDFxUkVxYzNXbUkwcmV2QVdveDJtVy00Z2VrcEN5eUhpNHZuaUQ5TUx0MWt5dTJiMDlnMmdXVUg2N2kxZjRKVU43ZjE2V3VQeXV2aDZMVGFuTFJnckV0bk0wbnZHdVFuV3pGcjV5OEZwalBpUmJTRXhVWDA0MWhaRU9jZHJBekNGYUNsMEgtZWRIczBXYjNDOVowQS00UUN2Q1VyLUdmMi1raGY2ZVV2UkYwMVhIeGFwejBfYUhaNlphY1pwVEFIWVVfMHViN2Q4UnpYY2VFbWgycFJRWjUxejdDVGFPWGlMX1JrM1BkaEhFUXpvX1c0VkZtMnpMM2vSAYQCQVVfeXFMTVFyNDVCQzRWbTBka1R2cUtlQnUxWUZ2MWpPLVNaTnhwSzYxLVNSM3NxVk1FRXhpczQ5NW41Nlh5eHc1Y28xOU9Qem9FRkpuX1Z6NlhXb2R6TVYxRjg4eV94ZnpJNEtFRUZiNXhuVnlpX0pMRUdwOTlXUFY4UjE0aFJEVjg0NGd0YVRwSFJ4c0pzTFB3ZHhuUUhSSmRkLWt0dlFra1dwOVRsSWZXLTlfVlBUX1dmRWp6SWZUdGh5ZmZJOHVHeVdmXzhjWTdGSlo3SmZXRHNaanNuWkpXZkRtVXNDcVl2eWxaNFBnc256Y1VwRzRZbWJzc1dCQXlQSFZTVjNTVlc?oc=5",
-          "reports": 2,
-          "publishers": 1,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-12-04T07:42:27+00:00",
-          "first_seen_at": "2026-12-04T16:58:16+00:00",
-          "source": "ET Enterprise AI"
-        },
-        {
-          "headline": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5",
-          "reports": 2,
-          "publishers": 1,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-29T11:21:00+00:00",
-          "first_seen_at": "2026-12-03T10:12:39+00:00",
-          "source": "ANI News"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 313,
-      "unique_report_clusters": 249,
-      "estimated_duplicate_headlines": 64,
-      "publishers": 103,
+      "articles": 315,
+      "unique_report_clusters": 250,
+      "estimated_duplicate_headlines": 65,
+      "publishers": 104,
       "early_signal_strength": 63,
       "evidence_headlines": 15,
-      "general_headlines": 298,
+      "general_headlines": 300,
       "older_than_7_days_on_first_seen": 36,
-      "first_seen_days": 41,
+      "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
         "lead_time": 7,
@@ -209,20 +209,20 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 268,
-      "unique_report_clusters": 231,
+      "articles": 258,
+      "unique_report_clusters": 221,
       "estimated_duplicate_headlines": 37,
-      "publishers": 128,
+      "publishers": 126,
       "early_signal_strength": 63,
-      "evidence_headlines": 65,
-      "general_headlines": 203,
-      "older_than_7_days_on_first_seen": 33,
+      "evidence_headlines": 62,
+      "general_headlines": 196,
+      "older_than_7_days_on_first_seen": 32,
       "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 39,
-        "lead_time": 26,
+        "lead_time": 24,
         "demand_accel": 5,
+        "physical_shortage": 38,
         "capacity_additions": 1
       },
       "stories": [
@@ -307,21 +307,21 @@
     },
     {
       "theme": "Copper",
-      "articles": 320,
-      "unique_report_clusters": 275,
+      "articles": 326,
+      "unique_report_clusters": 281,
       "estimated_duplicate_headlines": 45,
-      "publishers": 179,
-      "early_signal_strength": 61,
-      "evidence_headlines": 53,
-      "general_headlines": 267,
-      "older_than_7_days_on_first_seen": 58,
-      "first_seen_days": 39,
-      "momentum": "RISING",
+      "publishers": 183,
+      "early_signal_strength": 59,
+      "evidence_headlines": 52,
+      "general_headlines": 274,
+      "older_than_7_days_on_first_seen": 59,
+      "first_seen_days": 38,
+      "momentum": "FLAT/LOWER",
       "flags": {
-        "price_power": 2,
         "physical_shortage": 51,
         "supply_relief": 2,
-        "demand_accel": 3
+        "demand_accel": 3,
+        "price_power": 1
       },
       "stories": [
         {
@@ -403,19 +403,19 @@
     },
     {
       "theme": "Shipping",
-      "articles": 325,
-      "unique_report_clusters": 269,
-      "estimated_duplicate_headlines": 56,
-      "publishers": 192,
+      "articles": 322,
+      "unique_report_clusters": 270,
+      "estimated_duplicate_headlines": 52,
+      "publishers": 188,
       "early_signal_strength": 63,
-      "evidence_headlines": 50,
-      "general_headlines": 275,
-      "older_than_7_days_on_first_seen": 38,
-      "first_seen_days": 41,
-      "momentum": "RISING",
+      "evidence_headlines": 45,
+      "general_headlines": 277,
+      "older_than_7_days_on_first_seen": 40,
+      "first_seen_days": 40,
+      "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 45,
-        "lead_time": 5,
+        "physical_shortage": 39,
+        "lead_time": 6,
         "demand_accel": 1
       },
       "stories": [
@@ -428,18 +428,6 @@
           "feed_published_at": "2026-11-24T12:00:00+00:00",
           "first_seen_at": "2026-11-24T19:29:18+00:00",
           "source": "Modern Ghana"
-        },
-        {
-          "headline": "Freight rates for Russian oil stay at record highs amid tanker shortage, Black Sea risks, sources say - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObTN0UnVEV2RrZW94d3ZQbm5tVU5CNjI4UExzYzJ0dzEzWlB6TlBtQ3pIajBobzBNdXlQQXljRGltdmFqN05xcjBuTE1YZklZbm9SYzFxZnBMMmtOX3pobzF5ZVFycl9xWHJ2Y2pyeUJNeVRLV0kxcm9sSzhiQUVsMUtaRmJBWUVmR090bjFKVlJrbDdNOUNsU2VsUVN2dTJzM3RwaGFHbmhIM2stVE1vdVlHdVZJeGpTWkxhTGMxZVloeFlOd2NJaE9lZ2hBR1NRcTQtNTF2aHhYTmk3aDE3TlI1N2nSAeQBQVVfeXFMTm0zdFJ1RFdka2VveHd2UG5ubVVOQjYyOFBMc2MydHcxM1pQek5QbUN6SGowaG8wTXV5UEF5Y0RpbXZhajdOcXIwbkxNWGZJWW5vUmMxcWZwTDJrTl96aG8xeWVRcnJfcVhydmNqcnlCTXlUS1dJMXJvbEs4YkFFbDFLWkZiQVlFZkdPdG4xSlZSa2w3TTlDbFNlbFFTdnUyczN0cGhhR25oSDNrLVRNb3VZR3VWSXhqU1pMYUxjMWVZaHhZTndjSWhPZWdoQUdTUXE0LTUxdmh4WE5pN2gxN05SNTdp?oc=5",
-          "reports": 4,
-          "publishers": 4,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-10-30T18:15:25+00:00",
-          "first_seen_at": "2026-10-31T14:31:09+00:00",
-          "source": "CNBC TV18"
         },
         {
           "headline": "Maersk raises outlook again as AI buildout, port congestion keep freight rates high - Devdiscourse",
@@ -492,6 +480,16 @@
           "feed_published_at": "2026-11-24T18:32:00+00:00",
           "first_seen_at": "2026-11-24T19:29:18+00:00",
           "source": "BusinessNorth"
+        },
+        {
+          "headline": "Retailers face Christmas stock delays amid Durban port congestion - Pretoria News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTZTOGUwMWhEZkhvbWk0WTJkRzh6eVFxRG84cGFxQWZjY0ppdk8wdlRPcFZNdmlCM2FpV1lnNWNsbFd6VVRiczQyZS1lMC1MRWgyUGlBSE1SVmQyYl9wa0thNHZmejJGdHhBcFc2Y0VwWV9NSVFMaUpiYkFwbnlSSzA0RDlwN1FxVGZXTlNydGZ0MEtCcTJieWU2emh3M0NKaE1GYU5acnBIY3gwUk15eXJ1ZXQ3VnVHbUE?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-02T07:37:29+00:00",
+          "first_seen_at": "2026-12-04T16:58:16+00:00",
+          "source": "Pretoria News"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
