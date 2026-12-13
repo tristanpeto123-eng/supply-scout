@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-12T02:55:27+00:00",
+  "built_at": "2026-12-13T00:04:51+00:00",
   "archive_count": 1500,
-  "cluster_count": 1278,
+  "cluster_count": 1279,
   "dates_first_seen": 41,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,13 +11,13 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 273,
-      "unique_report_clusters": 254,
+      "articles": 274,
+      "unique_report_clusters": 255,
       "estimated_duplicate_headlines": 19,
       "publishers": 118,
       "early_signal_strength": 60,
       "evidence_headlines": 141,
-      "general_headlines": 132,
+      "general_headlines": 133,
       "older_than_7_days_on_first_seen": 33,
       "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
@@ -25,7 +25,7 @@
         "physical_shortage": 121,
         "lead_time": 11,
         "price_power": 13,
-        "supply_relief": 7,
+        "supply_relief": 8,
         "capacity_additions": 1
       },
       "stories": [
@@ -118,21 +118,20 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 315,
-      "unique_report_clusters": 250,
-      "estimated_duplicate_headlines": 65,
-      "publishers": 101,
+      "articles": 313,
+      "unique_report_clusters": 249,
+      "estimated_duplicate_headlines": 64,
+      "publishers": 103,
       "early_signal_strength": 63,
       "evidence_headlines": 15,
-      "general_headlines": 300,
-      "older_than_7_days_on_first_seen": 35,
-      "first_seen_days": 40,
-      "momentum": "RISING",
+      "general_headlines": 298,
+      "older_than_7_days_on_first_seen": 36,
+      "first_seen_days": 41,
+      "momentum": "FLAT/LOWER",
       "flags": {
-        "capacity_additions": 1,
         "lead_time": 7,
         "physical_shortage": 8,
-        "demand_accel": 2
+        "demand_accel": 3
       },
       "stories": [
         {
@@ -210,15 +209,15 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 271,
-      "unique_report_clusters": 234,
+      "articles": 268,
+      "unique_report_clusters": 231,
       "estimated_duplicate_headlines": 37,
       "publishers": 128,
       "early_signal_strength": 63,
       "evidence_headlines": 65,
-      "general_headlines": 206,
+      "general_headlines": 203,
       "older_than_7_days_on_first_seen": 33,
-      "first_seen_days": 41,
+      "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 39,
@@ -308,19 +307,19 @@
     },
     {
       "theme": "Copper",
-      "articles": 315,
-      "unique_report_clusters": 271,
-      "estimated_duplicate_headlines": 44,
+      "articles": 320,
+      "unique_report_clusters": 275,
+      "estimated_duplicate_headlines": 45,
       "publishers": 179,
-      "early_signal_strength": 59,
-      "evidence_headlines": 51,
-      "general_headlines": 264,
+      "early_signal_strength": 61,
+      "evidence_headlines": 53,
+      "general_headlines": 267,
       "older_than_7_days_on_first_seen": 58,
       "first_seen_days": 39,
       "momentum": "RISING",
       "flags": {
-        "price_power": 1,
-        "physical_shortage": 50,
+        "price_power": 2,
+        "physical_shortage": 51,
         "supply_relief": 2,
         "demand_accel": 3
       },
@@ -344,6 +343,16 @@
           "feed_published_at": "2026-11-30T08:15:26+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
           "source": "Devon Live"
+        },
+        {
+          "headline": "Copper rises as market eyes demand signals from US Fed meeting - The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16X1h4UHVLeXhCaGU3UkUyRUxONU1zUzRDZGRMdHZyT1hud2o5U0l6RkhuSFVHR1BzYzBDZnFPV2hQRUlvNzM5akxpbS1LX1ND?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-12T15:13:45+00:00",
+          "first_seen_at": "2026-12-13T00:04:19+00:00",
+          "source": "The Edge Malaysia"
         },
         {
           "headline": "Two Chinese Copper Smelters Blend Concentrate Overseas to Boost Supply, Sources Say - The China-Global South Project",
@@ -388,35 +397,26 @@
           "feed_published_at": "2026-11-23T13:19:04+00:00",
           "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "Benzinga"
-        },
-        {
-          "headline": "Bedfordshire cable theft causes 'extensive' internet disruption - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWlByanpLbHNhSjEyVHJvREZRSTVRMk8yQmp2WkFVTWh4RWhwM1Y5el9JUGFzU3pEVmxVTHNBM0FTZUpJX0hhdE9keGZ5MWZnVnN6VHBiMkhNbC0xWFE?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-06T13:57:04+00:00",
-          "first_seen_at": "2026-11-07T14:53:42+00:00",
-          "source": "BBC"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 326,
+      "articles": 325,
       "unique_report_clusters": 269,
-      "estimated_duplicate_headlines": 57,
-      "publishers": 189,
+      "estimated_duplicate_headlines": 56,
+      "publishers": 192,
       "early_signal_strength": 63,
-      "evidence_headlines": 54,
-      "general_headlines": 272,
-      "older_than_7_days_on_first_seen": 37,
+      "evidence_headlines": 50,
+      "general_headlines": 275,
+      "older_than_7_days_on_first_seen": 38,
       "first_seen_days": 41,
       "momentum": "RISING",
       "flags": {
-        "physical_shortage": 47,
-        "lead_time": 7
+        "physical_shortage": 45,
+        "lead_time": 5,
+        "demand_accel": 1
       },
       "stories": [
         {
