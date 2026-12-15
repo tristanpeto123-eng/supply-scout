@@ -1237,8 +1237,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-12-10"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-10",
+        "stock_return_pct": -1.07,
+        "benchmark_return_pct": -5.78,
+        "excess_after_cost_pct": 4.11,
+        "label": "NEUTRAL",
+        "known_after": "2026-12-10",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -1992,8 +1998,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-10"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-10",
+        "stock_return_pct": -4.32,
+        "benchmark_return_pct": -3.86,
+        "excess_after_cost_pct": -1.06,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-12-10",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -2037,8 +2049,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-10"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-10",
+        "stock_return_pct": -9.93,
+        "benchmark_return_pct": -3.86,
+        "excess_after_cost_pct": -6.67,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-12-10",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -2319,6 +2337,60 @@
         "target_date": "2027-03-10"
       }
     },
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Memory chips|MU|2026-W51",
+    "theme": "Memory chips",
+    "ticker": "MU",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-15T05:02:05+00:00",
+    "snapshot_locked": true,
+    "headline": "Samsung Warns AI Memory Shortage Could Worsen in 2027 - eWeek",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40Q2tYV3VRak5LVVBGOXY4eWZsYTlteWhZSmp1d0JEcGNYc0JfRGtieE5TaFREbW1tWE9ZTmd6eTZLYVF4MmlfQVZURGJPc1lPbTRnZWQxbWlhMHkxVnZkVFgyeGR0eWdEcjRtdVZrenExdTlxQ29kdQ?oc=5",
+    "source_domain": "eWeek",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 3,
+      "publisher_count": 3,
+      "publication_lag": 0.78,
+      "prior_excess_30d": 0.021501
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Shipping|ZIM|2026-W51",
+    "theme": "Shipping",
+    "ticker": "ZIM",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-15T05:02:05+00:00",
+    "snapshot_locked": true,
+    "headline": "Tanker shortage unlikely, freight to stay elevated through 2027: Goldman Sachs - Investify",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmVsVGhoeFNWSjZkZTcyRFVvdjZoMDJGLXBXVDc3UnRpWG1valpzUHg0bGlwbjhOZ0didDVTNzRKb0lmR0hfM3hKbS1EYjNkelBhM21XbTNwaTctMUhfejdxekNyTE5zOUlGbnZfV2pFZ1VkdFg3aVhjN0hQS3pxZzRVNWFQTTB4RUVwSC1NUGNYR3psS2FLem44Zml1d1REU1kxUTJldGcySjZXbWtmTGFFemNQM3Fpb3FN?oc=5",
+    "source_domain": "Investify",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 2,
+      "publisher_count": 2,
+      "publication_lag": 0.92,
+      "prior_excess_30d": 0.236634
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
   }
 ]
