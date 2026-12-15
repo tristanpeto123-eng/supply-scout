@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-14T01:25:12+00:00",
+  "built_at": "2026-12-15T05:02:28+00:00",
   "archive_count": 1500,
-  "cluster_count": 1279,
+  "cluster_count": 1281,
   "dates_first_seen": 40,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,21 +11,21 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 279,
-      "unique_report_clusters": 257,
+      "articles": 275,
+      "unique_report_clusters": 253,
       "estimated_duplicate_headlines": 22,
-      "publishers": 117,
+      "publishers": 115,
       "early_signal_strength": 60,
-      "evidence_headlines": 143,
-      "general_headlines": 136,
+      "evidence_headlines": 141,
+      "general_headlines": 134,
       "older_than_7_days_on_first_seen": 38,
-      "first_seen_days": 40,
+      "first_seen_days": 39,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 123,
-        "lead_time": 10,
-        "price_power": 13,
+        "lead_time": 9,
         "supply_relief": 10,
+        "price_power": 12,
         "capacity_additions": 1
       },
       "stories": [
@@ -118,15 +118,15 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 315,
-      "unique_report_clusters": 250,
-      "estimated_duplicate_headlines": 65,
-      "publishers": 104,
+      "articles": 308,
+      "unique_report_clusters": 245,
+      "estimated_duplicate_headlines": 63,
+      "publishers": 101,
       "early_signal_strength": 63,
       "evidence_headlines": 15,
-      "general_headlines": 300,
+      "general_headlines": 293,
       "older_than_7_days_on_first_seen": 36,
-      "first_seen_days": 40,
+      "first_seen_days": 39,
       "momentum": "FLAT/LOWER",
       "flags": {
         "lead_time": 7,
@@ -209,21 +209,21 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 258,
-      "unique_report_clusters": 221,
+      "articles": 255,
+      "unique_report_clusters": 218,
       "estimated_duplicate_headlines": 37,
-      "publishers": 126,
+      "publishers": 129,
       "early_signal_strength": 63,
-      "evidence_headlines": 62,
-      "general_headlines": 196,
-      "older_than_7_days_on_first_seen": 32,
-      "first_seen_days": 40,
+      "evidence_headlines": 61,
+      "general_headlines": 194,
+      "older_than_7_days_on_first_seen": 33,
+      "first_seen_days": 39,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 24,
-        "demand_accel": 5,
+        "capacity_additions": 2,
+        "lead_time": 23,
         "physical_shortage": 38,
-        "capacity_additions": 1
+        "demand_accel": 4
       },
       "stories": [
         {
@@ -271,6 +271,16 @@
           "source": "PR Newswire"
         },
         {
+          "headline": "Switchgear Market to Hit USD 163.7 Billion by 2034 as AI Data Centers Meet the SF6 Ban: Maximize Market Research - Fidelity Investments",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTdhQmdJUWRNLVlodE9TNEpXSWhnYXVDX1RUUWthT09WRUg2QVcxS09QME0waXd0M3RFYmQ2SU84TFBLbEhxSGxpT0Q1TDJ5NHNRZHF6TjYzWm5XV3MwNG0xWTdfN2NCNFY5emZsQzZDWjRfQXI0UDk1WUdFamxLMjlxMzF0aWNXcFdGLXhR?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-07T15:45:30+00:00",
+          "first_seen_at": "2026-12-07T21:50:47+00:00",
+          "source": "Fidelity Investments"
+        },
+        {
           "headline": "US grid equipment shortage looms as study warns of higher power bills and more outages - Yahoo",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhpUHNmRzRraVpQc0FRbkRpb2NMMnZPa0pqaWg3dnlQZGhkSnpnWEhDZVlOQnhfNnNWNnRjSlNMeWVkQWltMWZZdnZzalZhMWdSVm9leWpSV1MzQjdjYVZrQThjaEtzVkdRZmQ0YmJNSmZoVXRnWXNGSjhzU09zNzVKa3p3U2ZlNDZxVHd2NA?oc=5",
           "reports": 3,
@@ -291,34 +301,24 @@
           "feed_published_at": "2026-11-26T08:52:57+00:00",
           "first_seen_at": "2026-11-26T18:24:13+00:00",
           "source": "Energetica India Magazine"
-        },
-        {
-          "headline": "Atlanta Electricals wins ₹523.21 crore APTRANSCO transformer deal - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmxrMzhJYXFNTWhWbG44RHpEWTBzQTlFeTRGc0VIZHlwNmVtUG9KRmpIZVg2MTBxU0dGSWhyR3k2eERCUkl1UmFCWTBnUzlpQ21BYnFPTWo4Z2dUX0Z4VzItSWdocE9KdU5Cd1RyZGJHT0ZEZF94Mm8yVjNELS14bmVYbUZBdGVUWUdHVy1nRkotNnBaRkxreE9PSUNpdkRQTnBBOVUzRVNvbEI4VFBsSWgtZVh0SGFjYm82ZmEzV3ZfZw?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-25T14:26:22+00:00",
-          "first_seen_at": "2026-12-05T17:11:37+00:00",
-          "source": "scanx.trade"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Copper",
-      "articles": 326,
-      "unique_report_clusters": 281,
-      "estimated_duplicate_headlines": 45,
-      "publishers": 183,
+      "articles": 333,
+      "unique_report_clusters": 290,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 188,
       "early_signal_strength": 59,
-      "evidence_headlines": 52,
-      "general_headlines": 274,
+      "evidence_headlines": 49,
+      "general_headlines": 284,
       "older_than_7_days_on_first_seen": 59,
-      "first_seen_days": 38,
+      "first_seen_days": 37,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 51,
+        "physical_shortage": 48,
         "supply_relief": 2,
         "demand_accel": 3,
         "price_power": 1
@@ -347,8 +347,8 @@
         {
           "headline": "Copper rises as market eyes demand signals from US Fed meeting - The Edge Malaysia",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16X1h4UHVLeXhCaGU3UkUyRUxONU1zUzRDZGRMdHZyT1hud2o5U0l6RkhuSFVHR1BzYzBDZnFPV2hQRUlvNzM5akxpbS1LX1ND?oc=5",
-          "reports": 3,
-          "publishers": 3,
+          "reports": 4,
+          "publishers": 4,
           "signal_tags": [],
           "feed_published_at": "2026-12-12T15:13:45+00:00",
           "first_seen_at": "2026-12-13T00:04:19+00:00",
@@ -363,16 +363,6 @@
           "feed_published_at": "2026-11-23T01:44:26+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
           "source": "The China-Global South Project"
-        },
-        {
-          "headline": "One million at risk as final deadline set for landline switch off - Essex Live",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTc2ZGFkdGp3Z0xtWURLaFJRcnpyZDVEUV9nbTVkWVpmQnFBTWhvaWtycDNFZ1dJMmtMUzFuSFh6bE9uWXNTWkpwU0phM2xHRHJ6b0VZV1RsTHBsNXpVamdxRVVwcmo5OXQ2ZHdSN0llNTBZa2Jsa3g2WjkzWlFBOTRfY09YUm4xUEJMMmVSWQ?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-02T10:53:18+00:00",
-          "first_seen_at": "2026-11-02T18:19:52+00:00",
-          "source": "Essex Live"
         },
         {
           "headline": "AI boom threatens circuit board crunch rivaling pandemic-era chip shortage - news.lavx.hu",
@@ -397,24 +387,34 @@
           "feed_published_at": "2026-11-23T13:19:04+00:00",
           "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "Benzinga"
+        },
+        {
+          "headline": "Bedfordshire cable theft causes 'extensive' internet disruption - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWlByanpLbHNhSjEyVHJvREZRSTVRMk8yQmp2WkFVTWh4RWhwM1Y5el9JUGFzU3pEVmxVTHNBM0FTZUpJX0hhdE9keGZ5MWZnVnN6VHBiMkhNbC0xWFE?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-06T13:57:04+00:00",
+          "first_seen_at": "2026-11-07T14:53:42+00:00",
+          "source": "BBC"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 322,
-      "unique_report_clusters": 270,
-      "estimated_duplicate_headlines": 52,
-      "publishers": 188,
+      "articles": 329,
+      "unique_report_clusters": 275,
+      "estimated_duplicate_headlines": 54,
+      "publishers": 195,
       "early_signal_strength": 63,
-      "evidence_headlines": 45,
-      "general_headlines": 277,
-      "older_than_7_days_on_first_seen": 40,
+      "evidence_headlines": 49,
+      "general_headlines": 280,
+      "older_than_7_days_on_first_seen": 41,
       "first_seen_days": 40,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 39,
+        "physical_shortage": 43,
         "lead_time": 6,
         "demand_accel": 1
       },
