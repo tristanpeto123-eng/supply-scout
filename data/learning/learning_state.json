@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-16T04:34:04+00:00",
+  "built_at": "2026-12-16T18:56:06+00:00",
   "archive_count": 1500,
   "cluster_count": 1282,
-  "dates_first_seen": 39,
+  "dates_first_seen": 38,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,22 +11,22 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 279,
-      "unique_report_clusters": 255,
+      "articles": 275,
+      "unique_report_clusters": 251,
       "estimated_duplicate_headlines": 24,
-      "publishers": 115,
+      "publishers": 113,
       "early_signal_strength": 60,
-      "evidence_headlines": 138,
-      "general_headlines": 141,
+      "evidence_headlines": 132,
+      "general_headlines": 143,
       "older_than_7_days_on_first_seen": 39,
-      "first_seen_days": 39,
+      "first_seen_days": 38,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 120,
-        "lead_time": 9,
-        "supply_relief": 10,
+        "physical_shortage": 114,
         "price_power": 12,
-        "capacity_additions": 1
+        "capacity_additions": 1,
+        "supply_relief": 9,
+        "lead_time": 8
       },
       "stories": [
         {
@@ -118,20 +118,20 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 309,
-      "unique_report_clusters": 245,
-      "estimated_duplicate_headlines": 64,
-      "publishers": 100,
+      "articles": 313,
+      "unique_report_clusters": 251,
+      "estimated_duplicate_headlines": 62,
+      "publishers": 101,
       "early_signal_strength": 63,
       "evidence_headlines": 14,
-      "general_headlines": 295,
-      "older_than_7_days_on_first_seen": 37,
-      "first_seen_days": 39,
+      "general_headlines": 299,
+      "older_than_7_days_on_first_seen": 38,
+      "first_seen_days": 38,
       "momentum": "FLAT/LOWER",
       "flags": {
         "lead_time": 6,
         "physical_shortage": 8,
-        "demand_accel": 3
+        "demand_accel": 4
       },
       "stories": [
         {
@@ -197,7 +197,7 @@
         {
           "headline": "SMTC Plunges 34% in 6 Months: Should You Buy, Sell or Hold the Stock? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE54VHMtYndzQ1ZqR1pQTkRKNE1RZV9UZ05wbldBdnRYR1ZfZzRWRElGVlBEdkNuMTd3dlpnaUNUSmU3S1RxNTVPTXBsMjZqWHdlMWJILXh3TUY5QmJfV21MVGVpSWRZcWU1RkxDNnpoRUZ0d2FndUotNWUzc0kzYXBGRXRsSXBmdmVrTzhqSzBiR05jUkJTV216amFzNm9Hc0pIM2ZmV3pwNF92SG5xUXJzblpwZHhVaWdRLVFB?oc=5",
-          "reports": 3,
+          "reports": 4,
           "publishers": 2,
           "signal_tags": [],
           "feed_published_at": "2026-12-07T13:39:00+00:00",
@@ -209,21 +209,21 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 247,
-      "unique_report_clusters": 210,
+      "articles": 244,
+      "unique_report_clusters": 207,
       "estimated_duplicate_headlines": 37,
-      "publishers": 128,
+      "publishers": 127,
       "early_signal_strength": 63,
       "evidence_headlines": 61,
-      "general_headlines": 186,
+      "general_headlines": 183,
       "older_than_7_days_on_first_seen": 33,
-      "first_seen_days": 39,
+      "first_seen_days": 38,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "capacity_additions": 2,
-        "lead_time": 23,
-        "physical_shortage": 38,
-        "demand_accel": 4
+        "physical_shortage": 39,
+        "demand_accel": 4,
+        "lead_time": 22,
+        "capacity_additions": 1
       },
       "stories": [
         {
@@ -307,18 +307,18 @@
     },
     {
       "theme": "Copper",
-      "articles": 336,
-      "unique_report_clusters": 294,
-      "estimated_duplicate_headlines": 42,
-      "publishers": 190,
+      "articles": 338,
+      "unique_report_clusters": 295,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 191,
       "early_signal_strength": 56,
-      "evidence_headlines": 48,
-      "general_headlines": 288,
-      "older_than_7_days_on_first_seen": 57,
-      "first_seen_days": 37,
+      "evidence_headlines": 51,
+      "general_headlines": 287,
+      "older_than_7_days_on_first_seen": 56,
+      "first_seen_days": 36,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 47,
+        "physical_shortage": 50,
         "supply_relief": 3,
         "demand_accel": 4,
         "price_power": 1
@@ -355,6 +355,18 @@
           "source": "The Edge Malaysia"
         },
         {
+          "headline": "BHP Shares Rise as Miner Bets Big on Copper Shortage Despite Output Dip - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFlZWjVNUWd4d3VNMGs0RmtUb1lvVmlyWlJQWVBmOWxxOFdzU2M3MEwwaHdsYjZKYjQ4emxWOHFJNUxXdnhjaFh5YUlHdk03QVNNc1RYa19jZkV6cG1zZU9sa0JHUG1GZEVFYVJQclMtaERHeUpvTUtCbHhpTnhBcGZvREd2SURfUXFRWkw4RjBLYnpJcWotZUVNUHhaenY2ZFhfUHZ1NjhiX0F3T0ZHYmh0a3BrWTlka0Q1dHE0eG13NVpzRjc5MTRHZw?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-23T13:19:04+00:00",
+          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "source": "Benzinga"
+        },
+        {
           "headline": "Two Chinese Copper Smelters Blend Concentrate Overseas to Boost Supply, Sources Say - The China-Global South Project",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3RoTjlCYVMyZnpReHZxSDFHR3ZOODY4YmFVNVM1WEF2VFJSTXZWa3ZWdDQ0UjBjVm5fSWk0d3hIUzVyNDJ3NU5zV3JjMEljWFBFS1IyUkhNR05GZkFkTGNzMEtTRkcyZmdHVHdDYVByZWctTDg0Z2FILTlNZG9LN2otREZkVmlpLTdEdEZ3?oc=5",
           "reports": 3,
@@ -377,18 +389,6 @@
           "source": "news.lavx.hu"
         },
         {
-          "headline": "BHP Shares Rise as Miner Bets Big on Copper Shortage Despite Output Dip - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFlZWjVNUWd4d3VNMGs0RmtUb1lvVmlyWlJQWVBmOWxxOFdzU2M3MEwwaHdsYjZKYjQ4emxWOHFJNUxXdnhjaFh5YUlHdk03QVNNc1RYa19jZkV6cG1zZU9sa0JHUG1GZEVFYVJQclMtaERHeUpvTUtCbHhpTnhBcGZvREd2SURfUXFRWkw4RjBLYnpJcWotZUVNUHhaenY2ZFhfUHZ1NjhiX0F3T0ZHYmh0a3BrWTlka0Q1dHE0eG13NVpzRjc5MTRHZw?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-23T13:19:04+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
-          "source": "Benzinga"
-        },
-        {
           "headline": "Bedfordshire cable theft causes 'extensive' internet disruption - BBC",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWlByanpLbHNhSjEyVHJvREZRSTVRMk8yQmp2WkFVTWh4RWhwM1Y5el9JUGFzU3pEVmxVTHNBM0FTZUpJX0hhdE9keGZ5MWZnVnN6VHBiMkhNbC0xWFE?oc=5",
           "reports": 2,
@@ -403,15 +403,15 @@
     },
     {
       "theme": "Shipping",
-      "articles": 329,
+      "articles": 330,
       "unique_report_clusters": 278,
-      "estimated_duplicate_headlines": 51,
-      "publishers": 196,
+      "estimated_duplicate_headlines": 52,
+      "publishers": 198,
       "early_signal_strength": 63,
       "evidence_headlines": 49,
-      "general_headlines": 280,
+      "general_headlines": 281,
       "older_than_7_days_on_first_seen": 43,
-      "first_seen_days": 39,
+      "first_seen_days": 38,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 43,
@@ -460,14 +460,14 @@
           "source": "The Economic Times"
         },
         {
-          "headline": "Importers propose empty container depots to ease port congestion - GhanaWeb",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOURzRGZ0OUJYSk1yUzBQdWs3d2JfYmFOVlk4VUFHbGZTNUhhbFNMajZRd29ER3gxMVVSRWROZGhhTHgxMEd5QUExQ19mOUp4YUxLT1djeG81Um5oTlhiMDJmNC1kOVlLVm12cUcyRno1bU13S29yNlVZb25GaGdOckJYQjZCTkQ4SEx2T2ItUzlXNXdrajFYVkRaY3F5YUF0SXgyMEVJbV8xREhGNkRCLWhrd2lqR2tzb1l6aw?oc=5",
+          "headline": "Intermodal demand brings container congestion at Southern California ports: Analysis - Trains Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbFdaWTc0RHNwMzVaVHlwa3BHRU1zYkxYWEt1VVVDajlMR05YSXR4T1FGa24ySXRvVEhITkNjdEtiaHpWSWdZTmx4X2ZxZDctVllqNWx6Z01LTnR0a1h1T18wUEhGTk9OMzFZT3lHMEItdEVjbzkzYjZIUURpaTYxMjd4SEMyaC13Vm1wMElzQTlCQzMtNnExUHRpR0dnN0lRdWlpY1doYU9sSklNeElWSGNGS192b2VoZ2JENF9mRWxRQ2x5UXpyTVZn?oc=5",
           "reports": 3,
           "publishers": 3,
           "signal_tags": [],
-          "feed_published_at": "2026-11-04T13:12:10+00:00",
-          "first_seen_at": "2026-11-04T16:17:38+00:00",
-          "source": "GhanaWeb"
+          "feed_published_at": "2026-12-11T20:56:30+00:00",
+          "first_seen_at": "2026-12-12T01:29:12+00:00",
+          "source": "Trains Magazine"
         },
         {
           "headline": "Updated Minnesota Truck Parking Study provides new roadmap to address state’s truck parking shortage - BusinessNorth",
