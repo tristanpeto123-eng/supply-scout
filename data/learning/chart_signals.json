@@ -4538,5 +4538,76 @@
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
     }
+  },
+  {
+    "id": "Copper|FCX|2026-W51",
+    "ticker": "FCX",
+    "theme": "Copper",
+    "signal_time": "2026-12-16T03:43:01+00:00",
+    "headline": "Copper Miners Set for Worst Quarter Since 2022 as Prices Fall - News and Statistics - IndexBox",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2htRWhrQkltMld0RXVNVHcwQjNiN3NYNU05c3F0eGZUeXJnSkxCcmQ4aDlnVnFmLTNvcmNYYzd6MXByV050SXpzVFhsMk0zeEd3dDZxTkp2NXlMdVctUmthTFRqeGw1MENJSm9qUmRvYTVmdFhaZVkyM25PUm5wWk1xeHc4cE1pZWxVeGNQcw?oc=5",
+    "chart_indication": {
+      "status": "WEAK_CHART",
+      "strength": 1,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": false
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": false
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-14",
+        "close": 48.779999,
+        "sma20": 51.4165,
+        "sma50": 60.331729,
+        "sma200": 63.769299,
+        "rsi14": 47.17,
+        "atr14_pct": 4.28,
+        "volume_vs_20d": 0.92,
+        "relative_strength_20d_pct": -10.54,
+        "relative_strength_60d_pct": -22.69,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 59.240002,
+        "distance_above_sma20_pct": -5.13,
+        "completed_bars_available": 342
+      },
+      "as_of": "2026-12-14",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-16T04:47:15+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
   }
 ]
