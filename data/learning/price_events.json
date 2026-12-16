@@ -1294,8 +1294,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-12-11"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-11",
+        "stock_return_pct": -17.14,
+        "benchmark_return_pct": -6.44,
+        "excess_after_cost_pct": -11.31,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-12-11",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -1345,8 +1351,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-12-11"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-11",
+        "stock_return_pct": 20.25,
+        "benchmark_return_pct": -6.44,
+        "excess_after_cost_pct": 26.09,
+        "label": "OUTPERFORM",
+        "known_after": "2026-12-11",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
@@ -2386,6 +2398,33 @@
       "publisher_count": 2,
       "publication_lag": 0.92,
       "prior_excess_30d": 0.236634
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Copper|FCX|2026-W51",
+    "theme": "Copper",
+    "ticker": "FCX",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-16T03:43:01+00:00",
+    "snapshot_locked": true,
+    "headline": "Copper Miners Set for Worst Quarter Since 2022 as Prices Fall - News and Statistics - IndexBox",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2htRWhrQkltMld0RXVNVHcwQjNiN3NYNU05c3F0eGZUeXJnSkxCcmQ4aDlnVnFmLTNvcmNYYzd6MXByV050SXpzVFhsMk0zeEd3dDZxTkp2NXlMdVctUmthTFRqeGw1MENJSm9qUmRvYTVmdFhaZVkyM25PUm5wWk1xeHc4cE1pZWxVeGNQcw?oc=5",
+    "source_domain": "IndexBox",
+    "features": {
+      "scarcity": 0,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 1,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 1.26,
+      "prior_excess_30d": -0.105398
     },
     "market": {
       "status": "WAITING_FOR_NEXT_TRADING_SESSION"
