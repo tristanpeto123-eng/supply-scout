@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-19T15:13:32+00:00",
+  "built_at": "2026-12-20T14:31:08+00:00",
   "archive_count": 1500,
-  "cluster_count": 1285,
+  "cluster_count": 1283,
   "dates_first_seen": 36,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -12,17 +12,17 @@
     {
       "theme": "Memory chips",
       "articles": 303,
-      "unique_report_clusters": 276,
-      "estimated_duplicate_headlines": 27,
-      "publishers": 123,
+      "unique_report_clusters": 275,
+      "estimated_duplicate_headlines": 28,
+      "publishers": 124,
       "early_signal_strength": 60,
-      "evidence_headlines": 143,
-      "general_headlines": 160,
-      "older_than_7_days_on_first_seen": 41,
+      "evidence_headlines": 142,
+      "general_headlines": 161,
+      "older_than_7_days_on_first_seen": 42,
       "first_seen_days": 35,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 121,
+        "physical_shortage": 120,
         "price_power": 13,
         "capacity_additions": 1,
         "supply_relief": 9,
@@ -67,6 +67,18 @@
           "source": "Limapagi"
         },
         {
+          "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-12-18T06:14:56+00:00",
+          "first_seen_at": "2026-12-18T14:59:08+00:00",
+          "source": "Reuters"
+        },
+        {
           "headline": "Global Automakers Go to Great Lengths to Avoid Resurgence of Semiconductor Shortage Amid AI Boom - mnews.sbs.co.kr",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92TlN6RFlwUDEtVVBlSFlPWDc4SWp2MURQajJZeFpGaGttSTZuVHBiN0J0LW1ueVdUanpYNWwxaDZpbTZiUkExRENZZDlKeER1NGZZT2RCeHJmeDBDTzJJSGxUQmtPMlRUcFZQclpn?oc=5",
           "reports": 2,
@@ -101,33 +113,21 @@
           "feed_published_at": "2026-11-21T22:06:15+00:00",
           "first_seen_at": "2026-11-22T16:15:08+00:00",
           "source": "TradingKey"
-        },
-        {
-          "headline": "Samsung's 2027 DRAM Supply Is Reportedly Already Sold Out - ShiftDelete.Net",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DRVhReE5aZ1k0SllJODRlWUhOekUwb1FnOUFYeGZPal9WQ1BQTDlZOTBOVU8xZ0tYUktXdDdQYWNZZ0RST3U3ck1HTDQzQjNtVDJfVnVFV0hKT0wxVDB4Y2tYRlVVS0lDWkY1cg?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "lead_time"
-          ],
-          "feed_published_at": "2026-11-24T05:47:42+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "ShiftDelete.Net"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 296,
-      "unique_report_clusters": 236,
+      "articles": 297,
+      "unique_report_clusters": 237,
       "estimated_duplicate_headlines": 60,
       "publishers": 104,
       "early_signal_strength": 61,
       "evidence_headlines": 9,
-      "general_headlines": 287,
-      "older_than_7_days_on_first_seen": 38,
-      "first_seen_days": 35,
+      "general_headlines": 288,
+      "older_than_7_days_on_first_seen": 39,
+      "first_seen_days": 36,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 6,
@@ -210,18 +210,18 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 224,
-      "unique_report_clusters": 189,
+      "articles": 220,
+      "unique_report_clusters": 185,
       "estimated_duplicate_headlines": 35,
-      "publishers": 120,
+      "publishers": 118,
       "early_signal_strength": 63,
-      "evidence_headlines": 60,
-      "general_headlines": 164,
-      "older_than_7_days_on_first_seen": 31,
-      "first_seen_days": 35,
+      "evidence_headlines": 59,
+      "general_headlines": 161,
+      "older_than_7_days_on_first_seen": 28,
+      "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 23,
+        "lead_time": 22,
         "physical_shortage": 37,
         "demand_accel": 3,
         "capacity_additions": 1
@@ -308,18 +308,18 @@
     },
     {
       "theme": "Copper",
-      "articles": 346,
-      "unique_report_clusters": 303,
+      "articles": 348,
+      "unique_report_clusters": 305,
       "estimated_duplicate_headlines": 43,
-      "publishers": 196,
+      "publishers": 200,
       "early_signal_strength": 56,
-      "evidence_headlines": 51,
-      "general_headlines": 295,
-      "older_than_7_days_on_first_seen": 58,
+      "evidence_headlines": 50,
+      "general_headlines": 298,
+      "older_than_7_days_on_first_seen": 59,
       "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 50,
+        "physical_shortage": 49,
         "supply_relief": 3,
         "demand_accel": 4,
         "price_power": 1
@@ -404,19 +404,19 @@
     },
     {
       "theme": "Shipping",
-      "articles": 331,
+      "articles": 332,
       "unique_report_clusters": 281,
-      "estimated_duplicate_headlines": 50,
+      "estimated_duplicate_headlines": 51,
       "publishers": 194,
       "early_signal_strength": 63,
-      "evidence_headlines": 52,
-      "general_headlines": 279,
+      "evidence_headlines": 54,
+      "general_headlines": 278,
       "older_than_7_days_on_first_seen": 44,
       "first_seen_days": 36,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 5,
-        "physical_shortage": 47,
+        "physical_shortage": 50,
+        "lead_time": 4,
         "demand_accel": 1
       },
       "stories": [
