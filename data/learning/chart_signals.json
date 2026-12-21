@@ -4475,7 +4475,7 @@
           "close": 806.369995,
           "sma20": 715.484006,
           "sma50": 791.836053,
-          "sma200": 802.265852,
+          "sma200": 802.265849,
           "rsi14": 60.9,
           "atr14_pct": 7.6,
           "volume_vs_20d": 1.7,
@@ -4729,6 +4729,292 @@
       "as_of": "2026-12-17",
       "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
       "reconstructed_at": "2026-12-18T16:22:42+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Copper|FCX|2026-W52",
+    "ticker": "FCX",
+    "theme": "Copper",
+    "signal_time": "2026-12-21T17:53:30+00:00",
+    "headline": "China buys 76% more Russian copper concentrate as global shortage squeezes smelters - PRESS Insider",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREtYbER4MjBsMHl5MkVqRXVrSjNUaW12STBoQ3BQdEhHcE1EUEszMGpvLVZzOGh3cmZULUQ1ZDdnM2lyZGV1dDJaczQ1UkZaMHFmWFhhdkRld1hJMC03UUJBckp3ZDN0azdnNW80dFQtZ2hxbnQzSlhnT3QxdXFhUQ?oc=5",
+    "chart_indication": {
+      "status": "MIXED_WATCH",
+      "strength": 4,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": true
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-18",
+        "close": 50.889999,
+        "sma20": 50.7275,
+        "sma50": 58.526546,
+        "sma200": 63.452316,
+        "rsi14": 50.58,
+        "atr14_pct": 3.71,
+        "volume_vs_20d": 1.22,
+        "relative_strength_20d_pct": 2.05,
+        "relative_strength_60d_pct": -22.97,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 54.060001,
+        "distance_above_sma20_pct": 0.32,
+        "completed_bars_available": 346
+      },
+      "as_of": "2026-12-18",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-21T19:51:52+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Grid equipment|ETN|2026-W52",
+    "ticker": "ETN",
+    "theme": "Grid equipment",
+    "signal_time": "2026-12-21T17:53:30+00:00",
+    "headline": "Eaton Launches Commercial NeoCore Platform as Data Center Backlog Tops $20 Billion - JournalArta",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWdDWW5HYXZDd1g0aXBTc1hZUEZENnczdlkxQm8xWmdxYjNZVml3WVRkUE9Va1BLU3dULXUtb2tpYVRQSWVFdVBDbGRQejVrbmZNMGlsbXRucG1UaGN2cXlRdnFZTkpGMnJjdS1ZSkotcERneEhEcUUxUVNLT0pTLXFOcXNGSXFhby10UlZKMUtMdEZLUm03NlpVa2JhT2Vvak5taFZhQWRxZ2RTUlZpZFRlTVNUUnViVksweg?oc=5",
+    "chart_indication": {
+      "status": "MIXED_WATCH",
+      "strength": 3,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": false
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": true
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-18",
+        "close": 335.339996,
+        "sma20": 329.176495,
+        "sma50": 355.375331,
+        "sma200": 390.9998,
+        "rsi14": 52.0,
+        "atr14_pct": 3.87,
+        "volume_vs_20d": 1.61,
+        "relative_strength_20d_pct": -0.11,
+        "relative_strength_60d_pct": -17.27,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 356.01001,
+        "distance_above_sma20_pct": 1.87,
+        "completed_bars_available": 346
+      },
+      "as_of": "2026-12-18",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-21T19:51:52+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Memory chips|MU|2026-W52",
+    "ticker": "MU",
+    "theme": "Memory chips",
+    "signal_time": "2026-12-21T17:53:30+00:00",
+    "headline": "[Morning Economic Briefing] December 21st... Seoul Jeonse shortage, maintained loan regulations, DRAM boom, and more - 재경일보",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oNmt4TWFBX1ljb3paamlpV2hvWjVfQUIwT19rRVREa3Y2OThWZDNHUnRSUmdvaUVxUFB3eTVSS1NJa0t3ejNZNjloeHAyd1FET0tkR1g4aGNGVWstV0h0NUNB?oc=5",
+    "chart_indication": {
+      "status": "TECHNICAL_INDICATION",
+      "strength": 5,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": true
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": true
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-18",
+        "close": 806.369995,
+        "sma20": 715.484006,
+        "sma50": 791.836053,
+        "sma200": 802.265849,
+        "rsi14": 60.9,
+        "atr14_pct": 7.6,
+        "volume_vs_20d": 1.7,
+        "relative_strength_20d_pct": 15.24,
+        "relative_strength_60d_pct": -19.08,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 859.809998,
+        "distance_above_sma20_pct": 12.7,
+        "completed_bars_available": 346
+      },
+      "as_of": "2026-12-18",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-21T19:51:52+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Shipping|ZIM|2026-W52",
+    "ticker": "ZIM",
+    "theme": "Shipping",
+    "signal_time": "2026-12-21T17:53:30+00:00",
+    "headline": "Philippines moves to ease Manila port congestion - Splash247",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKNE5YWG90MkZnWk5BcEtGZkl2eW1pV1JlUldPZnRFS1JJcHYyZjYxQUdHNW9kQXJqUGhvS09aVkZZblM2a1YtZTg1alhISXpoNjlFUE5wX2lPdFZYS2RuUlZ2ZHBQRXNxWjRMMTBnejFMZEluUWlicWMycw?oc=5",
+    "chart_indication": {
+      "status": "POSSIBLY_PRICED_IN",
+      "strength": 5,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": true
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": true
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": false
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": true
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [
+        "Rapid pre-signal price advance or high RSI: may already be priced in"
+      ],
+      "chart": {
+        "price_date": "2026-12-18",
+        "close": 32.84,
+        "sma20": 30.919072,
+        "sma50": 28.740173,
+        "sma200": 25.779256,
+        "rsi14": 80.82,
+        "atr14_pct": 1.91,
+        "volume_vs_20d": 0.81,
+        "relative_strength_20d_pct": 17.11,
+        "relative_strength_60d_pct": 25.91,
+        "breakout_20d_close": true,
+        "prior_20d_high_close": 32.77,
+        "distance_above_sma20_pct": 6.21,
+        "completed_bars_available": 346
+      },
+      "as_of": "2026-12-18",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-21T19:51:52+00:00",
       "historically_backfilled": false
     },
     "chart_confirmation": {
