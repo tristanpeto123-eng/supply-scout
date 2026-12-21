@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-20T15:27:54+00:00",
+  "built_at": "2026-12-21T17:53:58+00:00",
   "archive_count": 1500,
-  "cluster_count": 1283,
-  "dates_first_seen": 36,
+  "cluster_count": 1282,
+  "dates_first_seen": 35,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -12,24 +12,35 @@
     {
       "theme": "Memory chips",
       "articles": 303,
-      "unique_report_clusters": 275,
-      "estimated_duplicate_headlines": 28,
-      "publishers": 124,
+      "unique_report_clusters": 274,
+      "estimated_duplicate_headlines": 29,
+      "publishers": 125,
       "early_signal_strength": 60,
-      "evidence_headlines": 142,
-      "general_headlines": 161,
-      "older_than_7_days_on_first_seen": 42,
-      "first_seen_days": 35,
+      "evidence_headlines": 139,
+      "general_headlines": 164,
+      "older_than_7_days_on_first_seen": 39,
+      "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 120,
-        "price_power": 13,
-        "capacity_additions": 1,
+        "physical_shortage": 115,
+        "price_power": 14,
         "supply_relief": 9,
-        "lead_time": 12,
+        "lead_time": 13,
         "demand_accel": 1
       },
       "stories": [
+        {
+          "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-12-18T06:14:56+00:00",
+          "first_seen_at": "2026-12-18T14:59:08+00:00",
+          "source": "Reuters"
+        },
         {
           "headline": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry - ANI News",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5",
@@ -65,18 +76,6 @@
           "feed_published_at": "2026-11-24T21:23:00+00:00",
           "first_seen_at": "2026-11-26T18:24:13+00:00",
           "source": "Limapagi"
-        },
-        {
-          "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-12-18T06:14:56+00:00",
-          "first_seen_at": "2026-12-18T14:59:08+00:00",
-          "source": "Reuters"
         },
         {
           "headline": "Global Automakers Go to Great Lengths to Avoid Resurgence of Semiconductor Shortage Amid AI Boom - mnews.sbs.co.kr",
@@ -119,15 +118,15 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 297,
-      "unique_report_clusters": 237,
-      "estimated_duplicate_headlines": 60,
-      "publishers": 104,
+      "articles": 289,
+      "unique_report_clusters": 230,
+      "estimated_duplicate_headlines": 59,
+      "publishers": 103,
       "early_signal_strength": 61,
       "evidence_headlines": 9,
-      "general_headlines": 288,
-      "older_than_7_days_on_first_seen": 39,
-      "first_seen_days": 36,
+      "general_headlines": 280,
+      "older_than_7_days_on_first_seen": 37,
+      "first_seen_days": 35,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 6,
@@ -210,15 +209,15 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 220,
-      "unique_report_clusters": 185,
-      "estimated_duplicate_headlines": 35,
-      "publishers": 118,
+      "articles": 216,
+      "unique_report_clusters": 182,
+      "estimated_duplicate_headlines": 34,
+      "publishers": 117,
       "early_signal_strength": 63,
       "evidence_headlines": 59,
-      "general_headlines": 161,
-      "older_than_7_days_on_first_seen": 28,
-      "first_seen_days": 34,
+      "general_headlines": 157,
+      "older_than_7_days_on_first_seen": 27,
+      "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
         "lead_time": 22,
@@ -308,18 +307,18 @@
     },
     {
       "theme": "Copper",
-      "articles": 348,
-      "unique_report_clusters": 305,
+      "articles": 359,
+      "unique_report_clusters": 316,
       "estimated_duplicate_headlines": 43,
-      "publishers": 200,
+      "publishers": 204,
       "early_signal_strength": 56,
-      "evidence_headlines": 50,
-      "general_headlines": 298,
-      "older_than_7_days_on_first_seen": 59,
-      "first_seen_days": 34,
+      "evidence_headlines": 51,
+      "general_headlines": 308,
+      "older_than_7_days_on_first_seen": 62,
+      "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 49,
+        "physical_shortage": 50,
         "supply_relief": 3,
         "demand_accel": 4,
         "price_power": 1
@@ -368,6 +367,16 @@
           "source": "Benzinga"
         },
         {
+          "headline": "China Taps More Copper Concentrate from Russia Even as Total Imports Fall - ASHARQ AL-AWSAT English",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzh1T05YM1BlOTY3anBfVUsxZGJSN0l6ZEpRSWFYRF9IeE80VFdQLVByYjlzNHU2WEpaamtEUVFtWWJ5TzhqVG1kTFRnUzFPbzhIZ2hURTZxaWMyS3pDZ014bGFIZnV2NksyS0FKcDc1UWhpdGc5eEkxUS0tZ09iMkNkYkQtSFVjVWZGelJIWERCVGgta2I4Zm1fTkZTMG50NVMtR0E0ejVIMUpKYXc?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-20T08:59:33+00:00",
+          "first_seen_at": "2026-12-20T14:30:41+00:00",
+          "source": "ASHARQ AL-AWSAT English"
+        },
+        {
           "headline": "Two Chinese Copper Smelters Blend Concentrate Overseas to Boost Supply, Sources Say - The China-Global South Project",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3RoTjlCYVMyZnpReHZxSDFHR3ZOODY4YmFVNVM1WEF2VFJSTXZWa3ZWdDQ0UjBjVm5fSWk0d3hIUzVyNDJ3NU5zV3JjMEljWFBFS1IyUkhNR05GZkFkTGNzMEtTRkcyZmdHVHdDYVByZWctTDg0Z2FILTlNZG9LN2otREZkVmlpLTdEdEZ3?oc=5",
           "reports": 3,
@@ -388,34 +397,24 @@
           "feed_published_at": "2026-11-20T08:00:00+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
           "source": "news.lavx.hu"
-        },
-        {
-          "headline": "China’s fertiliser firms threaten copper smelters’ turf with waste-to-acid push - Mining.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTZTSXlDZHZvMUNJMHV5a09CYnRqUEgxOElHRWZaQWhaektZSnAyS3I0V2JZNFlWQWthYUpIck54emkyV0RyR1pnV0s3eHNKNlpqaVMxd2JBbTFqc09POXlwUERmZl9pcWpQSDVNcjNoeVl5VjNYYXRSbzJMcFkzdnhkYUROODBaQ3NKRWwxbUc5WVh3MHo5Vk9WQzBUYmxlb2RvZHRoVHo?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-12-08T18:26:04+00:00",
-          "first_seen_at": "2026-12-08T20:22:50+00:00",
-          "source": "Mining.com"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 332,
-      "unique_report_clusters": 281,
-      "estimated_duplicate_headlines": 51,
-      "publishers": 194,
+      "articles": 333,
+      "unique_report_clusters": 280,
+      "estimated_duplicate_headlines": 53,
+      "publishers": 195,
       "early_signal_strength": 63,
-      "evidence_headlines": 54,
-      "general_headlines": 278,
+      "evidence_headlines": 57,
+      "general_headlines": 276,
       "older_than_7_days_on_first_seen": 44,
-      "first_seen_days": 36,
+      "first_seen_days": 35,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 50,
+        "physical_shortage": 53,
         "lead_time": 4,
         "demand_accel": 1
       },
