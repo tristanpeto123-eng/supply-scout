@@ -2608,7 +2608,7 @@
     },
     "market": {
       "status": "TRACKING",
-      "entry_date": "2026-12-22",
+      "entry_date": "2026-12-23",
       "price_source": "Yahoo Finance via yfinance",
       "price_basis": "split/dividend adjusted Open and Close",
       "benchmark": "ACWI",
@@ -2617,15 +2617,15 @@
     "outcomes": {
       "7": {
         "status": "PENDING",
-        "target_date": "2026-12-29"
+        "target_date": "2026-12-30"
       },
       "30": {
         "status": "PENDING",
-        "target_date": "2027-01-21"
+        "target_date": "2027-01-22"
       },
       "90": {
         "status": "PENDING",
-        "target_date": "2027-03-22"
+        "target_date": "2027-03-23"
       }
     },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
@@ -2653,7 +2653,7 @@
     },
     "market": {
       "status": "TRACKING",
-      "entry_date": "2026-12-22",
+      "entry_date": "2026-12-23",
       "price_source": "Yahoo Finance via yfinance",
       "price_basis": "split/dividend adjusted Open and Close",
       "benchmark": "ACWI",
@@ -2662,15 +2662,15 @@
     "outcomes": {
       "7": {
         "status": "PENDING",
-        "target_date": "2026-12-29"
+        "target_date": "2026-12-30"
       },
       "30": {
         "status": "PENDING",
-        "target_date": "2027-01-21"
+        "target_date": "2027-01-22"
       },
       "90": {
         "status": "PENDING",
-        "target_date": "2027-03-22"
+        "target_date": "2027-03-23"
       }
     },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
@@ -2698,7 +2698,7 @@
     },
     "market": {
       "status": "TRACKING",
-      "entry_date": "2026-12-22",
+      "entry_date": "2026-12-23",
       "price_source": "Yahoo Finance via yfinance",
       "price_basis": "split/dividend adjusted Open and Close",
       "benchmark": "ACWI",
@@ -2707,15 +2707,15 @@
     "outcomes": {
       "7": {
         "status": "PENDING",
-        "target_date": "2026-12-29"
+        "target_date": "2026-12-30"
       },
       "30": {
         "status": "PENDING",
-        "target_date": "2027-01-21"
+        "target_date": "2027-01-22"
       },
       "90": {
         "status": "PENDING",
-        "target_date": "2027-03-22"
+        "target_date": "2027-03-23"
       }
     },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
@@ -2743,7 +2743,7 @@
     },
     "market": {
       "status": "TRACKING",
-      "entry_date": "2026-12-22",
+      "entry_date": "2026-12-23",
       "price_source": "Yahoo Finance via yfinance",
       "price_basis": "split/dividend adjusted Open and Close",
       "benchmark": "ACWI",
@@ -2752,15 +2752,15 @@
     "outcomes": {
       "7": {
         "status": "PENDING",
-        "target_date": "2026-12-29"
+        "target_date": "2026-12-30"
       },
       "30": {
         "status": "PENDING",
-        "target_date": "2027-01-21"
+        "target_date": "2027-01-22"
       },
       "90": {
         "status": "PENDING",
-        "target_date": "2027-03-22"
+        "target_date": "2027-03-23"
       }
     },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
