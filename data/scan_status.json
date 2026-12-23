@@ -1,41 +1,52 @@
 {
-  "last_attempt_at": "2026-12-22T15:51:10+00:00",
+  "last_attempt_at": "2026-12-23T15:46:36+00:00",
   "mode": "public_rss_headline_discovery",
   "providers_attempted": [
     "Google News RSS",
     "Bing News RSS"
   ],
-  "themes_fetched": 5,
+  "themes_fetched": 4,
   "themes_total": 5,
-  "new_articles": 28,
+  "new_articles": 44,
   "archive_total": 1500,
   "themes": {
     "Memory chips": {
       "provider": "Google News RSS",
-      "items_returned": 57,
-      "new_articles": 7
+      "items_returned": 55,
+      "new_articles": 14
     },
     "Optical networks": {
-      "provider": "Google News RSS",
-      "items_returned": 52,
-      "new_articles": 5
+      "provider": null,
+      "items_returned": 0,
+      "new_articles": 0
     },
     "Grid equipment": {
       "provider": "Google News RSS",
-      "items_returned": 14,
-      "new_articles": 1
+      "items_returned": 16,
+      "new_articles": 3
     },
     "Copper": {
       "provider": "Google News RSS",
-      "items_returned": 57,
-      "new_articles": 7
+      "items_returned": 58,
+      "new_articles": 11
     },
     "Shipping": {
       "provider": "Google News RSS",
-      "items_returned": 63,
-      "new_articles": 8
+      "items_returned": 64,
+      "new_articles": 16
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "theme": "Optical networks",
+      "provider": "Google News RSS",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "theme": "Optical networks",
+      "provider": "Bing News RSS",
+      "error": "ValueError: No RSS items in response"
+    }
+  ],
   "caveat": "Headlines are unverified. This is not a trained predictive model, shortage confirmation or investment recommendation."
 }
