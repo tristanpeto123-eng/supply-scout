@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-22T17:16:54+00:00",
+  "built_at": "2026-12-23T15:47:12+00:00",
   "archive_count": 1500,
-  "cluster_count": 1281,
+  "cluster_count": 1286,
   "dates_first_seen": 35,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,22 +11,22 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 308,
-      "unique_report_clusters": 277,
-      "estimated_duplicate_headlines": 31,
-      "publishers": 126,
+      "articles": 316,
+      "unique_report_clusters": 283,
+      "estimated_duplicate_headlines": 33,
+      "publishers": 133,
       "early_signal_strength": 60,
-      "evidence_headlines": 140,
+      "evidence_headlines": 148,
       "general_headlines": 168,
       "older_than_7_days_on_first_seen": 40,
       "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 115,
+        "physical_shortage": 123,
         "price_power": 14,
-        "supply_relief": 9,
+        "supply_relief": 10,
         "lead_time": 14,
-        "demand_accel": 1
+        "demand_accel": 2
       },
       "stories": [
         {
@@ -118,15 +118,15 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 288,
-      "unique_report_clusters": 230,
-      "estimated_duplicate_headlines": 58,
-      "publishers": 103,
+      "articles": 281,
+      "unique_report_clusters": 224,
+      "estimated_duplicate_headlines": 57,
+      "publishers": 101,
       "early_signal_strength": 61,
       "evidence_headlines": 9,
-      "general_headlines": 279,
-      "older_than_7_days_on_first_seen": 39,
-      "first_seen_days": 35,
+      "general_headlines": 272,
+      "older_than_7_days_on_first_seen": 38,
+      "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
         "physical_shortage": 6,
@@ -209,18 +209,18 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 210,
-      "unique_report_clusters": 177,
-      "estimated_duplicate_headlines": 33,
-      "publishers": 116,
+      "articles": 203,
+      "unique_report_clusters": 174,
+      "estimated_duplicate_headlines": 29,
+      "publishers": 112,
       "early_signal_strength": 63,
-      "evidence_headlines": 58,
-      "general_headlines": 152,
-      "older_than_7_days_on_first_seen": 26,
-      "first_seen_days": 33,
+      "evidence_headlines": 55,
+      "general_headlines": 148,
+      "older_than_7_days_on_first_seen": 27,
+      "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 37,
+        "physical_shortage": 34,
         "lead_time": 21,
         "demand_accel": 3,
         "capacity_additions": 1
@@ -307,33 +307,23 @@
     },
     {
       "theme": "Copper",
-      "articles": 359,
-      "unique_report_clusters": 316,
-      "estimated_duplicate_headlines": 43,
-      "publishers": 204,
+      "articles": 352,
+      "unique_report_clusters": 313,
+      "estimated_duplicate_headlines": 39,
+      "publishers": 201,
       "early_signal_strength": 56,
-      "evidence_headlines": 48,
-      "general_headlines": 311,
+      "evidence_headlines": 47,
+      "general_headlines": 305,
       "older_than_7_days_on_first_seen": 63,
-      "first_seen_days": 33,
+      "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 47,
+        "physical_shortage": 46,
         "supply_relief": 3,
         "demand_accel": 4,
         "price_power": 1
       },
       "stories": [
-        {
-          "headline": "Repair of old copper wiring caused US flight disruption: Trump admin - The Sun Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDctZnZtdjIxM29FR1J1YzRGSElEMmlsYVo5ZnByb2Z1YTRNamFFclZ6T2ZCZTVvdDZaTHowTXlJX1hfTjQ3djFpZDBwWkhyeWlFQnFyTHg4TWMtNGNMSWZVYjh4RFI4akNxZldIMWJlbmw4NGxQV1pRZFJhdGs3VWRQZmI4enhTWHVDSVBKX24yNG1za1J2aTRVcDRyZjA1OWpKeg?oc=5",
-          "reports": 10,
-          "publishers": 8,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-30T14:35:22+00:00",
-          "first_seen_at": "2026-11-30T21:23:39+00:00",
-          "source": "The Sun Malaysia"
-        },
         {
           "headline": "People need to know they're losing internet and phone in January campaigner says - Devon Live",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmVpTThRcmNmNVJOcFJ1RV92S2xhX3V5MHNzY3kzWVhvemU2bWMwdG0yNnluZGlnZUVfU3cxWUg0YWttSFFaMG5MdnlnbzRWSWhoN2p1a1Y5M1c3aTJlNmxYeXFQLUZYOXZSbXNMWFd1UEdzY0xHeXRoaldqbnpndE9HaGt0VldicTRvWHZQSWRmd9IBkgFBVV95cUxQTmVpTThRcmNmNVJOcFJ1RV92S2xhX3V5MHNzY3kzWVhvemU2bWMwdG0yNnluZGlnZUVfU3cxWUg0YWttSFFaMG5MdnlnbzRWSWhoN2p1a1Y5M1c3aTJlNmxYeXFQLUZYOXZSbXNMWFd1UEdzY0xHeXRoaldqbnpndE9HaGt0VldicTRvWHZQSWRmdw?oc=5",
@@ -343,6 +333,26 @@
           "feed_published_at": "2026-11-30T08:15:26+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
           "source": "Devon Live"
+        },
+        {
+          "headline": "Repair of old copper wiring caused US flight disruption: Trump admin - The Sun Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDctZnZtdjIxM29FR1J1YzRGSElEMmlsYVo5ZnByb2Z1YTRNamFFclZ6T2ZCZTVvdDZaTHowTXlJX1hfTjQ3djFpZDBwWkhyeWlFQnFyTHg4TWMtNGNMSWZVYjh4RFI4akNxZldIMWJlbmw4NGxQV1pRZFJhdGs3VWRQZmI4enhTWHVDSVBKX24yNG1za1J2aTRVcDRyZjA1OWpKeg?oc=5",
+          "reports": 5,
+          "publishers": 5,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-30T14:35:22+00:00",
+          "first_seen_at": "2026-11-30T21:23:39+00:00",
+          "source": "The Sun Malaysia"
+        },
+        {
+          "headline": "China Taps More Copper Concentrate from Russia Even as Total Imports Fall - ASHARQ AL-AWSAT English",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzh1T05YM1BlOTY3anBfVUsxZGJSN0l6ZEpRSWFYRF9IeE80VFdQLVByYjlzNHU2WEpaamtEUVFtWWJ5TzhqVG1kTFRnUzFPbzhIZ2hURTZxaWMyS3pDZ014bGFIZnV2NksyS0FKcDc1UWhpdGc5eEkxUS0tZ09iMkNkYkQtSFVjVWZGelJIWERCVGgta2I4Zm1fTkZTMG50NVMtR0E0ejVIMUpKYXc?oc=5",
+          "reports": 4,
+          "publishers": 4,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-20T08:59:33+00:00",
+          "first_seen_at": "2026-12-20T14:30:41+00:00",
+          "source": "ASHARQ AL-AWSAT English"
         },
         {
           "headline": "Copper rises as market eyes demand signals from US Fed meeting - The Edge Malaysia",
@@ -365,16 +375,6 @@
           "feed_published_at": "2026-11-23T13:19:04+00:00",
           "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "Benzinga"
-        },
-        {
-          "headline": "China Taps More Copper Concentrate from Russia Even as Total Imports Fall - ASHARQ AL-AWSAT English",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzh1T05YM1BlOTY3anBfVUsxZGJSN0l6ZEpRSWFYRF9IeE80VFdQLVByYjlzNHU2WEpaamtEUVFtWWJ5TzhqVG1kTFRnUzFPbzhIZ2hURTZxaWMyS3pDZ014bGFIZnV2NksyS0FKcDc1UWhpdGc5eEkxUS0tZ09iMkNkYkQtSFVjVWZGelJIWERCVGgta2I4Zm1fTkZTMG50NVMtR0E0ejVIMUpKYXc?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-12-20T08:59:33+00:00",
-          "first_seen_at": "2026-12-20T14:30:41+00:00",
-          "source": "ASHARQ AL-AWSAT English"
         },
         {
           "headline": "Two Chinese Copper Smelters Blend Concentrate Overseas to Boost Supply, Sources Say - The China-Global South Project",
@@ -403,19 +403,19 @@
     },
     {
       "theme": "Shipping",
-      "articles": 335,
-      "unique_report_clusters": 281,
-      "estimated_duplicate_headlines": 54,
-      "publishers": 198,
+      "articles": 348,
+      "unique_report_clusters": 292,
+      "estimated_duplicate_headlines": 56,
+      "publishers": 207,
       "early_signal_strength": 63,
-      "evidence_headlines": 59,
-      "general_headlines": 276,
-      "older_than_7_days_on_first_seen": 46,
+      "evidence_headlines": 64,
+      "general_headlines": 284,
+      "older_than_7_days_on_first_seen": 45,
       "first_seen_days": 35,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 55,
-        "lead_time": 4,
+        "physical_shortage": 59,
+        "lead_time": 5,
         "demand_accel": 1
       },
       "stories": [
