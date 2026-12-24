@@ -1,52 +1,41 @@
 {
-  "last_attempt_at": "2026-12-23T15:46:36+00:00",
+  "last_attempt_at": "2026-12-24T15:41:19+00:00",
   "mode": "public_rss_headline_discovery",
   "providers_attempted": [
     "Google News RSS",
     "Bing News RSS"
   ],
-  "themes_fetched": 4,
+  "themes_fetched": 5,
   "themes_total": 5,
-  "new_articles": 44,
+  "new_articles": 56,
   "archive_total": 1500,
   "themes": {
     "Memory chips": {
       "provider": "Google News RSS",
-      "items_returned": 55,
-      "new_articles": 14
+      "items_returned": 58,
+      "new_articles": 9
     },
     "Optical networks": {
-      "provider": null,
-      "items_returned": 0,
-      "new_articles": 0
+      "provider": "Google News RSS",
+      "items_returned": 45,
+      "new_articles": 17
     },
     "Grid equipment": {
       "provider": "Google News RSS",
-      "items_returned": 16,
-      "new_articles": 3
+      "items_returned": 22,
+      "new_articles": 9
     },
     "Copper": {
       "provider": "Google News RSS",
-      "items_returned": 58,
-      "new_articles": 11
+      "items_returned": 54,
+      "new_articles": 12
     },
     "Shipping": {
       "provider": "Google News RSS",
-      "items_returned": 64,
-      "new_articles": 16
+      "items_returned": 66,
+      "new_articles": 9
     }
   },
-  "errors": [
-    {
-      "theme": "Optical networks",
-      "provider": "Google News RSS",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "theme": "Optical networks",
-      "provider": "Bing News RSS",
-      "error": "ValueError: No RSS items in response"
-    }
-  ],
+  "errors": [],
   "caveat": "Headlines are unverified. This is not a trained predictive model, shortage confirmation or investment recommendation."
 }
