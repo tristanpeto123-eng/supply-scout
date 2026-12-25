@@ -2776,5 +2776,32 @@
       }
     },
     "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Optical networks|LITE|2026-W52",
+    "theme": "Optical networks",
+    "ticker": "LITE",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-25T15:41:58+00:00",
+    "snapshot_locked": true,
+    "headline": "Urgent shortage in HDD and silicon photonics capacity! Baird’s 2027 AI investment strategy focuses on Seagate (STX.US) and GlobalFoundries (GFS.US). Is a doubling of stock prices imminent? - 富途牛牛",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMm5mNURLMUtKUGhqazBrUHBCbG5PQlFCRXhpOGF4bFQyVFZSc1pFSGxQNDhkTlZ5U0YtNmxHa2tzemxtczRJLWNzd1VpN01rLU9SMWM4RFNBQS1FN0NxSi1rYTlGNHVZd1ZhLVYtaC14dXNLZGZCQ0xvQVNLdjJISmE2SmN0NWUyLXowX3RXX011ejdienJfaGk1Sjk4eUdPb0p6U2Vrdw?oc=5",
+    "source_domain": "富途牛牛",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 1.6,
+      "prior_excess_30d": 0.265357
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
   }
 ]
