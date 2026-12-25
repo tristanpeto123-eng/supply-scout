@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-24T16:53:07+00:00",
+  "built_at": "2026-12-25T15:42:27+00:00",
   "archive_count": 1500,
   "cluster_count": 1285,
   "dates_first_seen": 33,
@@ -11,18 +11,18 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 313,
-      "unique_report_clusters": 280,
-      "estimated_duplicate_headlines": 33,
-      "publishers": 134,
+      "articles": 314,
+      "unique_report_clusters": 279,
+      "estimated_duplicate_headlines": 35,
+      "publishers": 135,
       "early_signal_strength": 60,
-      "evidence_headlines": 144,
-      "general_headlines": 169,
-      "older_than_7_days_on_first_seen": 38,
+      "evidence_headlines": 146,
+      "general_headlines": 168,
+      "older_than_7_days_on_first_seen": 36,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 120,
+        "physical_shortage": 122,
         "price_power": 13,
         "supply_relief": 10,
         "lead_time": 14,
@@ -32,8 +32,8 @@
         {
           "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-          "reports": 3,
-          "publishers": 3,
+          "reports": 4,
+          "publishers": 4,
           "signal_tags": [
             "physical_shortage"
           ],
@@ -64,6 +64,16 @@
           "feed_published_at": "2026-12-12T02:58:55+00:00",
           "first_seen_at": "2026-12-13T00:04:19+00:00",
           "source": "OpenCritic"
+        },
+        {
+          "headline": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX3RCZjVUWU0yX0xTaFFXYUdmRkZHSmI3V0tPOWYzV29HdEJwUHRNc05jXzRzaHRleGp0Nm1fUnpoTGhhWGxncGhPUy1fRHptdmk5dm1PVnltLTZTTnlmbXUtS2ZsOHFLZE95Tms1TVNiMDYyZ2hZY2JDTXV5SlFVN2R4dHBGYjBPNUNieHJOaFp2T0lheVVwNm5WSTVtUko2SF9JSXdZd0VwNE0zNHAyUTIxaFUzZ0FIR2x1UzhhYUZKdGdLRjRjNFRpam9qNDhNVnFRV3VGQUFyRElHQ2VxeTM5ajhHYzYxNEE?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-15T10:54:10+00:00",
+          "first_seen_at": "2026-12-16T03:43:01+00:00",
+          "source": "TradingView"
         },
         {
           "headline": "Dell Shares Retreat as AI Backlog Faces Supply and Margin Risks - Limapagi",
@@ -100,38 +110,26 @@
           "feed_published_at": "2026-12-18T07:36:55+00:00",
           "first_seen_at": "2026-12-18T14:59:08+00:00",
           "source": "NewsBytes"
-        },
-        {
-          "headline": "Micron Stock Price Forecast: Stock May Hit $509 as AI Memory Shortage and NAND Price Cut Expectations Coexist - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR180dnJDa2VOSTVDWTRmcEdIU1o0cHRNVkliVXVObEtIc0N2Ull0VGlncGZmNW83ZHlYRkxQVkUyZnhEdHdDdm1udDBNa0hNVnR0ZDRIUzJxTnJaMDFPcmh2UEFrTUc0bjVCcTlKaHB3SW5RX0Ruakw2VkpVdWJaNm8xcUdNeTNWMDJPZGE0eTFUSHV6ZlFrcDlWZUIwNUV4MV80d0p1Z0tGYWdxY04wMEotaXduY1RFTG9ERjhmOHkxQVZ0LXc?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-21T22:06:15+00:00",
-          "first_seen_at": "2026-11-22T16:15:08+00:00",
-          "source": "TradingKey"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 279,
-      "unique_report_clusters": 221,
-      "estimated_duplicate_headlines": 58,
-      "publishers": 98,
-      "early_signal_strength": 59,
-      "evidence_headlines": 8,
-      "general_headlines": 271,
+      "articles": 278,
+      "unique_report_clusters": 222,
+      "estimated_duplicate_headlines": 56,
+      "publishers": 99,
+      "early_signal_strength": 61,
+      "evidence_headlines": 9,
+      "general_headlines": 269,
       "older_than_7_days_on_first_seen": 39,
-      "first_seen_days": 31,
+      "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "demand_accel": 4,
+        "demand_accel": 5,
         "lead_time": 3,
-        "physical_shortage": 5
+        "physical_shortage": 6
       },
       "stories": [
         {
@@ -167,7 +165,7 @@
         {
           "headline": "Ciena vs. Cisco: Which Optical Networking Stock is the Better Buy? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTR2eTFGTldYS2dZRVd4R3hxeVZPRnN4ZzdfdzljZDhCcF8zeGt1djBoMnE2N2FtRW9RVDJoQnV5OFotdzRESnN3Z01BeHl1YVZqZ1ZaRUk2UU0ySzVrcUhYTjBvaXpTLXYtSzFiRU1odzNaUGVab2o4eENBOGJzOTduNXVueGpES216UmxuanFFUGMxbXBmLUpQa3BqemVKd0dnSlFfN1pMcG1qNThlSXZ4VG8wR0ZkS3A4?oc=5",
-          "reports": 4,
+          "reports": 5,
           "publishers": 3,
           "signal_tags": [],
           "feed_published_at": "2026-11-23T13:03:00+00:00",
@@ -209,14 +207,14 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 200,
-      "unique_report_clusters": 171,
-      "estimated_duplicate_headlines": 29,
-      "publishers": 108,
+      "articles": 203,
+      "unique_report_clusters": 173,
+      "estimated_duplicate_headlines": 30,
+      "publishers": 112,
       "early_signal_strength": 63,
       "evidence_headlines": 52,
-      "general_headlines": 148,
-      "older_than_7_days_on_first_seen": 28,
+      "general_headlines": 151,
+      "older_than_7_days_on_first_seen": 29,
       "first_seen_days": 31,
       "momentum": "FLAT/LOWER",
       "flags": {
@@ -307,20 +305,20 @@
     },
     {
       "theme": "Copper",
-      "articles": 362,
-      "unique_report_clusters": 325,
+      "articles": 363,
+      "unique_report_clusters": 326,
       "estimated_duplicate_headlines": 37,
       "publishers": 202,
       "early_signal_strength": 56,
-      "evidence_headlines": 47,
-      "general_headlines": 315,
-      "older_than_7_days_on_first_seen": 64,
+      "evidence_headlines": 45,
+      "general_headlines": 318,
+      "older_than_7_days_on_first_seen": 65,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 46,
+        "physical_shortage": 44,
         "supply_relief": 3,
-        "demand_accel": 4,
+        "demand_accel": 3,
         "price_power": 1
       },
       "stories": [
@@ -387,34 +385,32 @@
           "source": "The Sun Malaysia"
         },
         {
-          "headline": "AI boom threatens circuit board crunch rivaling pandemic-era chip shortage - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkxxMTVwWk1QVXRxV1R1SDd1RjVQbFRJa3FYRXMwODV6d2NTc25ZV3Y4MktXMGZDSjZVRXhMcWEzQW5rNGhBcXUzYjJhS3Z5VExuaE9WWTRMNmRfMm0zWUd0REhQSjA0b1pkT2ZWMjl5cmhhRFRMbnRZUW5tc3k1eWxGSk9WQlJYT3ozSGJ6VVQzNG5BSHp2VjctcDJobUFLaTRsN3ZR?oc=5",
-          "reports": 2,
+          "headline": "Copper cable thefts 'linked to organised crime group' - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96b3Z0NHRxY3JFdm5aOG5oSFloRkNVdnhrX2ZGSXgyNFQ3Q0t3YzE4MVg0TURPbFZBRXBjZ3hDQ3p1QkFXcHBHdU5uLVNwcDZRcnBDRExIOXpIMFE?oc=5",
+          "reports": 3,
           "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-20T08:00:00+00:00",
-          "first_seen_at": "2026-12-02T05:45:34+00:00",
-          "source": "news.lavx.hu"
+          "signal_tags": [],
+          "feed_published_at": "2026-12-17T06:46:40+00:00",
+          "first_seen_at": "2026-12-17T15:02:57+00:00",
+          "source": "BBC"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 346,
-      "unique_report_clusters": 288,
-      "estimated_duplicate_headlines": 58,
-      "publishers": 204,
+      "articles": 342,
+      "unique_report_clusters": 285,
+      "estimated_duplicate_headlines": 57,
+      "publishers": 203,
       "early_signal_strength": 63,
-      "evidence_headlines": 65,
-      "general_headlines": 281,
-      "older_than_7_days_on_first_seen": 45,
+      "evidence_headlines": 64,
+      "general_headlines": 278,
+      "older_than_7_days_on_first_seen": 44,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 60,
+        "physical_shortage": 59,
         "lead_time": 5,
         "demand_accel": 1
       },
