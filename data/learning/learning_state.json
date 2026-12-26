@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-25T16:54:32+00:00",
+  "built_at": "2026-12-26T14:53:42+00:00",
   "archive_count": 1500,
-  "cluster_count": 1285,
+  "cluster_count": 1286,
   "dates_first_seen": 33,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,21 +11,21 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 314,
-      "unique_report_clusters": 279,
+      "articles": 313,
+      "unique_report_clusters": 278,
       "estimated_duplicate_headlines": 35,
-      "publishers": 135,
+      "publishers": 134,
       "early_signal_strength": 60,
       "evidence_headlines": 146,
-      "general_headlines": 168,
-      "older_than_7_days_on_first_seen": 36,
+      "general_headlines": 167,
+      "older_than_7_days_on_first_seen": 37,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 122,
+        "physical_shortage": 120,
         "price_power": 13,
         "supply_relief": 10,
-        "lead_time": 14,
+        "lead_time": 16,
         "demand_accel": 2
       },
       "stories": [
@@ -52,6 +52,18 @@
           "feed_published_at": "2026-11-29T11:21:00+00:00",
           "first_seen_at": "2026-12-03T10:12:39+00:00",
           "source": "ANI News"
+        },
+        {
+          "headline": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNGlIM1lCZkh5LU5vb2FudG14VkJJMVpicG10cUZCZnZyaWs4N3hqZGk5bWQ1TzFRYjVrTms2WFIzeGotcXhmam5nejVrWTY1NnI5d1hmTmZmaUYyN3E1ZHc3b0dhZUJNV2pndVZMOU52QTd5ck1ua2Y4azZMTDFmR0xKWW8wQm9McHVPaTA2UV9aYnFlZlN2WkNQNlZJXzVSa096Wk9GMFVPN1RER0ZVNWg2aWY5VnEwa0dHNGQ5OE5tcXJFcjdaSDNrZjhaZnVDMG40ZVFNNFZkYmtneXNWeEdHd1U2M1k?oc=5",
+          "reports": 3,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-12-22T07:33:00+00:00",
+          "first_seen_at": "2026-12-22T15:51:10+00:00",
+          "source": "TradingView"
         },
         {
           "headline": "DDR5 Spot Prices Fall For Fifth Straight Week, But DRAM Modules Aren't Getting Cheaper - OpenCritic",
@@ -98,32 +110,20 @@
           "feed_published_at": "2026-12-08T07:19:34+00:00",
           "first_seen_at": "2026-12-08T20:22:50+00:00",
           "source": "mnews.sbs.co.kr"
-        },
-        {
-          "headline": "Huawei targets 2 million AI chips amid HBM supply squeeze - NewsBytes",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHVKakh1X1hLQmpIR2NpbVh6M1RlNlJVdDc1SXRxSUo0V0hXMDF3NHJydlhPckQxYUZjZDQ5S3ZRczk3Y1IzOHhJeWhHSlFKUXlMWDY2T0E5ZG80MTM4TEU2cnNrOF9HNjR0QWZ0MXhxdndsZnVzY2NTLUh6dUE3OEt2TnViYzFFUEZrd3hCdkhlYjdQd0dvajFzdDBXRVItdG5yakNCVQ?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-12-18T07:36:55+00:00",
-          "first_seen_at": "2026-12-18T14:59:08+00:00",
-          "source": "NewsBytes"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 278,
-      "unique_report_clusters": 222,
+      "articles": 280,
+      "unique_report_clusters": 224,
       "estimated_duplicate_headlines": 56,
-      "publishers": 99,
+      "publishers": 100,
       "early_signal_strength": 61,
       "evidence_headlines": 9,
-      "general_headlines": 269,
-      "older_than_7_days_on_first_seen": 39,
+      "general_headlines": 271,
+      "older_than_7_days_on_first_seen": 40,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
@@ -132,6 +132,16 @@
         "physical_shortage": 6
       },
       "stories": [
+        {
+          "headline": "Ciena vs. Cisco: Which Optical Networking Stock is the Better Buy? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTR2eTFGTldYS2dZRVd4R3hxeVZPRnN4ZzdfdzljZDhCcF8zeGt1djBoMnE2N2FtRW9RVDJoQnV5OFotdzRESnN3Z01BeHl1YVZqZ1ZaRUk2UU0ySzVrcUhYTjBvaXpTLXYtSzFiRU1odzNaUGVab2o4eENBOGJzOTduNXVueGpES216UmxuanFFUGMxbXBmLUpQa3BqemVKd0dnSlFfN1pMcG1qNThlSXZ4VG8wR0ZkS3A4?oc=5",
+          "reports": 6,
+          "publishers": 4,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-23T13:03:00+00:00",
+          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "source": "TradingView"
+        },
         {
           "headline": "STMicro to buy Portugal’s PICadvanced to bolster silicon photonics for AI - The Mighty 790 KFGO",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGhTTWNtNnpMQjBORjFOWC1aLVExUFFucVZHU2dFMGFMQ2xzMlFrUGZVMzFOaVl3SkhXdFV6TFdfQVJhdXRQZTFWUGQxeFNZRTYxdTlNLWtXTjhTOFl0RDc4Y2REbUcyOENLbEdPbkhCcE93eGVtRU9fejY4TWFvMlYtclc2Nlo5eWFBWk1fcERwRnFQa1J2d29aY2ZLaU8yTFpj?oc=5",
@@ -160,16 +170,6 @@
           "signal_tags": [],
           "feed_published_at": "2026-12-07T13:39:00+00:00",
           "first_seen_at": "2026-12-07T21:50:47+00:00",
-          "source": "TradingView"
-        },
-        {
-          "headline": "Ciena vs. Cisco: Which Optical Networking Stock is the Better Buy? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTR2eTFGTldYS2dZRVd4R3hxeVZPRnN4ZzdfdzljZDhCcF8zeGt1djBoMnE2N2FtRW9RVDJoQnV5OFotdzRESnN3Z01BeHl1YVZqZ1ZaRUk2UU0ySzVrcUhYTjBvaXpTLXYtSzFiRU1odzNaUGVab2o4eENBOGJzOTduNXVueGpES216UmxuanFFUGMxbXBmLUpQa3BqemVKd0dnSlFfN1pMcG1qNThlSXZ4VG8wR0ZkS3A4?oc=5",
-          "reports": 5,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-23T13:03:00+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
           "source": "TradingView"
         },
         {
@@ -207,43 +207,23 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 203,
-      "unique_report_clusters": 173,
-      "estimated_duplicate_headlines": 30,
-      "publishers": 112,
+      "articles": 200,
+      "unique_report_clusters": 172,
+      "estimated_duplicate_headlines": 28,
+      "publishers": 111,
       "early_signal_strength": 63,
-      "evidence_headlines": 52,
-      "general_headlines": 151,
+      "evidence_headlines": 51,
+      "general_headlines": 149,
       "older_than_7_days_on_first_seen": 29,
       "first_seen_days": 31,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 32,
+        "physical_shortage": 31,
         "demand_accel": 2,
         "lead_time": 20,
         "capacity_additions": 1
       },
       "stories": [
-        {
-          "headline": "ElectroIQ Brings Project, Lead-Time and Procurement Intelligence to the Power Transformer Market - markets.businessinsider.com",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbl9Dem4zT3JNbEtmWFR0R0JtRU5PeWJpdXJubUNzOFdzalliU2VWdTRtaVFhVUc3MlhEeXA3a0RYcUhob09hRFBWekxOMnh0Uk5LWnJ5dHN1Rzl6ZlVRUTNtYUt6ZXFkWEpSdjAySTlfTGNZREhvczFtaFdJWnN4U1NpQTluWmxhNTdlUUhoZmtyRFpQV2V0emtKeEFlZzg2OFBqMEo5OFllUXl5MVdmNnJqRzJMRWZTZkYzZXljNW9EMVBFclcwSExNZUNTX2NmbXNrQnQ0aTFtLVlzUzhlVVk5d21TSVpNVVE?oc=5",
-          "reports": 4,
-          "publishers": 4,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-19T10:57:17+00:00",
-          "first_seen_at": "2026-11-19T17:21:37+00:00",
-          "source": "markets.businessinsider.com"
-        },
-        {
-          "headline": "ElectroIQ Connects Switchgear Demand, Project Tracking and Procurement Intelligence Across Power Infrastructure | ElectroIQ by DataM Intelligence - Thailand Business News",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPM3NuYjliQ3FSbHVVXzBVSjVVSXpzTTBvajdwN1pMYnNmTWQ2eW1KMDgwZVhoYzNXY0FHdHFxZU9aaXhPY0JxUGVrVzFNbnl6ZWdxdkYyYmw3TXJ3dTJLX2NpeGRzdDEzdU1BWmJZN2l1d2tJRjR4Qm1IaXg2UG5YbFkxSTdtZjFqUTlGSFVabmYtZFkzOGgyQnlUeXpGdElQWkVPVVlnU29FdDJXNFFzYkhBRVZtbl9hRG5TeEZxUGk2bW4tQ0JtSzdvNFRCZzlxek9ZN1NmZXZ4NW1DU2xXai1NU1l6VVhDbUdMSklPbjZ3WWh3NV80NGFRcUl6bkdRMllEZ1lZSTd2NkxRZWNBenIwclowMU5m?oc=5",
-          "reports": 4,
-          "publishers": 4,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-19T10:29:00+00:00",
-          "first_seen_at": "2026-11-19T17:21:37+00:00",
-          "source": "Thailand Business News"
-        },
         {
           "headline": "Shortage of critical gears hits power transmission expansion programme in Madhya Pradesh - Deccan Herald",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZWhEY2JRNkRHR1VmS2lJdTh5UFRUUUZpa29qTkNSVWZlamM3RktjN0tpS1lMdWkzOV8zckhacVhQRW9PNVRKX2NvZUxQU1ZNZDB6dGJDVmJNblFaN1ZMMzM5Nk8xVnMxc2hTWTMxcHp3RTJGV2NJZkRSLWNuUXlUQWU2M09rdUx0Z0l1Rlp5NG1EM0tFdFc2cndkWlJYN3oxWU9jTFdqVlpLX201QTdDNV9KUks2Qnh0WmFTQWVZZWc4Yml3TUs1TnhFLXlJU1Y3MVozWnZXNHN5MXJVNEVjVjhVYlRZekJJUEFDYdIB7AFBVV95cUxOZWhEY2JRNkRHR1VmS2lJdTh5UFRUUUZpa29qTkNSVWZlamM3RktjN0tpS1lMdWkzOV8zckhacVhQRW9PNVRKX2NvZUxQU1ZNZDB6dGJDVmJNblFaN1ZMMzM5Nk8xVnMxc2hTWTMxcHp3RTJGV2NJZkRSLWNuUXlUQWU2M09rdUx0Z0l1Rlp5NG1EM0tFdFc2cndkWlJYN3oxWU9jTFdqVlpLX201QTdDNV9KUks2Qnh0WmFTQWVZZWc4Yml3TUs1TnhFLXlJU1Y3MVozWnZXNHN5MXJVNEVjVjhVYlRZekJJUEFDYQ?oc=5",
@@ -255,6 +235,26 @@
           "feed_published_at": "2026-11-21T07:43:48+00:00",
           "first_seen_at": "2026-11-21T16:07:45+00:00",
           "source": "Deccan Herald"
+        },
+        {
+          "headline": "ElectroIQ Brings Project, Lead-Time and Procurement Intelligence to the Power Transformer Market - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPM29XR2hkd2NtVnBhV3I0OVVxbHluWDF2S2x4Q2NNdjJtOWdXM1pFTHRnUzNQNDhwWUxZdjdDbWFZY0NIaUpiemJFSVNuT1BNRGFLWnZhbTBKbHNJS3Zra3FidF81elA0Y1prVGk2N0xwZmRGYmZTcDRSSGJRdm5QQU0yOHBTRkJ1SkRlQ0dEQnBVMFN1SC1Ha0RPdFIxb1dsLWVfcTNZbTZuRGRBd3ZHUkI5V1poQ2FPNnpZS1lEdElpcFFtWlpkOW1oU1dfaF8xelU3cFRKTGJmelRFUGR6eVdHY0h4WFdjcTh2SF9aeTAyMUVXUENzRHdTMjhMdlHSAf8BQVVfeXFMTzNvV0doZHdjbVZwYVdyNDlVcWx5blgxdktseENjTXYybTlnVzNaRUx0Z1MzUDQ4cFlMWXY3Q21hWWNDSGlKYnpiRUlTbk9QTURhS1p2YW0wSmxzSUt2a2txYnRfNXpQNGNaa1RpNjdMcGZkRmJmU3A0UkhiUXZuUEFNMjhwU0ZCdUpEZUNHREJwVTBTdUgtR2tET3RSMW9XbC1lX3EzWW02bkRkQXd2R1JCOVdaaENhTzZ6WUtZRHRJaXBRbVpaZDltaFNXX2hfMXpVN3BUSkxiZnpURVBkenlXR2NIeFhXY3E4dkhfWnkwMjFFV1BDc0R3UzI4THZR?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-19T10:51:45+00:00",
+          "first_seen_at": "2026-11-21T16:07:45+00:00",
+          "source": "The Manila Times"
+        },
+        {
+          "headline": "ElectroIQ Connects Switchgear Demand, Project Tracking and Procurement Intelligence Across Power Infrastructure - FinancialContent",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQTEtvLWNhejNkMGd1WEtQTEtPUlB1TjJZdUtuakFYV2JDSVdldVNISFUwZHM5bXJHajItdXRMRVNkR1B5bktTVk45UnphZG1wcUY3UThTNXp1NUQxNmFKT0psTU5tN3RzWmp6c21BWlFSTzFUX2dOVG5zbGJEc1F0THBNdG9vLVRiWGItVDhHbVNsNzZNaHBxMDlyalFsejdBbTBxaHNyWkREVTZjN1JESXhHVldzM0YtckpwZW51NFV0bWRkN2k2RTJCdzRBQ0V4RWFRM3FoZ0tFeklMdHBrRU0yZndCaDJ5S29HOWZYMDhybkZNNWM5bXIzakg5dl84cU9GdmliTldpcFhqVGZXakI4VV9fMmFDc3ZqR05EZkV0QlBrbjFSZFZiZTZmbjlkYTI4?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-19T10:29:00+00:00",
+          "first_seen_at": "2026-11-21T16:07:45+00:00",
+          "source": "FinancialContent"
         },
         {
           "headline": "Power Transformer Market to Hit USD 62.49 Billion by 2034 as AI and Grid Shortage Collide: Maximize Market Research - PR Newswire",
@@ -305,14 +305,14 @@
     },
     {
       "theme": "Copper",
-      "articles": 363,
-      "unique_report_clusters": 326,
+      "articles": 367,
+      "unique_report_clusters": 330,
       "estimated_duplicate_headlines": 37,
       "publishers": 202,
       "early_signal_strength": 56,
       "evidence_headlines": 45,
-      "general_headlines": 318,
-      "older_than_7_days_on_first_seen": 65,
+      "general_headlines": 322,
+      "older_than_7_days_on_first_seen": 67,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
@@ -375,16 +375,6 @@
           "source": "The China-Global South Project"
         },
         {
-          "headline": "Repair of old copper wiring caused US flight disruption: Trump admin - The Sun Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDctZnZtdjIxM29FR1J1YzRGSElEMmlsYVo5ZnByb2Z1YTRNamFFclZ6T2ZCZTVvdDZaTHowTXlJX1hfTjQ3djFpZDBwWkhyeWlFQnFyTHg4TWMtNGNMSWZVYjh4RFI4akNxZldIMWJlbmw4NGxQV1pRZFJhdGs3VWRQZmI4enhTWHVDSVBKX24yNG1za1J2aTRVcDRyZjA1OWpKeg?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-30T14:35:22+00:00",
-          "first_seen_at": "2026-11-30T21:23:39+00:00",
-          "source": "The Sun Malaysia"
-        },
-        {
           "headline": "Copper cable thefts 'linked to organised crime group' - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96b3Z0NHRxY3JFdm5aOG5oSFloRkNVdnhrX2ZGSXgyNFQ3Q0t3YzE4MVg0TURPbFZBRXBjZ3hDQ3p1QkFXcHBHdU5uLVNwcDZRcnBDRExIOXpIMFE?oc=5",
           "reports": 3,
@@ -393,19 +383,31 @@
           "feed_published_at": "2026-12-17T06:46:40+00:00",
           "first_seen_at": "2026-12-17T15:02:57+00:00",
           "source": "BBC"
+        },
+        {
+          "headline": "AI boom threatens circuit board crunch rivaling pandemic-era chip shortage - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkxxMTVwWk1QVXRxV1R1SDd1RjVQbFRJa3FYRXMwODV6d2NTc25ZV3Y4MktXMGZDSjZVRXhMcWEzQW5rNGhBcXUzYjJhS3Z5VExuaE9WWTRMNmRfMm0zWUd0REhQSjA0b1pkT2ZWMjl5cmhhRFRMbnRZUW5tc3k1eWxGSk9WQlJYT3ozSGJ6VVQzNG5BSHp2VjctcDJobUFLaTRsN3ZR?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-20T08:00:00+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "news.lavx.hu"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 342,
-      "unique_report_clusters": 285,
-      "estimated_duplicate_headlines": 57,
-      "publishers": 203,
+      "articles": 340,
+      "unique_report_clusters": 282,
+      "estimated_duplicate_headlines": 58,
+      "publishers": 201,
       "early_signal_strength": 63,
       "evidence_headlines": 64,
-      "general_headlines": 278,
+      "general_headlines": 276,
       "older_than_7_days_on_first_seen": 44,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
