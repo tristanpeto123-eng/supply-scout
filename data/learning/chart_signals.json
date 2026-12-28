@@ -5262,5 +5262,220 @@
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
     }
+  },
+  {
+    "id": "Copper|FCX|2026-W53",
+    "ticker": "FCX",
+    "theme": "Copper",
+    "signal_time": "2026-12-28T18:58:57+00:00",
+    "headline": "Artificial Intelligence and Clean Energy Heighten Risk of Copper Shortage; $332 Billion Needed to Bridge the Gap - صحيفة مال",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEprbk50MWtpN1lkYXlPeDZqRE9SZ1NuVXgweTFSUHRMTzZPSmZlTHdRMzg4bW4wVVJ3aDJwVlZ4UVpvQlpHaVYtVkl6SDJRaUppY2VaaW5hR2pMVURMbjJZaFV5WkdHLVNhNi1Ocm9ZMDFXWHluWVAxQThJcDItSVp1ei1ZVm5hRDUtT3FHSlhpSjBPXzhF?oc=5",
+    "chart_indication": {
+      "status": "WEAK_CHART",
+      "strength": 1,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": false
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": false
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-24",
+        "close": 51.18,
+        "sma20": 51.3805,
+        "sma50": 56.8594,
+        "sma200": 63.266804,
+        "rsi14": 40.08,
+        "atr14_pct": 3.39,
+        "volume_vs_20d": 0.26,
+        "relative_strength_20d_pct": 2.05,
+        "relative_strength_60d_pct": -23.09,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 54.060001,
+        "distance_above_sma20_pct": -0.39,
+        "completed_bars_available": 350
+      },
+      "as_of": "2026-12-24",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-28T20:55:31+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Memory chips|MU|2026-W53",
+    "ticker": "MU",
+    "theme": "Memory chips",
+    "signal_time": "2026-12-28T18:58:57+00:00",
+    "headline": "Micron's $172 Billion Backlog Meets a Wall Street That Can't Agree on Memory Pricing - AD HOC NEWS",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdUdFMWlyOWxBQjBEdFhwNEt5SmRKUzI3eXhVNURRSy1nNDhzYU9KczZ3RFZpaFdUZlo4MGxyQzFQUURTSHJMYTBRb1RwQ0ZfMzlncEl6UkhxU2lyZTlXbXpxQ0o0Vzc0RzJxbmM3S1AtbUt0ODRKMmJqMDJPVmcxTDNwRVdQOENFZ0lIOE5DQldDWkRoc2dGbk5uSkpqUmlZS1dmaW5YREhmdkVteFQySmNhSDA3RGtGWVJaREFITzRpdTBGVUMyY1IzSHR0SDhKSXZMOF9LbmJwMjZPcllDanl5N2hicHpBSFRv?oc=5",
+    "chart_indication": {
+      "status": "POSSIBLY_PRICED_IN",
+      "strength": 3,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [
+        "Rapid pre-signal price advance or high RSI: may already be priced in"
+      ],
+      "chart": {
+        "price_date": "2026-12-24",
+        "close": 760.190002,
+        "sma20": 744.078506,
+        "sma50": 776.241003,
+        "sma200": 809.890231,
+        "rsi14": 53.69,
+        "atr14_pct": 7.32,
+        "volume_vs_20d": 0.39,
+        "relative_strength_20d_pct": 23.06,
+        "relative_strength_60d_pct": -24.98,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 859.809998,
+        "distance_above_sma20_pct": 2.17,
+        "completed_bars_available": 350
+      },
+      "as_of": "2026-12-24",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-28T20:55:31+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Shipping|ZIM|2026-W53",
+    "ticker": "ZIM",
+    "theme": "Shipping",
+    "signal_time": "2026-12-28T18:58:57+00:00",
+    "headline": "Cargo release decoupling won’t solve port congestion – Borderless Alliance - Modern Ghana",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXNuM0pIQ0ZZYVhfZzAzS2wxbDBPMk1Qa09CVVpoZDNkY0lpT2lteGdOMlNndWVxMGFaeng2WGMyMzZicTVUdUFid21KZ3BPdVNEa2RzTkhrcTdJOWJ3TTBBZHZVOWlkaml1UDRJU2NjSGl1TENhd0h0a0hGV0dTNmFKcmlvNGdXNWFBckFBV2RXQ2x20gGTAUFVX3lxTFBXdzQ5UkVLUFBBSnVUejZTcEM2amJwM21qN0RoTWVKYllqMFlhckFKODdJZHEycU5OMXBRY2dTY0k2akxnYkRyRHVTMDdjZWpGQTJDLVlPUUhRV05XZ3NGN0hLcVh0ZDBROWQ0Q0hEUVNRVHVxcnktMVNOT2FXZ0doenE3NlBSYkVocVFnc2hNakdFTQ?oc=5",
+    "chart_indication": {
+      "status": "TECHNICAL_INDICATION",
+      "strength": 5,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": true
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": true
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-24",
+        "close": 33.330002,
+        "sma20": 31.968,
+        "sma50": 29.14984,
+        "sma200": 25.932913,
+        "rsi14": 73.41,
+        "atr14_pct": 1.81,
+        "volume_vs_20d": 0.52,
+        "relative_strength_20d_pct": 12.14,
+        "relative_strength_60d_pct": 25.3,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 33.639999,
+        "distance_above_sma20_pct": 4.26,
+        "completed_bars_available": 350
+      },
+      "as_of": "2026-12-24",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-28T20:55:31+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 0
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
   }
 ]
