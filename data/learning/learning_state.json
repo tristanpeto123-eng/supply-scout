@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-27T16:41:41+00:00",
+  "built_at": "2026-12-28T18:59:26+00:00",
   "archive_count": 1500,
-  "cluster_count": 1286,
+  "cluster_count": 1289,
   "dates_first_seen": 34,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,13 +11,13 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 318,
-      "unique_report_clusters": 281,
-      "estimated_duplicate_headlines": 37,
-      "publishers": 137,
+      "articles": 321,
+      "unique_report_clusters": 285,
+      "estimated_duplicate_headlines": 36,
+      "publishers": 136,
       "early_signal_strength": 60,
-      "evidence_headlines": 149,
-      "general_headlines": 169,
+      "evidence_headlines": 150,
+      "general_headlines": 171,
       "older_than_7_days_on_first_seen": 39,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
@@ -25,7 +25,7 @@
         "physical_shortage": 122,
         "price_power": 14,
         "supply_relief": 10,
-        "lead_time": 16,
+        "lead_time": 17,
         "demand_accel": 2
       },
       "stories": [
@@ -116,14 +116,14 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 283,
-      "unique_report_clusters": 227,
-      "estimated_duplicate_headlines": 56,
-      "publishers": 101,
+      "articles": 288,
+      "unique_report_clusters": 231,
+      "estimated_duplicate_headlines": 57,
+      "publishers": 103,
       "early_signal_strength": 63,
       "evidence_headlines": 10,
-      "general_headlines": 273,
-      "older_than_7_days_on_first_seen": 45,
+      "general_headlines": 278,
+      "older_than_7_days_on_first_seen": 47,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
@@ -207,19 +207,19 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 174,
-      "unique_report_clusters": 151,
-      "estimated_duplicate_headlines": 23,
-      "publishers": 104,
+      "articles": 169,
+      "unique_report_clusters": 148,
+      "estimated_duplicate_headlines": 21,
+      "publishers": 100,
       "early_signal_strength": 63,
-      "evidence_headlines": 49,
-      "general_headlines": 125,
-      "older_than_7_days_on_first_seen": 21,
-      "first_seen_days": 32,
+      "evidence_headlines": 48,
+      "general_headlines": 121,
+      "older_than_7_days_on_first_seen": 20,
+      "first_seen_days": 31,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 29,
-        "lead_time": 20,
+        "lead_time": 21,
+        "physical_shortage": 27,
         "demand_accel": 1,
         "capacity_additions": 1
       },
@@ -235,18 +235,6 @@
           "feed_published_at": "2026-12-04T15:30:00+00:00",
           "first_seen_at": "2026-12-04T16:58:16+00:00",
           "source": "PR Newswire"
-        },
-        {
-          "headline": "Shortage of Critical Equipment Hits Madhya Pradesh Power Transmission Expansion - Construction World",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMFR5UVU4Y0Zrelhla3otY2FHNVRYaUZycDBQY2IzVnV4RGhfZXN2dS1SaVd5WkhOS2V1TVlJMmFYR2xBLTJtRlB5OWFHdEZXTmFBNnI0T045Uk1vTHVqcTV0NzZsZEVfSlNtb2YyUGJvaFQtbU5hTnY0ZEw2MHlibzYzNVFuUzRONnpDc0RhODVDMUVlTlRtWkxNcjhlZWdTTDFueUVOeFRjM0VNYk5ldUczX1FFd3FaSzJYaTBmeGFWVV9Ud1hFN2lhRkNETkJzQ3oydEo2b2k4T1RPYkJIYWdQeDlaLVRhSXNwelpOTTk5NDJYTXZQZXZ3clY?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-25T07:20:58+00:00",
-          "first_seen_at": "2026-11-25T18:38:22+00:00",
-          "source": "Construction World"
         },
         {
           "headline": "Switchgear Market to Hit USD 163.7 Billion by 2034 as AI Data Centers Meet the SF6 Ban: Maximize Market Research - Fidelity Investments",
@@ -301,24 +289,36 @@
           "feed_published_at": "2026-12-14T14:19:00+00:00",
           "first_seen_at": "2026-12-15T05:02:05+00:00",
           "source": "TradingView"
+        },
+        {
+          "headline": "Cuba resumes transformer production after overcoming a shortage of an essential component - CiberCuba",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmJTeGFoNkFNSUluaUVKNENEU2RtT0FEeS1seVNiY3c2UFU0bnN4TlRqd3k4RHhJbUt4WVI3bmFpVG9fQ1I2TVNNLUxlbWdVX0RDZGJKeXNUdjk3REx3WXpTOHMxbGl5NWJuVjdLU3hkNTJwcFNKb0FQNEVZY3V6cGFVNUhVN3hLbzBnSmFudjZhOGY2eFpLSGhlMlpPZlNLQ281Q3RYNFREVFBfLXVETE9BR29aOGRDM0E?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-23T19:26:25+00:00",
+          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "source": "CiberCuba"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Copper",
-      "articles": 377,
-      "unique_report_clusters": 337,
+      "articles": 382,
+      "unique_report_clusters": 342,
       "estimated_duplicate_headlines": 40,
-      "publishers": 208,
+      "publishers": 212,
       "early_signal_strength": 56,
-      "evidence_headlines": 45,
-      "general_headlines": 332,
-      "older_than_7_days_on_first_seen": 70,
-      "first_seen_days": 33,
+      "evidence_headlines": 46,
+      "general_headlines": 336,
+      "older_than_7_days_on_first_seen": 68,
+      "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 44,
+        "physical_shortage": 45,
         "supply_relief": 3,
         "demand_accel": 3,
         "price_power": 1
@@ -401,33 +401,23 @@
     },
     {
       "theme": "Shipping",
-      "articles": 348,
-      "unique_report_clusters": 290,
-      "estimated_duplicate_headlines": 58,
-      "publishers": 205,
+      "articles": 340,
+      "unique_report_clusters": 283,
+      "estimated_duplicate_headlines": 57,
+      "publishers": 202,
       "early_signal_strength": 60,
-      "evidence_headlines": 65,
-      "general_headlines": 283,
-      "older_than_7_days_on_first_seen": 45,
+      "evidence_headlines": 63,
+      "general_headlines": 277,
+      "older_than_7_days_on_first_seen": 44,
       "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 60,
+        "physical_shortage": 58,
         "lead_time": 5,
         "demand_accel": 1,
         "supply_relief": 1
       },
       "stories": [
-        {
-          "headline": "Government Separates Shipping Line Release From Customs Clearance to Ease Port Congestion - Modern Ghana",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYkUycVFGYjdRdWRWd0wtSFlTeFFoa003cXpkdk9kTi1zVXFtSUtFNkM1QnZDenA1bXpkRGdaTE5tTzh4cHlCLWEydVQtdXByNEVVTVdmYjNVQjloQUNaeXlOZ9IBXEFVX3lxTE1YSDdiS0hMR2V1V3dfbDE5SVZsLV9IRUhtRzY4czQzTFVkRGhCXzBvakpKek41M2phb1VvbGwtWU1yZ2JkU2ZsMmZYVFNHSUhfblg0YlBJNEtNUklp?oc=5",
-          "reports": 10,
-          "publishers": 4,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-24T12:00:00+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "Modern Ghana"
-        },
         {
           "headline": "Durban port congestion threatens Western Cape fruit exports, with R20,000 extra cost per container - Cape Times",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11ZW5aVkx2VzJGUzZHaVdoNklwWlRhUFBMQW5PMGxoMnl6U3o3cHJXUzlVbzBTSGh0N0xoVW9xclkwbDNqNk12SW8wWE0zRnpTaUVZMFJjVE42R1JFQ3BYUA?oc=5",
@@ -489,6 +479,16 @@
           "feed_published_at": "2026-11-25T16:14:00+00:00",
           "first_seen_at": "2026-11-25T18:38:22+00:00",
           "source": "American Journal of Transportation"
+        },
+        {
+          "headline": "Government Separates Shipping Line Release From Customs Clearance to Ease Port Congestion - Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYkUycVFGYjdRdWRWd0wtSFlTeFFoa003cXpkdk9kTi1zVXFtSUtFNkM1QnZDenA1bXpkRGdaTE5tTzh4cHlCLWEydVQtdXByNEVVTVdmYjNVQjloQUNaeXlOZ9IBXEFVX3lxTE1YSDdiS0hMR2V1V3dfbDE5SVZsLV9IRUhtRzY4czQzTFVkRGhCXzBvakpKek41M2phb1VvbGwtWU1yZ2JkU2ZsMmZYVFNHSUhfblg0YlBJNEtNUklp?oc=5",
+          "reports": 7,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-24T12:00:00+00:00",
+          "first_seen_at": "2026-11-24T19:29:18+00:00",
+          "source": "Modern Ghana"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
