@@ -2448,8 +2448,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-23"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-23",
+        "stock_return_pct": -2.21,
+        "benchmark_return_pct": 5.62,
+        "excess_after_cost_pct": -8.43,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-12-23",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -2493,8 +2499,14 @@
     },
     "outcomes": {
       "7": {
-        "status": "PENDING",
-        "target_date": "2026-12-23"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-23",
+        "stock_return_pct": 3.83,
+        "benchmark_return_pct": 5.62,
+        "excess_after_cost_pct": -2.39,
+        "label": "UNDERPERFORM",
+        "known_after": "2026-12-23",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
         "status": "PENDING",
@@ -2797,6 +2809,105 @@
       "publisher_count": 1,
       "publication_lag": 1.6,
       "prior_excess_30d": 0.265357
+    },
+    "market": {
+      "status": "TRACKING",
+      "entry_date": "2026-12-28",
+      "price_source": "Yahoo Finance via yfinance",
+      "price_basis": "split/dividend adjusted Open and Close",
+      "benchmark": "ACWI",
+      "round_trip_cost": 0.006
+    },
+    "outcomes": {
+      "7": {
+        "status": "PENDING",
+        "target_date": "2027-01-04"
+      },
+      "30": {
+        "status": "PENDING",
+        "target_date": "2027-01-27"
+      },
+      "90": {
+        "status": "PENDING",
+        "target_date": "2027-03-28"
+      }
+    },
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Copper|FCX|2026-W53",
+    "theme": "Copper",
+    "ticker": "FCX",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-28T18:58:57+00:00",
+    "snapshot_locked": true,
+    "headline": "Artificial Intelligence and Clean Energy Heighten Risk of Copper Shortage; $332 Billion Needed to Bridge the Gap - صحيفة مال",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEprbk50MWtpN1lkYXlPeDZqRE9SZ1NuVXgweTFSUHRMTzZPSmZlTHdRMzg4bW4wVVJ3aDJwVlZ4UVpvQlpHaVYtVkl6SDJRaUppY2VaaW5hR2pMVURMbjJZaFV5WkdHLVNhNi1Ocm9ZMDFXWHluWVAxQThJcDItSVp1ei1ZVm5hRDUtT3FHSlhpSjBPXzhF?oc=5",
+    "source_domain": "صحيفة مال",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 0,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 1,
+      "publisher_count": 1,
+      "publication_lag": 1.22,
+      "prior_excess_30d": -0.007932
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Memory chips|MU|2026-W53",
+    "theme": "Memory chips",
+    "ticker": "MU",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-28T18:58:57+00:00",
+    "snapshot_locked": true,
+    "headline": "Micron's $172 Billion Backlog Meets a Wall Street That Can't Agree on Memory Pricing - AD HOC NEWS",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdUdFMWlyOWxBQjBEdFhwNEt5SmRKUzI3eXhVNURRSy1nNDhzYU9KczZ3RFZpaFdUZlo4MGxyQzFQUURTSHJMYTBRb1RwQ0ZfMzlncEl6UkhxU2lyZTlXbXpxQ0o0Vzc0RzJxbmM3S1AtbUt0ODRKMmJqMDJPVmcxTDNwRVdQOENFZ0lIOE5DQldDWkRoc2dGbk5uSkpqUmlZS1dmaW5YREhmdkVteFQySmNhSDA3RGtGWVJaREFITzRpdTBGVUMyY1IzSHR0SDhKSXZMOF9LbmJwMjZPcllDanl5N2hicHpBSFRv?oc=5",
+    "source_domain": "AD HOC NEWS",
+    "features": {
+      "scarcity": 1,
+      "lead_times": 1,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 2,
+      "publisher_count": 2,
+      "publication_lag": 0.03,
+      "prior_excess_30d": 0.159029
+    },
+    "market": {
+      "status": "WAITING_FOR_NEXT_TRADING_SESSION"
+    },
+    "outcomes": {},
+    "research_note": "Sector proxy only; no claim that a shortage is proven or caused returns."
+  },
+  {
+    "id": "Shipping|ZIM|2026-W53",
+    "theme": "Shipping",
+    "ticker": "ZIM",
+    "proxy_not_confirmed_beneficiary": true,
+    "signal_time": "2026-12-28T18:58:57+00:00",
+    "snapshot_locked": true,
+    "headline": "Cargo release decoupling won’t solve port congestion – Borderless Alliance - Modern Ghana",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXNuM0pIQ0ZZYVhfZzAzS2wxbDBPMk1Qa09CVVpoZDNkY0lpT2lteGdOMlNndWVxMGFaeng2WGMyMzZicTVUdUFid21KZ3BPdVNEa2RzTkhrcTdJOWJ3TTBBZHZVOWlkaml1UDRJU2NjSGl1TENhd0h0a0hGV0dTNmFKcmlvNGdXNWFBckFBV2RXQ2x20gGTAUFVX3lxTFBXdzQ5UkVLUFBBSnVUejZTcEM2amJwM21qN0RoTWVKYllqMFlhckFKODdJZHEycU5OMXBRY2dTY0k2akxnYkRyRHVTMDdjZWpGQTJDLVlPUUhRV05XZ3NGN0hLcVh0ZDBROWQ0Q0hEUVNRVHVxcnktMVNOT2FXZ0doenE3NlBSYkVocVFnc2hNakdFTQ?oc=5",
+    "source_domain": "Modern Ghana",
+    "features": {
+      "scarcity": 0,
+      "lead_times": 1,
+      "pricing": 0,
+      "demand": 0,
+      "easing": 0,
+      "n_reports": 3,
+      "publisher_count": 3,
+      "publication_lag": 0.4,
+      "prior_excess_30d": 0.14897
     },
     "market": {
       "status": "WAITING_FOR_NEXT_TRADING_SESSION"
