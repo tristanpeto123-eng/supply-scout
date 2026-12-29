@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-28T20:24:43+00:00",
+  "built_at": "2026-12-29T16:31:34+00:00",
   "archive_count": 1500,
-  "cluster_count": 1289,
+  "cluster_count": 1284,
   "dates_first_seen": 34,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,35 +11,45 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 321,
-      "unique_report_clusters": 285,
-      "estimated_duplicate_headlines": 36,
-      "publishers": 136,
+      "articles": 313,
+      "unique_report_clusters": 276,
+      "estimated_duplicate_headlines": 37,
+      "publishers": 133,
       "early_signal_strength": 60,
-      "evidence_headlines": 150,
-      "general_headlines": 171,
-      "older_than_7_days_on_first_seen": 39,
+      "evidence_headlines": 149,
+      "general_headlines": 164,
+      "older_than_7_days_on_first_seen": 37,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 122,
-        "price_power": 14,
-        "supply_relief": 10,
-        "lead_time": 17,
+        "lead_time": 18,
+        "physical_shortage": 121,
+        "supply_relief": 9,
+        "price_power": 13,
         "demand_accel": 2
       },
       "stories": [
         {
           "headline": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-          "reports": 5,
-          "publishers": 5,
+          "reports": 6,
+          "publishers": 6,
           "signal_tags": [
             "physical_shortage"
           ],
           "feed_published_at": "2026-12-18T06:14:56+00:00",
           "first_seen_at": "2026-12-18T14:59:08+00:00",
           "source": "Reuters"
+        },
+        {
+          "headline": "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEtnUVNzSTVHMnVFa3prQi1GUEZMdzdMcEJfSE9CQ0pJLUdwQkQ1NElKSVcxMmZ3MURCWUVMV0pEOWd0TFRMQkdZU0Q3Ymp0c2dzS0pjMVhYTnVyQlYyZk1WZWFITEpidXlmWHhXY01hLTJKdGgwRXZmZS1qSWVmTVI1WVR0NnUwVUVoNHpyWHNsWjNVMTNxRThsMUZCRS1tZ2lRSW5aVUo1QmFXUHY0QUd3SkRJV1ctd3c?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-21T13:45:00+00:00",
+          "first_seen_at": "2026-12-21T17:53:30+00:00",
+          "source": "24/7 Wall St."
         },
         {
           "headline": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry - ANI News",
@@ -98,48 +108,36 @@
           "feed_published_at": "2026-11-24T21:23:00+00:00",
           "first_seen_at": "2026-11-26T18:24:13+00:00",
           "source": "Limapagi"
-        },
-        {
-          "headline": "Global Automakers Go to Great Lengths to Avoid Resurgence of Semiconductor Shortage Amid AI Boom - mnews.sbs.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92TlN6RFlwUDEtVVBlSFlPWDc4SWp2MURQajJZeFpGaGttSTZuVHBiN0J0LW1ueVdUanpYNWwxaDZpbTZiUkExRENZZDlKeER1NGZZT2RCeHJmeDBDTzJJSGxUQmtPMlRUcFZQclpn?oc=5",
-          "reports": 2,
-          "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-12-08T07:19:34+00:00",
-          "first_seen_at": "2026-12-08T20:22:50+00:00",
-          "source": "mnews.sbs.co.kr"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Optical networks",
-      "articles": 288,
-      "unique_report_clusters": 231,
-      "estimated_duplicate_headlines": 57,
-      "publishers": 103,
-      "early_signal_strength": 63,
-      "evidence_headlines": 10,
-      "general_headlines": 278,
-      "older_than_7_days_on_first_seen": 47,
+      "articles": 292,
+      "unique_report_clusters": 233,
+      "estimated_duplicate_headlines": 59,
+      "publishers": 106,
+      "early_signal_strength": 61,
+      "evidence_headlines": 9,
+      "general_headlines": 283,
+      "older_than_7_days_on_first_seen": 49,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 4,
         "physical_shortage": 6,
+        "lead_time": 3,
         "demand_accel": 4
       },
       "stories": [
         {
-          "headline": "Ciena vs. Cisco: Which Optical Networking Stock is the Better Buy? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTR2eTFGTldYS2dZRVd4R3hxeVZPRnN4ZzdfdzljZDhCcF8zeGt1djBoMnE2N2FtRW9RVDJoQnV5OFotdzRESnN3Z01BeHl1YVZqZ1ZaRUk2UU0ySzVrcUhYTjBvaXpTLXYtSzFiRU1odzNaUGVab2o4eENBOGJzOTduNXVueGpES216UmxuanFFUGMxbXBmLUpQa3BqemVKd0dnSlFfN1pMcG1qNThlSXZ4VG8wR0ZkS3A4?oc=5",
+          "headline": "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWVGTTdwR2hYMVVvN2gzN0E4aHFaXzRSaXNaZFE0MTNiYnRSUTdZMHBNZ3BaSVFyZl8wN0tlYUxNRU1xc1Vrd284UHVJdEh0UHZhRllZLVFEVFZWdDJ4ZVZMeW5qUGd1S3pMeWlTWlhnWVlpR1ppMVhQNFFkM21ETkFFQmd2WVpLd2xNRllLOXgxSlBRN2NQek1BRlRmQTdFZHJJX1QwVHVqUkFlWmM4T3Z4aHd0c1JuUDZV?oc=5",
           "reports": 6,
           "publishers": 4,
           "signal_tags": [],
-          "feed_published_at": "2026-11-23T13:03:00+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
+          "feed_published_at": "2026-12-09T15:10:00+00:00",
+          "first_seen_at": "2026-12-09T23:25:55+00:00",
           "source": "TradingView"
         },
         {
@@ -207,21 +205,21 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 169,
-      "unique_report_clusters": 148,
-      "estimated_duplicate_headlines": 21,
-      "publishers": 100,
+      "articles": 170,
+      "unique_report_clusters": 150,
+      "estimated_duplicate_headlines": 20,
+      "publishers": 102,
       "early_signal_strength": 63,
-      "evidence_headlines": 48,
-      "general_headlines": 121,
-      "older_than_7_days_on_first_seen": 20,
+      "evidence_headlines": 47,
+      "general_headlines": 123,
+      "older_than_7_days_on_first_seen": 21,
       "first_seen_days": 31,
       "momentum": "FLAT/LOWER",
       "flags": {
+        "physical_shortage": 26,
         "lead_time": 21,
-        "physical_shortage": 27,
         "demand_accel": 1,
-        "capacity_additions": 1
+        "capacity_additions": 2
       },
       "stories": [
         {
@@ -291,34 +289,32 @@
           "source": "TradingView"
         },
         {
-          "headline": "Cuba resumes transformer production after overcoming a shortage of an essential component - CiberCuba",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmJTeGFoNkFNSUluaUVKNENEU2RtT0FEeS1seVNiY3c2UFU0bnN4TlRqd3k4RHhJbUt4WVI3bmFpVG9fQ1I2TVNNLUxlbWdVX0RDZGJKeXNUdjk3REx3WXpTOHMxbGl5NWJuVjdLU3hkNTJwcFNKb0FQNEVZY3V6cGFVNUhVN3hLbzBnSmFudjZhOGY2eFpLSGhlMlpPZlNLQ281Q3RYNFREVFBfLXVETE9BR29aOGRDM0E?oc=5",
+          "headline": "Data centre boom: CG Power, ABB India and 3 power infrastructure stocks in focus - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEFUdHBHOTRxODN2djg4VXc2UlctY0ZxNmZMRnVFRDQyckhHRU9VWklNLUF5U2lQajA0UkJWRy1uTkVLVmx5b05NZlhzRS0ya0xHdXBQbnV5VGZMc1p6RFhxOGZqS2ZHY3l5Y1l3YnR2SUFwMWsyMk0xNUd4M2xPYVF3THFsZS1nWWFFaV9UdlJKUlhya2hqT085Z1pVbFFtZzhVSVpHUEZKVzV0NEI1VGlPLUhYTVVscXJKd05QVEZycXlzVWfSAcwBQVVfeXFMTjQxME9waGRPMGFuMm9OaDVWMklJSEhiSHRaQUdhLWhaVV9rNUhfc3pSZmxtZzlGa3hnYVZLbHV2ZU1xOE1ycEtWNTZyMWtNbURIZWU0MDlzYk00VGZmeDBJQ0VCSllPRG1zUWp1UDJpSnRLUExfTHg1WjhUWGlSck1ZM2ZfZHI4R1BHVkNrM3hDTlhKVkFaUjAyNEcweEJPNTUzTXViR2FIeFdlWlNEWS1oQllRWXgyZnFjRXpiSDBQd24xUGp5RUd4SUJj?oc=5",
           "reports": 2,
           "publishers": 2,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-23T19:26:25+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
-          "source": "CiberCuba"
+          "signal_tags": [],
+          "feed_published_at": "2026-12-18T05:46:07+00:00",
+          "first_seen_at": "2026-12-18T14:59:08+00:00",
+          "source": "The Financial Express"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Copper",
-      "articles": 382,
-      "unique_report_clusters": 342,
-      "estimated_duplicate_headlines": 40,
-      "publishers": 212,
+      "articles": 390,
+      "unique_report_clusters": 349,
+      "estimated_duplicate_headlines": 41,
+      "publishers": 218,
       "early_signal_strength": 56,
-      "evidence_headlines": 46,
-      "general_headlines": 336,
-      "older_than_7_days_on_first_seen": 68,
+      "evidence_headlines": 43,
+      "general_headlines": 347,
+      "older_than_7_days_on_first_seen": 69,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 45,
+        "physical_shortage": 42,
         "supply_relief": 3,
         "demand_accel": 3,
         "price_power": 1
@@ -365,18 +361,6 @@
           "source": "BBC"
         },
         {
-          "headline": "BHP Shares Rise as Miner Bets Big on Copper Shortage Despite Output Dip - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFlZWjVNUWd4d3VNMGs0RmtUb1lvVmlyWlJQWVBmOWxxOFdzU2M3MEwwaHdsYjZKYjQ4emxWOHFJNUxXdnhjaFh5YUlHdk03QVNNc1RYa19jZkV6cG1zZU9sa0JHUG1GZEVFYVJQclMtaERHeUpvTUtCbHhpTnhBcGZvREd2SURfUXFRWkw4RjBLYnpJcWotZUVNUHhaenY2ZFhfUHZ1NjhiX0F3T0ZHYmh0a3BrWTlka0Q1dHE0eG13NVpzRjc5MTRHZw?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-23T13:19:04+00:00",
-          "first_seen_at": "2026-11-23T20:12:04+00:00",
-          "source": "Benzinga"
-        },
-        {
           "headline": "The copper mining industry faces a $332 billion investment gap. - Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjV1ZERIcTRERHpqZGRNTzBIR2ZmVWRacXJELU1MUlNxb3RTTFhKTGFaRzRaZ1BkZ3Rfa25kVVgwUGgzRlpabzB5S1pYLWdsemVuZ3RqRHh5YmF4Z0FSMWRlUUVvRFM4UTM0Ull0RXQybl9rdjZwOTRibzNxYnF3TW1teGZJY2NJYnhMV0Rn?oc=5",
           "reports": 3,
@@ -395,27 +379,39 @@
           "feed_published_at": "2026-11-23T01:44:26+00:00",
           "first_seen_at": "2026-12-02T05:45:34+00:00",
           "source": "The China-Global South Project"
+        },
+        {
+          "headline": "AI boom threatens circuit board crunch rivaling pandemic-era chip shortage - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkxxMTVwWk1QVXRxV1R1SDd1RjVQbFRJa3FYRXMwODV6d2NTc25ZV3Y4MktXMGZDSjZVRXhMcWEzQW5rNGhBcXUzYjJhS3Z5VExuaE9WWTRMNmRfMm0zWUd0REhQSjA0b1pkT2ZWMjl5cmhhRFRMbnRZUW5tc3k1eWxGSk9WQlJYT3ozSGJ6VVQzNG5BSHp2VjctcDJobUFLaTRsN3ZR?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [
+            "physical_shortage"
+          ],
+          "feed_published_at": "2026-11-20T08:00:00+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "news.lavx.hu"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Shipping",
-      "articles": 340,
-      "unique_report_clusters": 283,
-      "estimated_duplicate_headlines": 57,
-      "publishers": 202,
-      "early_signal_strength": 60,
-      "evidence_headlines": 63,
-      "general_headlines": 277,
-      "older_than_7_days_on_first_seen": 44,
+      "articles": 335,
+      "unique_report_clusters": 276,
+      "estimated_duplicate_headlines": 59,
+      "publishers": 194,
+      "early_signal_strength": 57,
+      "evidence_headlines": 59,
+      "general_headlines": 276,
+      "older_than_7_days_on_first_seen": 37,
       "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 58,
-        "lead_time": 5,
+        "physical_shortage": 55,
+        "lead_time": 4,
         "demand_accel": 1,
-        "supply_relief": 1
+        "supply_relief": 2
       },
       "stories": [
         {
@@ -461,6 +457,16 @@
           "source": "BusinessNorth"
         },
         {
+          "headline": "Port congestion to ease after launch of Parañaque Container Exchange - Metro News Central",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNUJtdWFnaUFWTWZhS3hteUcxQnRpMmpOMlItank2RTBGZHBkXzBPa0dtX2J5dHBsVFd3RFAtdE42cWJLNmRFSG53bG1oMFZqeHV2UXpBdF9sajFqa2E1Ri1QMWdFSmJSRzhxQmhHdnVwRkg1ZU5YSlZkQnhqV1RwT3Q1TjE3YzE0WXNFb0ZEM2JEYWlzcHpVNm01S20zNEV4Z0RmNVFGbUpnZXlmelZNckVZaHZLbTduMEM5VW13?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-23T08:30:16+00:00",
+          "first_seen_at": "2026-12-23T15:46:36+00:00",
+          "source": "Metro News Central"
+        },
+        {
           "headline": "Retailers face Christmas stock delays amid Durban port congestion - Pretoria News",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTZTOGUwMWhEZkhvbWk0WTJkRzh6eVFxRG84cGFxQWZjY0ppdk8wdlRPcFZNdmlCM2FpV1lnNWNsbFd6VVRiczQyZS1lMC1MRWgyUGlBSE1SVmQyYl9wa0thNHZmejJGdHhBcFc2Y0VwWV9NSVFMaUpiYkFwbnlSSzA0RDlwN1FxVGZXTlNydGZ0MEtCcTJieWU2emh3M0NKaE1GYU5acnBIY3gwUk15eXJ1ZXQ3VnVHbUE?oc=5",
           "reports": 3,
@@ -479,16 +485,6 @@
           "feed_published_at": "2026-11-25T16:14:00+00:00",
           "first_seen_at": "2026-11-25T18:38:22+00:00",
           "source": "American Journal of Transportation"
-        },
-        {
-          "headline": "Government Separates Shipping Line Release From Customs Clearance to Ease Port Congestion - Modern Ghana",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYkUycVFGYjdRdWRWd0wtSFlTeFFoa003cXpkdk9kTi1zVXFtSUtFNkM1QnZDenA1bXpkRGdaTE5tTzh4cHlCLWEydVQtdXByNEVVTVdmYjNVQjloQUNaeXlOZ9IBXEFVX3lxTE1YSDdiS0hMR2V1V3dfbDE5SVZsLV9IRUhtRzY4czQzTFVkRGhCXzBvakpKek41M2phb1VvbGwtWU1yZ2JkU2ZsMmZYVFNHSUhfblg0YlBJNEtNUklp?oc=5",
-          "reports": 7,
-          "publishers": 2,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-24T12:00:00+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "Modern Ghana"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
