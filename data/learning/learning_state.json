@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-29T17:36:10+00:00",
+  "built_at": "2026-12-30T16:03:52+00:00",
   "archive_count": 1500,
-  "cluster_count": 1284,
+  "cluster_count": 1286,
   "dates_first_seen": 34,
   "data_quality": {
     "all_current_archive_unverified": true,
@@ -11,21 +11,21 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 313,
-      "unique_report_clusters": 276,
-      "estimated_duplicate_headlines": 37,
+      "articles": 314,
+      "unique_report_clusters": 278,
+      "estimated_duplicate_headlines": 36,
       "publishers": 133,
       "early_signal_strength": 60,
-      "evidence_headlines": 149,
-      "general_headlines": 164,
+      "evidence_headlines": 148,
+      "general_headlines": 166,
       "older_than_7_days_on_first_seen": 37,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "lead_time": 18,
         "physical_shortage": 121,
-        "supply_relief": 9,
-        "price_power": 13,
+        "supply_relief": 11,
+        "price_power": 14,
+        "lead_time": 16,
         "demand_accel": 2
       },
       "stories": [
@@ -114,26 +114,27 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 292,
-      "unique_report_clusters": 233,
-      "estimated_duplicate_headlines": 59,
+      "articles": 289,
+      "unique_report_clusters": 232,
+      "estimated_duplicate_headlines": 57,
       "publishers": 106,
-      "early_signal_strength": 61,
-      "evidence_headlines": 9,
-      "general_headlines": 283,
-      "older_than_7_days_on_first_seen": 49,
+      "early_signal_strength": 65,
+      "evidence_headlines": 10,
+      "general_headlines": 279,
+      "older_than_7_days_on_first_seen": 46,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 6,
+        "physical_shortage": 7,
         "lead_time": 3,
-        "demand_accel": 4
+        "demand_accel": 4,
+        "price_power": 1
       },
       "stories": [
         {
           "headline": "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWVGTTdwR2hYMVVvN2gzN0E4aHFaXzRSaXNaZFE0MTNiYnRSUTdZMHBNZ3BaSVFyZl8wN0tlYUxNRU1xc1Vrd284UHVJdEh0UHZhRllZLVFEVFZWdDJ4ZVZMeW5qUGd1S3pMeWlTWlhnWVlpR1ppMVhQNFFkM21ETkFFQmd2WVpLd2xNRllLOXgxSlBRN2NQek1BRlRmQTdFZHJJX1QwVHVqUkFlWmM4T3Z4aHd0c1JuUDZV?oc=5",
-          "reports": 6,
+          "reports": 5,
           "publishers": 4,
           "signal_tags": [],
           "feed_published_at": "2026-12-09T15:10:00+00:00",
@@ -181,16 +182,6 @@
           "source": "TradingView"
         },
         {
-          "headline": "AAOI vs. Lumentum: Which Optical Networking Stock Has an Edge Now? - Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWtoTDFXTWo3WmRNOFp0a2RDbmJuWjVrQzZlX1dfelhsajhRZjJfZkl3VkpEZVZwOXJxSUVzV21kb0lBWEYtaTZjZ2RWMnFMQmR1WHBYdmdVUlB2aV9CaE0tanNsVGR2VklrM29iVVpvQUpJck14UXpmRkVpUTc4c1JHdnpTNkMtMGFSQm5Cb0hSR0hwRFdONFB1R0d4eVZ4ZkRXNThBbw?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-24T17:10:07+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "Zacks Investment Research"
-        },
-        {
           "headline": "Coherent Stock Jumps: What's Happening? - NewsBreak: Local News & Alerts",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzNGYVgtZkwwbExOMHNSNE1xakZZZkppcnVzbnpGVUozQ2pHc0pmWm04RE1VaVJuYXUtZXVYS2xSN09fVEtiQlc2dk1jeEVnd0tGbG54aFl2dTdKOV9tTnlUODhKYlZQZGtSX2ZMaDlMU254SDZQdjNEaTBKeGxkck9WWlJlUlh1V0lsdnNzaDhreldvRldBWA?oc=5",
           "reports": 3,
@@ -199,25 +190,35 @@
           "feed_published_at": "2026-12-14T15:49:27+00:00",
           "first_seen_at": "2026-12-15T05:02:05+00:00",
           "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "headline": "Marvell forecasts quarterly revenue largely above estimates - 1470 & 100.3 WMBD",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVdiTm5YSVAtbmRTTS1MNlR4b0V3dmY3UWVFZlN1TTBsUzA0NWpBWDZtWVo2a1Z0UXNXa1ZjZEpXX1ZueElDY2l2bFp2N3N5YVh5Umx6YkdydG5UUnNlN0d2dW4zY0JoeUgzc0dBVmVjU29WRG15VzUyTUhqcjFyM2JfMVpUcTUtZDNYbHh6SEdLUFdRam5zOA?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-01T21:46:56+00:00",
+          "first_seen_at": "2026-12-02T05:45:34+00:00",
+          "source": "1470 & 100.3 WMBD"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Grid equipment",
-      "articles": 170,
-      "unique_report_clusters": 150,
+      "articles": 167,
+      "unique_report_clusters": 147,
       "estimated_duplicate_headlines": 20,
       "publishers": 102,
       "early_signal_strength": 63,
-      "evidence_headlines": 47,
+      "evidence_headlines": 44,
       "general_headlines": 123,
       "older_than_7_days_on_first_seen": 21,
       "first_seen_days": 31,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 26,
-        "lead_time": 21,
+        "physical_shortage": 24,
+        "lead_time": 20,
         "demand_accel": 1,
         "capacity_additions": 2
       },
@@ -303,18 +304,18 @@
     },
     {
       "theme": "Copper",
-      "articles": 390,
-      "unique_report_clusters": 349,
-      "estimated_duplicate_headlines": 41,
-      "publishers": 218,
+      "articles": 396,
+      "unique_report_clusters": 353,
+      "estimated_duplicate_headlines": 43,
+      "publishers": 221,
       "early_signal_strength": 56,
-      "evidence_headlines": 43,
-      "general_headlines": 347,
+      "evidence_headlines": 44,
+      "general_headlines": 352,
       "older_than_7_days_on_first_seen": 69,
-      "first_seen_days": 32,
+      "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 42,
+        "physical_shortage": 43,
         "supply_relief": 3,
         "demand_accel": 3,
         "price_power": 1
@@ -397,14 +398,14 @@
     },
     {
       "theme": "Shipping",
-      "articles": 335,
+      "articles": 334,
       "unique_report_clusters": 276,
-      "estimated_duplicate_headlines": 59,
-      "publishers": 194,
+      "estimated_duplicate_headlines": 58,
+      "publishers": 195,
       "early_signal_strength": 57,
       "evidence_headlines": 59,
-      "general_headlines": 276,
-      "older_than_7_days_on_first_seen": 37,
+      "general_headlines": 275,
+      "older_than_7_days_on_first_seen": 39,
       "first_seen_days": 34,
       "momentum": "FLAT/LOWER",
       "flags": {
@@ -415,14 +416,14 @@
       },
       "stories": [
         {
-          "headline": "Durban port congestion threatens Western Cape fruit exports, with R20,000 extra cost per container - Cape Times",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11ZW5aVkx2VzJGUzZHaVdoNklwWlRhUFBMQW5PMGxoMnl6U3o3cHJXUzlVbzBTSGh0N0xoVW9xclkwbDNqNk12SW8wWE0zRnpTaUVZMFJjVE42R1JFQ3BYUA?oc=5",
+          "headline": "Asia-Europe shipping costs surge 39% in a month as port congestion, demand push rates up: Emkay - ET Infra",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdFJ1ajQ0NTFlNGxhblRQZEJDaTZ0dHZ2b251Snh4dzZQVDBKTUN6ZXBWM2ZEMjFIMkRGTFNTVnhsczVCNk9INUFXX0ozVUpFMktNVVNyaVViTTJXTGV3NllWbzBERmR5Mi1COGRha2RMZUQyYzZ0TUhHUnM1b0QwRzVfMk43d1BKamdIdE9zN1lFeHQtd2FrWk01MkFqT3VpNkdZNEdQSmNmLTJzZnFJZmM0MnNONVE0cUxYREJZZTdEY2ZIemJIUC1UTFlVb292cGpYakhkelVJSEpYYlh5NUhjdHhsM1h3cUxONVM4eWFOd2U0QzA1SWpoNEZJQdIB_gFBVV95cUxOdFJ1ajQ0NTFlNGxhblRQZEJDaTZ0dHZ2b251Snh4dzZQVDBKTUN6ZXBWM2ZEMjFIMkRGTFNTVnhsczVCNk9INUFXX0ozVUpFMktNVVNyaVViTTJXTGV3NllWbzBERmR5Mi1COGRha2RMZUQyYzZ0TUhHUnM1b0QwRzVfMk43d1BKamdIdE9zN1lFeHQtd2FrWk01MkFqT3VpNkdZNEdQSmNmLTJzZnFJZmM0MnNONVE0cUxYREJZZTdEY2ZIemJIUC1UTFlVb292cGpYakhkelVJSEpYYlh5NUhjdHhsM1h3cUxONVM4eWFOd2U0QzA1SWpoNEZJQQ?oc=5",
           "reports": 4,
           "publishers": 3,
           "signal_tags": [],
-          "feed_published_at": "2026-11-24T14:00:45+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "Cape Times"
+          "feed_published_at": "2026-12-25T11:13:35+00:00",
+          "first_seen_at": "2026-12-25T15:41:58+00:00",
+          "source": "ET Infra"
         },
         {
           "headline": "Container shipping windfall year set to give way to vessel glut - The Economic Times",
@@ -433,6 +434,16 @@
           "feed_published_at": "2026-12-09T03:01:00+00:00",
           "first_seen_at": "2026-12-09T23:25:55+00:00",
           "source": "The Economic Times"
+        },
+        {
+          "headline": "Durban port congestion threatens Western Cape fruit exports, with R20,000 extra cost per container - Cape Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3ladVJidzJ2R2FTcGVEQncwSHRoTGN2blhwZlhiYkdVakQ2SVBMWHpiTTlnVUdBLVF1eDNJWFNsSmJrVWk1OW15aldKb18teXY4UzVycTZMQWlwZ29QSW5OaElrUUkxd25USFNsYlZTcEFMMWY4RzM4SlEtS195Q0hFZzJCSXF5WXZIRDNtNTRqTF9fR3FDbEIxZzllanZxVkZDbjNERjFoTlQ5a2l4cVRPN24wOHdNanRaa2RGLUxzSkE0ek1rcVZONk8?oc=5",
+          "reports": 3,
+          "publishers": 3,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-23T17:35:45+00:00",
+          "first_seen_at": "2026-11-24T19:29:18+00:00",
+          "source": "Cape Times"
         },
         {
           "headline": "Intermodal demand brings container congestion at Southern California ports: Analysis - Trains Magazine",
@@ -475,16 +486,6 @@
           "feed_published_at": "2026-12-02T07:37:29+00:00",
           "first_seen_at": "2026-12-04T16:58:16+00:00",
           "source": "Pretoria News"
-        },
-        {
-          "headline": "Return of container shipping to Suez Canal is causing European port congestion and impacting Asia-UK shipments, says Davies Turner - American Journal of Transportation",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbHhKcEsyRGZEeEVCTFg3eTRudjZzVjRGa3hrWkQ2UE5ZR093NTF3aHNLYzc5V3hxZzl3RHJVRlJFU1VYbURkRVRvZFJWdVljaE1yd1BLQjFvcGpXS1dKa0pxc1YzQ3kyQXNXN3FEd1FPVjJPRGNuNldGNGNLN0JwVktxaUQwQTNjb1hyZHh4V0NRMXJpZTlfaXRiczc2UVl3MlQtUGIzZkx4b1BheDBYdDlKRWpXZlBDbkJ0Wl9iUWl5OWNJRG9telZ6SkZqdUpyRm51R2t3ODJCSWdpdHRDUVE2RGQ2XzF3Y213?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [],
-          "feed_published_at": "2026-11-25T16:14:00+00:00",
-          "first_seen_at": "2026-11-25T18:38:22+00:00",
-          "source": "American Journal of Transportation"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
