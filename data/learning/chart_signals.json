@@ -4867,34 +4867,37 @@
       "historically_backfilled": false
     },
     "chart_confirmation": {
-      "status": "PENDING_5_SESSIONS",
-      "completed_sessions": 4,
-      "initial_check": {
-        "sessions": 3,
-        "as_of": "2026-12-24",
+      "status": "NOT_CONFIRMED",
+      "confirmation_date": "2026-12-29",
+      "sessions_required": 5,
+      "test": {
+        "sessions": 5,
+        "as_of": "2026-12-29",
         "chart": {
-          "price_date": "2026-12-24",
-          "close": 51.18,
-          "sma20": 51.3805,
-          "sma50": 56.8594,
-          "sma200": 63.266804,
-          "rsi14": 40.08,
-          "atr14_pct": 3.39,
-          "volume_vs_20d": 0.26,
-          "relative_strength_20d_pct": 2.05,
-          "relative_strength_60d_pct": -23.09,
+          "price_date": "2026-12-29",
+          "close": 50.77,
+          "sma20": 51.4185,
+          "sma50": 56.1122,
+          "sma200": 63.203959,
+          "rsi14": 42.57,
+          "atr14_pct": 3.23,
+          "volume_vs_20d": 0.54,
+          "relative_strength_20d_pct": -0.13,
+          "relative_strength_60d_pct": -24.28,
           "breakout_20d_close": false,
           "prior_20d_high_close": 54.060001,
-          "distance_above_sma20_pct": -0.39,
-          "completed_bars_available": 350
+          "distance_above_sma20_pct": -1.26,
+          "completed_bars_available": 352
         },
-        "post_signal_excess_pct": -0.15,
+        "post_signal_excess_pct": -0.26,
         "new_breakout": false,
         "volume_confirmed": false,
         "trend_confirmed": false,
         "rsi_ok": false,
         "passes": false
-      }
+      },
+      "reason": "Specified technical confirmation conditions not satisfied within five sessions",
+      "frozen": true
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -4964,34 +4967,37 @@
       "historically_backfilled": false
     },
     "chart_confirmation": {
-      "status": "PENDING_5_SESSIONS",
-      "completed_sessions": 4,
-      "initial_check": {
-        "sessions": 3,
-        "as_of": "2026-12-24",
+      "status": "NOT_CONFIRMED",
+      "confirmation_date": "2026-12-29",
+      "sessions_required": 5,
+      "test": {
+        "sessions": 5,
+        "as_of": "2026-12-29",
         "chart": {
-          "price_date": "2026-12-24",
-          "close": 335.279999,
-          "sma20": 331.821498,
-          "sma50": 348.362026,
-          "sma200": 390.665022,
-          "rsi14": 46.23,
-          "atr14_pct": 3.28,
-          "volume_vs_20d": 0.21,
-          "relative_strength_20d_pct": 2.13,
-          "relative_strength_60d_pct": -18.1,
+          "price_date": "2026-12-29",
+          "close": 333.160004,
+          "sma20": 332.463998,
+          "sma50": 345.920627,
+          "sma200": 390.52001,
+          "rsi14": 52.36,
+          "atr14_pct": 2.97,
+          "volume_vs_20d": 0.49,
+          "relative_strength_20d_pct": 0.56,
+          "relative_strength_60d_pct": -18.28,
           "breakout_20d_close": false,
           "prior_20d_high_close": 356.01001,
-          "distance_above_sma20_pct": 1.04,
-          "completed_bars_available": 350
+          "distance_above_sma20_pct": 0.21,
+          "completed_bars_available": 352
         },
-        "post_signal_excess_pct": 0.94,
+        "post_signal_excess_pct": 0.99,
         "new_breakout": false,
         "volume_confirmed": false,
         "trend_confirmed": false,
         "rsi_ok": true,
         "passes": false
-      }
+      },
+      "reason": "Specified technical confirmation conditions not satisfied within five sessions",
+      "frozen": true
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -5061,34 +5067,37 @@
       "historically_backfilled": false
     },
     "chart_confirmation": {
-      "status": "PENDING_5_SESSIONS",
-      "completed_sessions": 4,
-      "initial_check": {
-        "sessions": 3,
-        "as_of": "2026-12-24",
+      "status": "NOT_CONFIRMED",
+      "confirmation_date": "2026-12-29",
+      "sessions_required": 5,
+      "test": {
+        "sessions": 5,
+        "as_of": "2026-12-29",
         "chart": {
-          "price_date": "2026-12-24",
-          "close": 760.040039,
-          "sma20": 743.931705,
-          "sma50": 776.087855,
-          "sma200": 809.73045,
-          "rsi14": 53.69,
-          "atr14_pct": 7.32,
-          "volume_vs_20d": 0.39,
-          "relative_strength_20d_pct": 23.06,
-          "relative_strength_60d_pct": -24.98,
+          "price_date": "2026-12-29",
+          "close": 712.349976,
+          "sma20": 750.004895,
+          "sma50": 769.065597,
+          "sma200": 812.869958,
+          "rsi14": 55.44,
+          "atr14_pct": 7.5,
+          "volume_vs_20d": 0.76,
+          "relative_strength_20d_pct": 2.94,
+          "relative_strength_60d_pct": -28.61,
           "breakout_20d_close": false,
           "prior_20d_high_close": 859.640381,
-          "distance_above_sma20_pct": 2.17,
-          "completed_bars_available": 350
+          "distance_above_sma20_pct": -5.02,
+          "completed_bars_available": 352
         },
-        "post_signal_excess_pct": -1.37,
+        "post_signal_excess_pct": -6.95,
         "new_breakout": false,
         "volume_confirmed": false,
         "trend_confirmed": false,
         "rsi_ok": true,
         "passes": false
-      }
+      },
+      "reason": "Specified technical confirmation conditions not satisfied within five sessions",
+      "frozen": true
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -5160,34 +5169,37 @@
       "historically_backfilled": false
     },
     "chart_confirmation": {
-      "status": "PENDING_5_SESSIONS",
-      "completed_sessions": 4,
-      "initial_check": {
-        "sessions": 3,
-        "as_of": "2026-12-24",
+      "status": "NOT_CONFIRMED",
+      "confirmation_date": "2026-12-29",
+      "sessions_required": 5,
+      "test": {
+        "sessions": 5,
+        "as_of": "2026-12-29",
         "chart": {
-          "price_date": "2026-12-24",
-          "close": 33.330002,
-          "sma20": 31.968,
-          "sma50": 29.14984,
-          "sma200": 25.932913,
-          "rsi14": 73.41,
-          "atr14_pct": 1.81,
-          "volume_vs_20d": 0.52,
-          "relative_strength_20d_pct": 12.14,
-          "relative_strength_60d_pct": 25.3,
-          "breakout_20d_close": false,
+          "price_date": "2026-12-29",
+          "close": 33.869999,
+          "sma20": 32.4345,
+          "sma50": 29.401371,
+          "sma200": 26.025363,
+          "rsi14": 68.21,
+          "atr14_pct": 1.67,
+          "volume_vs_20d": 0.83,
+          "relative_strength_20d_pct": 14.44,
+          "relative_strength_60d_pct": 27.44,
+          "breakout_20d_close": true,
           "prior_20d_high_close": 33.639999,
-          "distance_above_sma20_pct": 4.26,
-          "completed_bars_available": 350
+          "distance_above_sma20_pct": 4.43,
+          "completed_bars_available": 352
         },
-        "post_signal_excess_pct": -0.03,
+        "post_signal_excess_pct": 2.31,
         "new_breakout": true,
         "volume_confirmed": false,
         "trend_confirmed": true,
         "rsi_ok": true,
         "passes": false
-      }
+      },
+      "reason": "Specified technical confirmation conditions not satisfied within five sessions",
+      "frozen": true
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -5260,7 +5272,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
-      "completed_sessions": 1
+      "completed_sessions": 2
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -5331,7 +5343,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
-      "completed_sessions": 0
+      "completed_sessions": 1
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -5404,7 +5416,7 @@
     },
     "chart_confirmation": {
       "status": "PENDING_3_SESSIONS",
-      "completed_sessions": 0
+      "completed_sessions": 1
     },
     "chart_strategy": {
       "status": "NO_CONFIRMED_ENTRY"
@@ -5471,6 +5483,77 @@
       "as_of": "2026-12-24",
       "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
       "reconstructed_at": "2026-12-28T20:55:31+00:00",
+      "historically_backfilled": false
+    },
+    "chart_confirmation": {
+      "status": "PENDING_3_SESSIONS",
+      "completed_sessions": 1
+    },
+    "chart_strategy": {
+      "status": "NO_CONFIRMED_ENTRY"
+    }
+  },
+  {
+    "id": "Optical networks|LITE|2026-W53",
+    "ticker": "LITE",
+    "theme": "Optical networks",
+    "signal_time": "2026-12-30T16:03:24+00:00",
+    "headline": "Optical Transceiver Prices Rise for AI Data Centers as Chip Shortage Favors Large Customers - XenoSpectrum",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtbXQ3eF9obEtobnRBaEswR1pmbXlJRUNiUHgtTW5nR2JQbHA0SzNMN2VOWjA5Rk1QZzEwanFVNl90cG9GcF93WHI0RGZlay1HdlBWbmxJNEhkOFZJVWxwM3p6WEdRdlJISldvZGtTdUJFcHpUWDdn?oc=5",
+    "chart_indication": {
+      "status": "MIXED_WATCH",
+      "strength": 3,
+      "max_strength": 7,
+      "reasons": [
+        {
+          "criterion": "Price above 20-day average",
+          "met": true
+        },
+        {
+          "criterion": "Price above 50-day average",
+          "met": false
+        },
+        {
+          "criterion": "20-day average above 50-day",
+          "met": false
+        },
+        {
+          "criterion": "Relative strength positive vs ACWI",
+          "met": true
+        },
+        {
+          "criterion": "RSI between 45 and 75",
+          "met": true
+        },
+        {
+          "criterion": "Breakout above previous 20 daily closes",
+          "met": false
+        },
+        {
+          "criterion": "Daily volume at least 1.2x previous 20 days",
+          "met": false
+        }
+      ],
+      "cautions": [],
+      "chart": {
+        "price_date": "2026-12-29",
+        "close": 626.929993,
+        "sma20": 610.875497,
+        "sma50": 638.1848,
+        "sma200": 810.17365,
+        "rsi14": 61.64,
+        "atr14_pct": 6.06,
+        "volume_vs_20d": 0.77,
+        "relative_strength_20d_pct": 13.58,
+        "relative_strength_60d_pct": -37.15,
+        "breakout_20d_close": false,
+        "prior_20d_high_close": 699.419983,
+        "distance_above_sma20_pct": 2.63,
+        "completed_bars_available": 352
+      },
+      "as_of": "2026-12-29",
+      "source": "Adjusted daily historical OHLCV via yfinance, after-session candles only",
+      "reconstructed_at": "2026-12-30T17:47:39+00:00",
       "historically_backfilled": false
     },
     "chart_confirmation": {
