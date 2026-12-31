@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-30T17:21:17+00:00",
+  "built_at": "2026-12-31T16:23:34+00:00",
   "archive_count": 1500,
-  "cluster_count": 1286,
-  "dates_first_seen": 34,
+  "cluster_count": 1291,
+  "dates_first_seen": 33,
   "data_quality": {
     "all_current_archive_unverified": true,
     "historical_dates_are_not_agent_first_seen": true,
@@ -11,20 +11,20 @@
   "themes": [
     {
       "theme": "Memory chips",
-      "articles": 314,
-      "unique_report_clusters": 278,
-      "estimated_duplicate_headlines": 36,
-      "publishers": 133,
+      "articles": 311,
+      "unique_report_clusters": 277,
+      "estimated_duplicate_headlines": 34,
+      "publishers": 136,
       "early_signal_strength": 60,
       "evidence_headlines": 148,
-      "general_headlines": 166,
-      "older_than_7_days_on_first_seen": 37,
+      "general_headlines": 163,
+      "older_than_7_days_on_first_seen": 38,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 121,
+        "price_power": 15,
+        "physical_shortage": 120,
         "supply_relief": 11,
-        "price_power": 14,
         "lead_time": 16,
         "demand_accel": 2
       },
@@ -114,13 +114,13 @@
     },
     {
       "theme": "Optical networks",
-      "articles": 289,
-      "unique_report_clusters": 232,
+      "articles": 292,
+      "unique_report_clusters": 235,
       "estimated_duplicate_headlines": 57,
       "publishers": 106,
       "early_signal_strength": 65,
       "evidence_headlines": 10,
-      "general_headlines": 279,
+      "general_headlines": 282,
       "older_than_7_days_on_first_seen": 46,
       "first_seen_days": 32,
       "momentum": "FLAT/LOWER",
@@ -206,19 +206,19 @@
     },
     {
       "theme": "Grid equipment",
-      "articles": 167,
-      "unique_report_clusters": 147,
-      "estimated_duplicate_headlines": 20,
-      "publishers": 102,
+      "articles": 154,
+      "unique_report_clusters": 137,
+      "estimated_duplicate_headlines": 17,
+      "publishers": 93,
       "early_signal_strength": 63,
-      "evidence_headlines": 44,
-      "general_headlines": 123,
-      "older_than_7_days_on_first_seen": 21,
+      "evidence_headlines": 39,
+      "general_headlines": 115,
+      "older_than_7_days_on_first_seen": 20,
       "first_seen_days": 31,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 24,
-        "lead_time": 20,
+        "physical_shortage": 20,
+        "lead_time": 19,
         "demand_accel": 1,
         "capacity_additions": 2
       },
@@ -244,18 +244,6 @@
           "feed_published_at": "2026-12-07T15:45:30+00:00",
           "first_seen_at": "2026-12-07T21:50:47+00:00",
           "source": "Fidelity Investments"
-        },
-        {
-          "headline": "US grid equipment shortage looms as study warns of higher power bills and more outages - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhpUHNmRzRraVpQc0FRbkRpb2NMMnZPa0pqaWg3dnlQZGhkSnpnWEhDZVlOQnhfNnNWNnRjSlNMeWVkQWltMWZZdnZzalZhMWdSVm9leWpSV1MzQjdjYVZrQThjaEtzVkdRZmQ0YmJNSmZoVXRnWXNGSjhzU09zNzVKa3p3U2ZlNDZxVHd2NA?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-25T17:15:00+00:00",
-          "first_seen_at": "2026-11-25T18:38:22+00:00",
-          "source": "Yahoo"
         },
         {
           "headline": "Siemens Energy India Reports Over INR 10,000 Crore Revenue in FY2026 - Energetica India Magazine",
@@ -298,24 +286,34 @@
           "feed_published_at": "2026-12-18T05:46:07+00:00",
           "first_seen_at": "2026-12-18T14:59:08+00:00",
           "source": "The Financial Express"
+        },
+        {
+          "headline": "FPS vs. MXL: Which Stock Can Gain More From the AI Buildout? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXFkTnBZYXRSaWVXTVBnTy1ObHloS1c1ZV9MMjAtcWZPU1V6MzVjUVM2NjZGS2lkdW9xcUJ6cGRuR01HYV8tamZlb25ReEFva2dSN18tTU42LXF5RGpKQ1VQTW9wbnp3VTZOZGpzRGwtSEZRYll0Z2hiRmVMVUd0aEdSM3dXTXR4ekFLSGF5Rmpma05pNHNWaU1HdFFfWGQ1ZGRKRDE5bnEwTnNWQ1RNUHJtUQ?oc=5",
+          "reports": 2,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-11-27T14:31:00+00:00",
+          "first_seen_at": "2026-11-27T18:10:05+00:00",
+          "source": "TradingView"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
     },
     {
       "theme": "Copper",
-      "articles": 396,
-      "unique_report_clusters": 353,
-      "estimated_duplicate_headlines": 43,
-      "publishers": 221,
+      "articles": 417,
+      "unique_report_clusters": 373,
+      "estimated_duplicate_headlines": 44,
+      "publishers": 232,
       "early_signal_strength": 56,
-      "evidence_headlines": 44,
-      "general_headlines": 352,
+      "evidence_headlines": 45,
+      "general_headlines": 372,
       "older_than_7_days_on_first_seen": 69,
       "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 43,
+        "physical_shortage": 44,
         "supply_relief": 3,
         "demand_accel": 3,
         "price_power": 1
@@ -398,19 +396,19 @@
     },
     {
       "theme": "Shipping",
-      "articles": 334,
-      "unique_report_clusters": 276,
-      "estimated_duplicate_headlines": 58,
-      "publishers": 195,
+      "articles": 326,
+      "unique_report_clusters": 269,
+      "estimated_duplicate_headlines": 57,
+      "publishers": 190,
       "early_signal_strength": 57,
-      "evidence_headlines": 59,
-      "general_headlines": 275,
+      "evidence_headlines": 55,
+      "general_headlines": 271,
       "older_than_7_days_on_first_seen": 39,
-      "first_seen_days": 34,
+      "first_seen_days": 33,
       "momentum": "FLAT/LOWER",
       "flags": {
-        "physical_shortage": 55,
         "lead_time": 4,
+        "physical_shortage": 51,
         "demand_accel": 1,
         "supply_relief": 2
       },
@@ -436,14 +434,14 @@
           "source": "The Economic Times"
         },
         {
-          "headline": "Durban port congestion threatens Western Cape fruit exports, with R20,000 extra cost per container - Cape Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3ladVJidzJ2R2FTcGVEQncwSHRoTGN2blhwZlhiYkdVakQ2SVBMWHpiTTlnVUdBLVF1eDNJWFNsSmJrVWk1OW15aldKb18teXY4UzVycTZMQWlwZ29QSW5OaElrUUkxd25USFNsYlZTcEFMMWY4RzM4SlEtS195Q0hFZzJCSXF5WXZIRDNtNTRqTF9fR3FDbEIxZzllanZxVkZDbjNERjFoTlQ5a2l4cVRPN24wOHdNanRaa2RGLUxzSkE0ek1rcVZONk8?oc=5",
+          "headline": "Decoupling alone will not solve port congestion – Borderless Alliance - Ghana Business News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnI4anBkQ3dHYXIwLUw4NDZ4OUo2RXZuTmZFQjI0dlZjR2lyTWJkSUdReUlUUHhFa3hMSlNxV3ZsQUFfUG44aHo1Q0FpWHhVN0laUm51djNFUXZNR3UwLWRkY21fLVdveUI0b2w1MUVQR1RiUXlGV1VNZ3dfZGxibDhtSjNfekYtd1Z4d2VkcUt4d3diWHRDYVp2V3hiVXEzQ1ZNWXZjM0MycU1RYTMtMVJwVQ?oc=5",
           "reports": 3,
           "publishers": 3,
           "signal_tags": [],
-          "feed_published_at": "2026-11-23T17:35:45+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "Cape Times"
+          "feed_published_at": "2026-12-27T08:28:00+00:00",
+          "first_seen_at": "2026-12-27T15:18:38+00:00",
+          "source": "Ghana Business News"
         },
         {
           "headline": "Intermodal demand brings container congestion at Southern California ports: Analysis - Trains Magazine",
@@ -454,18 +452,6 @@
           "feed_published_at": "2026-12-11T20:56:30+00:00",
           "first_seen_at": "2026-12-12T01:29:12+00:00",
           "source": "Trains Magazine"
-        },
-        {
-          "headline": "Updated Minnesota Truck Parking Study provides new roadmap to address state’s truck parking shortage - BusinessNorth",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWnNIel95dUg4dnZMYjh2ZS1MZmhVODBKeXMwZFcxaXVaVFZ6dDRmUW1zYzdoUU53WVhwV3pPTEdyV0xiZmF1N0xSaS1Wb1l6RVNpRU1UU2Q0YktsWGw5b0VDcWdsczZoZGpYcGhMVVVYb01XVUs0THZOYXJ4dTBSdXNlWkoyd1pEUEVCeDVQTjhhcGNveUJkRGJNQWxma0wxMW82XzltNjBVTEFfNXRwSEJ0VTdreEhMQWNWVzFPbWZIUGNoRHhjbnV1eUEyMm15NGNsTUs4MmxDdThFWHNmQlh0WElrdEFXS0Z3c2tyU3dxUHRuajZHTGtka1NZSEd3clVvQ0JwLWdqNFNFbkJaSmpUS1Fkei13SDItNk9oX3Y?oc=5",
-          "reports": 3,
-          "publishers": 3,
-          "signal_tags": [
-            "physical_shortage"
-          ],
-          "feed_published_at": "2026-11-24T18:32:00+00:00",
-          "first_seen_at": "2026-11-24T19:29:18+00:00",
-          "source": "BusinessNorth"
         },
         {
           "headline": "Port congestion to ease after launch of Parañaque Container Exchange - Metro News Central",
@@ -486,6 +472,16 @@
           "feed_published_at": "2026-12-02T07:37:29+00:00",
           "first_seen_at": "2026-12-04T16:58:16+00:00",
           "source": "Pretoria News"
+        },
+        {
+          "headline": "Cargo release decoupling won’t solve port congestion – Borderless Alliance - CitiNewsroom.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlR3Sm9GSDU0VlZyX0lpNlNJRTVKekFyejFqdjZ5a1VucGxMdlJpYWxvWVY3dUV6NWtjWlFrbkd5RGVMT3pSUlBmWmVENE9LSVY0Nm80Zlg2cHEyY1N2MnpmejQxMXNtb0ZsUkFsUVpBa3dhdDNzYkJ2eXFkRlRvRTZZM0U0YVdTVHpMZVV5dTc5VFdGck4xNFdNSy11TkphTW1zVTBWbEprOWp4alE?oc=5",
+          "reports": 3,
+          "publishers": 2,
+          "signal_tags": [],
+          "feed_published_at": "2026-12-23T22:55:07+00:00",
+          "first_seen_at": "2026-12-24T15:41:19+00:00",
+          "source": "CitiNewsroom.com"
         }
       ],
       "note": "Research priority only. The score does not test valuations or future stock returns."
