@@ -1921,8 +1921,14 @@
         "source": "adjusted market prices; does not prove physical shortage"
       },
       "30": {
-        "status": "PENDING",
-        "target_date": "2026-12-27"
+        "status": "RESOLVED",
+        "exit_date": "2026-12-28",
+        "stock_return_pct": 22.83,
+        "benchmark_return_pct": 1.65,
+        "excess_after_cost_pct": 20.58,
+        "label": "OUTPERFORM",
+        "known_after": "2026-12-28",
+        "source": "adjusted market prices; does not prove physical shortage"
       },
       "90": {
         "status": "PENDING",
