@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-31T16:23:06+00:00",
+  "last_attempt_at": "2027-01-01T16:39:46+00:00",
   "mode": "public_rss_headline_discovery",
   "providers_attempted": [
     "Google News RSS",
@@ -7,33 +7,33 @@
   ],
   "themes_fetched": 5,
   "themes_total": 5,
-  "new_articles": 52,
+  "new_articles": 46,
   "archive_total": 1500,
   "themes": {
     "Memory chips": {
       "provider": "Google News RSS",
       "items_returned": 64,
-      "new_articles": 8
+      "new_articles": 12
     },
     "Optical networks": {
       "provider": "Google News RSS",
-      "items_returned": 46,
-      "new_articles": 9
+      "items_returned": 43,
+      "new_articles": 4
     },
     "Grid equipment": {
       "provider": "Google News RSS",
-      "items_returned": 27,
-      "new_articles": 3
+      "items_returned": 21,
+      "new_articles": 2
     },
     "Copper": {
       "provider": "Google News RSS",
-      "items_returned": 57,
-      "new_articles": 22
+      "items_returned": 59,
+      "new_articles": 17
     },
     "Shipping": {
       "provider": "Google News RSS",
-      "items_returned": 63,
-      "new_articles": 10
+      "items_returned": 62,
+      "new_articles": 11
     }
   },
   "errors": [],
